@@ -1757,7 +1757,66 @@ export const TOPICS = {
       [2, 'How does Jax die?', 'He rides into a truck', 'He is shot by police', 'He falls off a bridge', 'He gets sick', 's'],
       [2, 'Which friend gives up his life for Jax in prison?', 'Opie', 'Chibs', 'Tig', 'Happy', 's'],
       [3, 'Who shoots Clay?', 'Jax', 'Gemma', 'Opie', 'Nero', 's']] },
-    draw: ['motorcycle|bike', 'grim reaper|reaper', 'leather vest|vest', 'helmet', 'beard', 'prison|jail', 'crow|raven|bird', 'hammer|gavel', 'sunglasses', 'tattoo', 'tow truck|truck', 'police car|police', 'elvis', 'baby', 'wrench', 'highway|road', 'skull', 'diary|book|letter'] } };
+    draw: ['motorcycle|bike', 'grim reaper|reaper', 'leather vest|vest', 'helmet', 'beard', 'prison|jail', 'crow|raven|bird', 'hammer|gavel', 'sunglasses', 'tattoo', 'tow truck|truck', 'police car|police', 'elvis', 'baby', 'wrench', 'highway|road', 'skull', 'diary|book|letter'] },
+
+  wicked: { name: 'Wicked', ch: 34, cats: {
+    'The Witches': [
+      [1, 'What color is Elphaba’s skin?', 'Green', 'Blue', 'Purple', 'Orange'],
+      [1, 'Which color do you see Glinda in the most?', 'Pink', 'Yellow', 'Red', 'Green'],
+      [2, 'What is Glinda’s name before she changes it?', 'Galinda', 'Glendora', 'Belinda', 'Gloria'],
+      [2, 'What is Elphaba’s sister called?', 'Nessarose', 'Rosalind', 'Dorothea', 'Annabel'],
+      [3, 'Elphaba’s name comes from the initials of which writer?', 'L. Frank Baum', 'Gregory Maguire', 'Lewis Carroll', 'J. M. Barrie'],
+      [3, 'What does Elphaba’s father govern?', 'Munchkinland', 'Winkie Country', 'The Emerald City', 'Shiz']],
+    'Shiz University': [
+      [1, 'What is the school where Elphaba and Glinda meet?', 'Shiz University', 'Oz Academy', 'Emerald College', 'Ozdust Hall'],
+      [1, 'What are Elphaba and Glinda to each other at school?', 'Roommates', 'Sisters', 'Cousins', 'Teammates'],
+      [2, 'Which animal is Doctor Dillamond?', 'A goat', 'A sheep', 'A donkey', 'An owl'],
+      [2, 'Who teaches sorcery at Shiz?', 'Madame Morrible', 'Doctor Dillamond', 'The Wizard', 'Miss Coddle'],
+      [3, 'What subject does Doctor Dillamond teach?', 'History', 'Potions', 'Music', 'Geography'],
+      [3, 'Why is Elphaba at the school on the first day?', 'To look after her sister', 'To study magic', 'To see the Wizard', 'To work in the kitchen']],
+    'The Songs': [
+      [1, 'Which song has Elphaba flying for the first time?', '"Defying Gravity"', '"Popular"', '"For Good"', '"One Short Day"'],
+      [1, 'Which word fills the blank? "What Is This ___?"', 'Feeling', 'Magic', 'Color', 'Place'],
+      [2, 'Which song is about a day out in the Emerald City?', '"One Short Day"', '"Wonderful"', '"Dancing Through Life"', '"I’m Not That Girl"'],
+      [2, 'Who sings "Dancing Through Life"?', 'Fiyero', 'Boq', 'The Wizard', 'Doctor Dillamond'],
+      [3, 'Which song is the very first one in the show?', '"No One Mourns the Wicked"', '"The Wizard and I"', '"Dear Old Shiz"', '"Thank Goodness"'],
+      [3, 'Which song does the Wizard sing about wanting to be a father?', '"A Sentimental Man"', '"Wonderful"', '"Popular"', '"Something Bad"']],
+    'The Movie Cast': [
+      [1, 'Who plays Elphaba in the movies?', 'Cynthia Erivo', 'Ariana Grande', 'Idina Menzel', 'Zendaya'],
+      [1, 'Who plays the Wizard in the movies?', 'Jeff Goldblum', 'Hugh Jackman', 'Steve Carell', 'Willem Dafoe'],
+      [2, 'Who plays Fiyero in the movies?', 'Jonathan Bailey', 'Ethan Slater', 'Timothée Chalamet', 'Aaron Tveit'],
+      [2, 'Who plays Madame Morrible in the movies?', 'Michelle Yeoh', 'Meryl Streep', 'Helen Mirren', 'Lucy Liu'],
+      [3, 'Who gives Doctor Dillamond his voice in the movies?', 'Peter Dinklage', 'Colman Domingo', 'Ian McKellen', 'Alan Cumming'],
+      [3, 'Who plays Boq in the movies?', 'Ethan Slater', 'Bowen Yang', 'Ben Platt', 'Andrew Garfield']],
+    'On Broadway': [
+      [1, 'Who was the first Elphaba on Broadway?', 'Idina Menzel', 'Kristin Chenoweth', 'Cynthia Erivo', 'Lea Michele'],
+      [1, 'Who was the first Glinda on Broadway?', 'Kristin Chenoweth', 'Idina Menzel', 'Ariana Grande', 'Bernadette Peters'],
+      [2, 'In which year did Wicked open on Broadway?', '2003', '1996', '2008', '2012'],
+      [2, 'Who wrote the songs for Wicked?', 'Stephen Schwartz', 'Andrew Lloyd Webber', 'Lin-Manuel Miranda', 'Alan Menken'],
+      [3, 'Which theater is the Broadway home of Wicked?', 'The Gershwin', 'The Majestic', 'The Minskoff', 'The Shubert'],
+      [3, 'Which show beat Wicked to the Tony for best musical?', 'Avenue Q', 'Hairspray', 'The Producers', 'Spamalot']],
+    'Part One': [
+      [1, 'In which year did the first Wicked movie come out?', '2024', '2022', '2021', '2023'],
+      [1, 'Which song ends the first movie?', '"Defying Gravity"', '"For Good"', '"Popular"', '"No Good Deed"'],
+      [2, 'How many Oscars did the first Wicked movie win?', '2', '0', '5', '7'],
+      [2, 'How do Elphaba and Glinda travel to the Emerald City?', 'By train', 'By balloon', 'By boat', 'On a broom'],
+      [3, 'What did the crew plant by the millions for Munchkinland?', 'Tulips', 'Sunflowers', 'Roses', 'Poppies'],
+      [3, 'What is the dance hall where Glinda and Elphaba become friends?', 'The Ozdust Ballroom', 'The Emerald Room', 'The Poppy Club', 'The Yellow Brick']],
+    'For Good': [
+      [1, 'In which year did Wicked: For Good come out?', '2025', '2024', '2023', '2026'],
+      [1, 'Which farm girl shows up in the second half?', 'Dorothy', 'Annie', 'Heidi', 'Alice'],
+      [2, 'What does Fiyero turn into?', 'The Scarecrow', 'The Tin Man', 'The Lion', 'A flying monkey', 's'],
+      [2, 'What does Boq turn into?', 'The Tin Man', 'The Scarecrow', 'A munchkin', 'The Lion', 's'],
+      [3, 'What new song does Glinda sing in the second movie?', '"The Girl in the Bubble"', '"No Place Like Home"', '"Thank Goodness"', '"Over the Rainbow"'],
+      [3, 'Who turns out to be Elphaba’s real father?', 'The Wizard', 'Doctor Dillamond', 'The Governor', 'Fiyero', 's']],
+    'Books and Magic': [
+      [1, 'What does Elphaba ride through the sky?', 'A broom', 'A carpet', 'A swan', 'An umbrella'],
+      [1, 'What does Glinda travel in?', 'A bubble', 'A pumpkin', 'A teacup', 'A cloud'],
+      [2, 'Who wrote the book that Wicked is based on?', 'Gregory Maguire', 'L. Frank Baum', 'Neil Gaiman', 'Roald Dahl'],
+      [2, 'What is the book of spells called?', 'The Grimmerie', 'The Necronomicon', 'The Ozmopedia', 'The Spellbinder'],
+      [3, 'What does Elphaba’s spell give the Wizard’s monkeys?', 'Wings', 'Voices', 'Crowns', 'Green fur'],
+      [3, 'Which animal do Elphaba and Fiyero set free from a classroom?', 'A lion cub', 'A goat', 'A monkey', 'A bear cub']] },
+    draw: ['green witch', 'flying broom|broom|broomstick', 'bubble', 'flying monkey', 'pointy hat|witch hat', 'Emerald City', 'yellow brick road', 'hot air balloon', 'wizard', 'ruby slippers|red shoes|silver shoes', 'tornado', 'scarecrow', 'tin man', 'lion cub|lion', 'magic wand|wand', 'spell book|spellbook', 'goat teacher|goat', 'hair toss|hair flip'] } };
 
 // the rest of the channels: they are on their way
 export const SOON = [[2, 'TV'], [7, 'Sex and the City'], [15, 'Only Murders in the Building'], [24, 'The Hobbit'], [52, 'Science'], [56, 'Animals'], [60, 'Food'], [70, 'Pop Culture']];
