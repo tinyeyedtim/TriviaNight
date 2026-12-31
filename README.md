@@ -1,0 +1,27 @@
+# Trivia Battle Night
+
+**[Play it here: tinyeyedtim.github.io/TriviaNight](https://tinyeyedtim.github.io/TriviaNight/)**
+
+A 90s game show for two. Your TV or computer is the stage, and your phones are the buzzers. Judge hosts. Jax helps. The loser gets slimed.
+
+## How to play
+1. Open the link on the TV or computer. Click once so the sound can start.
+2. Scan the code with both phones, or open the link on the phones and type the four letters.
+3. Pick your name and your look, then start the show.
+
+## The show, about 20 minutes
+- **Channel Guide:** take turns picking up to six topics. Pick just one and the whole show is about it.
+- **The Board:** wait for the light, then buzz. A wrong answer costs you half, and the other player can steal.
+- **Doodle Duel:** draw on your phone, and it shows up live on the TV. If the other player gets it, the artist scores the most.
+- **Sudden Death:** you both answer every question, and every miss costs a life. The last one standing stays dry.
+
+Topics so far: Friends, Harry Potter, Game of Thrones, Movies, Music and The 90s. More channels are on the way.
+
+## Good to know
+- The phones and the TV both need the internet. Some work and guest Wi-Fi blocks the link between them; home Wi-Fi is best.
+- Keep the TV page open during the show. If a phone or the TV page is refreshed, the show picks up where it was.
+- Nothing you type or draw is saved online. There are no accounts.
+
+The game files are in `site`. `node tests/rules.mjs` checks every question and plays 400 pretend shows. See [CREDITS.md](CREDITS.md) for the free fonts and tools used.
+
+This is a fan-made quiz for fun. It is not connected to any show, film, artist or company named in the questions.

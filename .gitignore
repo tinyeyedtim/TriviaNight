@@ -1,0 +1,10 @@
+# Only the game goes online. Notes, mock-ups and pictures stay on this computer.
+/*
+!/.gitignore
+!/README.md
+!/CREDITS.md
+!/package.json
+!/site/
+!/tests/
+/tests/*
+!/tests/rules.mjs
