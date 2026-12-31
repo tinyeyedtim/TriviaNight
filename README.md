@@ -15,7 +15,7 @@ A 90s game show for two. Your TV or computer is the stage, and your phones are t
 - **Doodle Duel:** draw on your phone, and it shows up live on the TV. If the other player gets it, the artist scores the most.
 - **Sudden Death:** you both answer every question, and every miss costs a life. The last one standing stays dry.
 
-Topics so far: Friends, Harry Potter, Game of Thrones, Movies, Music and The 90s. More channels are on the way.
+Topics so far: Friends, Harry Potter, Game of Thrones, Star Wars, The Lord of the Rings, Scandal, Movies, Disney, Marvel, DC, Music, The 90s, Sports, NFL, MLB, NHL, Formula 1, Video Games, Nintendo, Xbox, History and Geography. More channels are on the way.
 
 ## Good to know
 - The phones and the TV both need the internet. Some work and guest Wi-Fi blocks the link between them; home Wi-Fi is best.
