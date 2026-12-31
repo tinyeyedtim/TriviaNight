@@ -7,7 +7,7 @@ A 90s game show for two. Your TV or computer is the stage, and your phones are t
 ## How to play
 1. Open the link on the TV or computer. Click once so the sound can start.
 2. Scan the code with both phones, or open the link on the phones and type the four letters.
-3. Pick your name and your look, then start the show.
+3. Pick your name and your look. Then choose the full show, or just one game: The Board, Doodle Duel or Sudden Death.
 
 ## The show, about 20 minutes
 - **Channel Guide:** both of you pick, up to six channels. Tap one to tick exactly the categories you want. Pick just one channel and the whole show is about it.
