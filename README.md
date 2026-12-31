@@ -10,12 +10,12 @@ A 90s game show for two. Your TV or computer is the stage, and your phones are t
 3. Pick your name and your look, then start the show.
 
 ## The show, about 20 minutes
-- **Channel Guide:** take turns picking up to six topics. Pick just one and the whole show is about it.
+- **Channel Guide:** both of you pick, up to six channels. Tap one to tick exactly the categories you want. Pick just one channel and the whole show is about it.
 - **The Board:** wait for the light, then buzz. A wrong answer costs you half, and the other player can steal.
 - **Doodle Duel:** draw on your phone, and it shows up live on the TV. If the other player gets it, the artist scores the most.
 - **Sudden Death:** you both answer every question, and every miss costs a life. The last one standing stays dry.
 
-Topics so far: Friends, Harry Potter, Game of Thrones, Star Wars, The Lord of the Rings, Scandal, Movies, Disney, Marvel, DC, Music, Hit Songs 2000 to Now, Music by Decade, Ariana Grande, Kid Cudi, The 90s, Sports, NFL, MLB, NHL, Formula 1, Video Games, Nintendo, Xbox, History and Geography. More channels are on the way.
+Topics so far: Friends, The Sopranos, Sons of Anarchy, Harry Potter, Game of Thrones, Star Wars, The Lord of the Rings, Scandal, Movies, Disney, Marvel, DC, Music, Hit Songs 2000 to Now, Music by Decade, Ariana Grande, Kid Cudi, The 90s, Sports, NFL, MLB, NHL, Formula 1, Video Games, Nintendo, Xbox, History and Geography. More channels are on the way.
 
 ## Good to know
 - The phones and the TV both need the internet. Some work and guest Wi-Fi blocks the link between them; home Wi-Fi is best.

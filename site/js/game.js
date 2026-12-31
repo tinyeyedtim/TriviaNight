@@ -35,21 +35,29 @@ export class Show {
     if (this.held) return;
     if (m.k === 'skip') { if (['open', 'boardIntro', 'doodleIntro', 'deathIntro', 'gallery'].includes(S.phase)) { P.skip = S.n; if (S.players.every(p => p.skip === S.n)) this.end(); else this.changed(); } return; }
     const f = this['on_' + S.phase]; if (f) f.call(this, i, m); }
-  on_lobby(i, m) { if (m.k === 'start' && this.S.players.every(Boolean)) { this.S.players.forEach(p => { p.score = 0; p.pie = []; p.streak = 0; p.done = false; }); this.line('guide'); this.go('guide', 0, { topics: [], turn: this.one([0, 1]) }); } }
+  on_lobby(i, m) { if (m.k === 'start' && this.S.players.every(Boolean)) { this.S.players.forEach(p => { p.score = 0; p.pie = []; p.streak = 0; p.done = false; }); this.line('guide'); this.go('guide', 0, { topics: [] }); } }
   on_guide(i, m) { const S = this.S, P = S.players;
     if (m.k === 'spoil') { S.spoilers = !S.spoilers; return this.changed(); }
     if (m.k === 'done') { P[i].done = !P[i].done; if (P.every(p => p.done) && S.topics.length) return this.opening(); return this.changed(); }
-    if (m.k === 'any') { if (i !== S.turn || S.topics.length >= 6) return; const left = Object.keys(TOPICS).filter(t => !S.topics.some(q => q.t === t)); m = { k: 'topic', t: this.one(left) }; }
-    if (m.k === 'topic' && TOPICS[m.t]) { const at = S.topics.findIndex(q => q.t === m.t); if (at >= 0) { if (S.topics[at].by !== i) return; S.topics.splice(at, 1); } else { if (i !== S.turn || S.topics.length >= 6) return; S.topics.push({ t: m.t, by: i }); S.turn = 1 - i; } P.forEach(p => { p.done = false; }); this.onEvent('click'); this.changed(); } }
-  opening() { this.build(); this.line('open', { a: 0 }); this.go('open', 7000); }
+    // both players may pick at any time. A channel can come with a list of its categories; no list means all of them
+    if (S.topics.length < 6 && m.k === 'any') { const left = Object.keys(TOPICS).filter(t => !S.topics.some(q => q.t === t)); S.topics.push({ t: this.one(left), by: i, cats: [] }); }
+    else if (m.k === 'topic' && Object.hasOwn(TOPICS, m.t)) { const at = S.topics.findIndex(q => q.t === m.t); if (m.off) { if (at < 0) return; S.topics.splice(at, 1); } else { const cats = Array.isArray(m.cats) ? [...new Set(m.cats)].filter(c => Object.hasOwn(TOPICS[m.t].cats, c)) : []; if (at >= 0) S.topics[at] = { ...S.topics[at], cats }; else if (S.topics.length < 6) S.topics.push({ t: m.t, by: i, cats }); else return; } }
+    else return;
+    P.forEach(p => { p.done = false; }); this.onEvent('click'); this.changed(); }
+  opening() { this.build(); this.S.shown = this.S.board.flatMap(c => c.cells); this.line('open', { a: 0 }); this.go('open', 7000); }
 
   // ---- picking questions: the ones not seen before come first
   ask(id) { const [t, c, k] = id.split('/'), q = TOPICS[t].cats[c][k]; return { id, topic: t, cat: c, level: q[0], q: q[1], right: q[2], opts: q.slice(2, 6) }; }
   list(t, c, level) { return TOPICS[t].cats[c].map((q, k) => [q, `${t}/${c}/${k}`]).filter(([q]) => (!level || q[0] === level) && (this.S.spoilers || q[6] !== 's')).map(q => q[1]); }
   fresh(ids) { const f = ids.filter(q => !this.used.has(q)); return this.one(f.length ? f : ids); }
   use(id) { this.used.delete(id); this.used.add(id); }
-  build() { const S = this.S, T = this.shuffle(S.topics.map(q => q.t)), taken = [], cols = []; for (let n = 0; n < 6; n++) { const t = T[n % T.length], cats = this.shuffle(Object.keys(TOPICS[t].cats)).filter(c => !taken.includes(t + '/' + c) && [1, 2, 3].every(l => this.list(t, c, l).length)); const seen = c => [1, 2, 3].filter(l => this.list(t, c, l).every(q => this.used.has(q))).length; cats.sort((a, b) => seen(a) - seen(b)); const c = cats[0]; taken.push(t + '/' + c); cols.push({ topic: t, cat: c, title: c, cells: [1, 2, 3].map(l => this.fresh(this.list(t, c, l))) }); }
-    S.board = cols; }
+  // six columns: one from every channel first, then the other ticked categories, then more from the same channels
+  build() { const S = this.S, taken = [], ok = (t, c) => !taken.some(q => q[0] === t && q[1] === c) && [1, 2, 3].every(l => this.list(t, c, l).length), seen = (t, c) => [1, 2, 3].filter(l => this.list(t, c, l).every(q => this.used.has(q))).length, T = this.shuffle(S.topics);
+    const best = (t, L) => { const c = this.shuffle(L).filter(c => ok(t, c)).sort((a, b) => seen(t, a) - seen(t, b))[0]; if (c && taken.length < 6) taken.push([t, c]); return !!c; }, all = q => Object.keys(TOPICS[q.t].cats), ticked = q => q.cats || [];
+    for (const q of T) best(q.t, ticked(q)) || best(q.t, all(q));
+    for (let go = true; go && taken.length < 6;) { go = false; for (const q of T) if (best(q.t, ticked(q))) go = true; }
+    const open = T.filter(q => !ticked(q).length); for (const L of [open, T]) for (let go = true; go && taken.length < 6;) { go = false; for (const q of L) if (best(q.t, all(q))) go = true; }
+    S.board = this.shuffle(taken).map(([t, c]) => ({ topic: t, cat: c, title: c, cells: [1, 2, 3].map(l => this.fresh(this.list(t, c, l))) })); }
 
   // ---- 1. The Board
   end() { const f = this['end_' + this.S.phase]; if (f) f.call(this); }
@@ -88,7 +96,7 @@ export class Show {
   // ---- 3. Sudden Death
   toDeath() { const S = this.S, [a, b] = S.players; S.players.forEach((p, i) => { p.max = 2 + (p.score > S.players[1 - i].score ? 1 : 0) + (p.pie.length === 6 ? 1 : 0); p.lives = p.max; }); void a; void b; S.dn = 0; this.line('death'); this.go('deathIntro', 12000); }
   end_deathIntro() { this.S.clock = this.now + DEATH; this.toQuestion(); }
-  toQuestion() { const S = this.S; if (this.now >= S.clock) return this.toClosest(); const ids = S.topics.flatMap(q => Object.keys(TOPICS[q.t].cats).flatMap(c => this.list(q.t, c))), here = S.asked ||= [], pool = ids.filter(q => !here.includes(q) && !S.board.some(c => c.cells.includes(q))), q = this.ask(this.fresh(pool.length ? pool : ids)); here.push(q.id); this.use(q.id); S.dn++; S.players.forEach(p => { p.ans = null; }); this.go('deathRead', readTime(q.q), { q: { ...q, opts: this.shuffle(q.opts) }, result: null }); }
+  toQuestion() { const S = this.S; if (this.now >= S.clock) return this.toClosest(); const here = S.asked ||= [], get = f => S.topics.flatMap(q => f(q).flatMap(c => this.list(q.t, c))), free = L => L.filter(q => !here.includes(q) && !S.shown.includes(q)), all = q => Object.keys(TOPICS[q.t].cats), ids = get(all), mine = free(get(q => q.cats?.length ? q.cats : all(q))), pool = mine.length ? mine : free(ids), q = this.ask(this.fresh(pool.length ? pool : ids)); here.push(q.id); this.use(q.id); S.dn++; S.players.forEach(p => { p.ans = null; }); this.go('deathRead', readTime(q.q), { q: { ...q, opts: this.shuffle(q.opts) }, result: null }); }
   end_deathRead() { this.onEvent('light'); this.go('deathAnswer', Math.max(5, 16 - this.S.dn) * 1000); }
   on_deathAnswer(i, m) { const S = this.S, P = S.players; if (m.k === 'answer' && P[i].ans === null && S.q.opts[m.o]) { P[i].ans = m.o; this.onEvent('lock'); if (P.every(p => p.ans !== null)) this.end(); else this.changed(); } }
   end_deathAnswer() { const S = this.S, ok = S.players.map(p => p.ans !== null && S.q.opts[p.ans] === S.q.right); S.players.forEach((p, i) => { p.ok = ok[i]; if (!ok[i]) p.lives--; }); this.onEvent(ok[0] && ok[1] ? 'right' : 'wrong'); if (ok[0] === ok[1]) this.line(ok[0] ? 'bothright' : 'bothwrong'); else this.line('hurt', { a: ok[0] ? 1 : 0 }); this.go('deathReveal', 5000, { result: 'shown' }); }
@@ -107,7 +115,7 @@ export class Show {
     const D = S.doodle, q = S.q;
     switch (S.phase) {
       case 'lobby': return { ...v, key: 'lobby', screen: 'lobby', ready: S.players.every(Boolean) };
-      case 'guide': return { ...v, key: 'guide', screen: 'guide', topics: S.topics, turn: S.turn === i, done: !!p.done, otherDone: !!o.done, spoilers: S.spoilers };
+      case 'guide': return { ...v, key: 'guide', screen: 'guide', topics: S.topics, done: !!p.done, otherDone: !!o.done, spoilers: S.spoilers };
       case 'open': case 'boardIntro': case 'doodleIntro': case 'deathIntro': case 'gallery': return { ...v, screen: 'skip', did: p.skip === S.n, text: { open: 'The show is starting', boardIntro: 'The Board: wait for the light, then buzz', doodleIntro: 'Doodle Duel: draw it or guess it', deathIntro: `Sudden Death: you have ${p.lives} lives`, gallery: 'Enjoy the art' }[S.phase] };
       case 'boardPick': return i === S.turn ? { ...v, screen: 'pick', board: S.board.map(c => ({ t: c.title, topic: S.topics.length > 1 ? TOPICS[c.topic].name : '', cells: c.cells.map(Boolean) })) } : { ...v, text: `${o.name} is picking a square` };
       case 'boardRead': return { ...v, screen: 'buzz', on: false, value: q.value, cat: q.cat };
