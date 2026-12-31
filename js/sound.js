@@ -1,8 +1,9 @@
 // Every sound is made here from plain tones. No recordings.
+import { XBOX } from './xbox.js';
 let A, out, muted = false; try { muted = localStorage.getItem('tbn-mute') === '1'; } catch { }
 export const Sound = {
   get ready() { return A?.state === 'running'; }, get muted() { return muted; },
-  wake() { A ||= new AudioContext(); if (!out) { const c = A.createDynamicsCompressor(); out = A.createGain(); out.gain.value = muted ? 0 : .5; out.connect(c); c.connect(A.destination); } return A.resume(); },
+  wake() { A ||= new AudioContext(XBOX ? { latencyHint: 'balanced' } : undefined); if (!out) { const c = A.createDynamicsCompressor(); out = A.createGain(); out.gain.value = muted ? 0 : .5; out.connect(c); c.connect(A.destination); } return A.resume(); },
   mute() { muted = !muted; if (out) out.gain.value = muted ? 0 : .5; try { localStorage.setItem('tbn-mute', muted ? '1' : '0'); } catch { } return muted; },
   play(name, k) { if (!this.ready) return; SFX[name]?.(A.currentTime + .01, k); } };
 const tone = (t, f, d, { type = 'square', v = .2, to, a = .005 } = {}) => { const o = A.createOscillator(), g = A.createGain(); o.type = type; o.frequency.setValueAtTime(f, t); if (to) o.frequency.exponentialRampToValueAtTime(to, t + d); g.gain.setValueAtTime(.0001, t); g.gain.linearRampToValueAtTime(v, t + a); g.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(g); g.connect(out); o.start(t); o.stop(t + d + .02); };
@@ -11,6 +12,7 @@ const N = n => 440 * 2 ** ((n - 69) / 12), run = (t, L, step, o) => L.forEach((n
 const SFX = {
   click: t => tone(t, 700, .06, { v: .12 }), pick: t => run(t, [60, 67, 72], .07, { v: .15 }), light: t => { tone(t, 1180, .16, { type: 'sine', v: .3 }); tone(t, 1770, .12, { type: 'sine', v: .12 }); },
   buzz: (t, i) => { tone(t, i ? 233 : 311, .34, { type: 'sawtooth', v: .24 }); tone(t, i ? 236 : 315, .34, { type: 'square', v: .12 }); }, lock: t => { tone(t, 520, .07, { v: .16 }); tone(t + .07, 780, .09, { v: .16 }); },
+  ring: t => { for (const d of [0, .55]) for (let i = 0; i < 7; i++) tone(t + d + i * .05, i % 2 ? 1320 : 1050, .05, { type: 'triangle', v: .22 }); }, open: (t, big) => big ? run(t, [70, 66, 61, 54], .13, { type: 'sawtooth', v: .16 }) : run(t, [60, 64, 67], .07, { v: .14 }), cash: t => { tone(t, 1568, .09, { v: .16 }); tone(t + .09, 2093, .4, { type: 'triangle', v: .26 }); },
   right: t => { run(t, [72, 76, 79, 84], .085, { v: .17 }); tone(t + .26, N(88), .4, { type: 'triangle', v: .2 }); }, wrong: t => { tone(t, 190, .26, { type: 'sawtooth', v: .2, to: 150 }); tone(t + .24, 140, .5, { type: 'sawtooth', v: .22, to: 84 }); }, nobody: t => run(t, [64, 60, 57], .16, { type: 'triangle', v: .25 }),
   guess: t => tone(t, 440, .05, { type: 'triangle', v: .12 }), tick: t => tone(t, 1000, .035, { v: .1 }), theme: t => { run(t, [60, 0, 67, 65, 63, 0, 67, 0, 60, 63, 65, 67, 72], .13, { v: .13 }); run(t, [36, 0, 36, 0, 39, 0, 39, 0, 41, 0, 43, 0, 48], .13, { type: 'triangle', v: .34 }); for (let i = 0; i < 12; i += 2) noise(t + i * .13, .05, { f: i % 4 ? 2500 : 6000, v: .14 }); },
   doom: t => { [48, 47, 46, 45].forEach((n, i) => tone(t + i * .4, N(n), .5, { type: 'sawtooth', v: .2 })); tone(t + 1.6, N(33), 1.4, { type: 'sawtooth', v: .3 }); }, slime: t => { tone(t, 800, .8, { type: 'sine', to: 160, v: .25 }); noise(t + .8, 1.6, { f: 500, to: 120, v: .9, q: .8 }); for (let i = 0; i < 12; i++) tone(t + .9 + i * .13, 130 + (i * 71 % 140), .12, { type: 'sine', to: 70, v: .3 }); }, win: t => { run(t, [67, 67, 67, 72, 0, 70, 72, 76, 0, 79], .14, { v: .18 }); run(t, [48, 0, 0, 43, 0, 0, 48, 0, 0, 48], .14, { type: 'triangle', v: .35 }); } };
