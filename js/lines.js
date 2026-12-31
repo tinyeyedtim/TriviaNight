@@ -1,0 +1,31 @@
+// What Judge and Jax say. {a} is the player it is about, {b} is the other one, {n} is a number, {t} is a topic or word.
+// Rule from Tim: they may roast people. Never mean, never corny.
+// [who, face, line]   faces: flat smug happy shock stern
+export const LINES = {
+  lobby: [['judge', 'flat', 'Get your phones. The ones you were already looking at.'], ['jax', 'happy', "I'm wearing a tie. Nobody has said anything."], ['judge', 'flat', 'Scan the code. It is not a menu.']],
+  guide: [['judge', 'flat', 'Pick what you know. Or what the other one doesn’t.'], ['jax', 'happy', 'I also watch a lot of TV. Mostly the back of it.']],
+  open: [['judge', 'smug', '{a} and {b}. Two people who will be asked about this at breakfast.'], ['judge', 'flat', 'Good evening. One of you will leave here covered in slime. Dress was optional.'], ['judge', 'smug', '{a}, {b}. Whoever loses, please remember you chose to play.']],
+  board: [['judge', 'flat', 'This is The Board. It has never lost.'], ['judge', 'flat', 'Wait for the light, then buzz. Confidence is not required, but it is funnier.']],
+  pick: [['judge', 'flat', '{a}, your pick.'], ['judge', 'flat', 'The board is yours, {a}. Be brave or be sensible.'], ['jax', 'happy', 'Pick the big one, {a}. I like the sound it makes.'], ['judge', 'flat', '{a} to pick. Take your time. Not that much time.']],
+  picked: [['judge', 'smug', '{t} for {n}. Bold.'], ['judge', 'flat', '{t} for {n}. Noted.'], ['jax', 'happy', '{t}! I have opinions and no facts.'], ['judge', 'stern', '{t} for {n}. We are all watching.']],
+  right: [['judge', 'smug', 'Correct. {b}, try to look happy for {a}.'], ['judge', 'flat', 'That is right. I checked twice.'], ['jax', 'happy', '{a} knew that! Out loud and everything!'], ['judge', 'smug', 'Correct. {a} has been waiting years for someone to ask.'], ['judge', 'flat', 'Yes. A useful thing to know, on exactly one night.'], ['jax', 'shock', 'How do you know that and not where your keys are?'], ['judge', 'smug', 'Right. {a} will bring this up again.'], ['judge', 'flat', 'Correct. The points are real. The rest is up to you.']],
+  hard: [['judge', 'shock', 'That was a hard one. {a}, are you all right?'], ['jax', 'shock', 'Nobody gets that one. {a} got that one.'], ['judge', 'smug', 'An 800, just like that. {b} is doing the math.']],
+  wrong: [['judge', 'flat', 'No. But you said it so well.'], ['judge', 'flat', '{a} buzzed first. That was the good part.'], ['jax', 'happy', 'I would have said that too, and I eat socks.'], ['judge', 'smug', 'Incorrect. {b}, take that smile down a little.'], ['judge', 'flat', 'No. We will not be telling anyone about this one.'], ['judge', 'stern', 'That is an answer. Just not to this question.'], ['jax', 'shock', 'Oh, {a}. We talked about this.'], ['judge', 'flat', 'Wrong, and quickly. You did get the speed right.']],
+  easy: [['judge', 'flat', 'That was the 200, {a}. It was there to help you.'], ['jax', 'shock', 'That was the easy one! I was going to say it was easy!']],
+  silent: [['judge', 'flat', '{a} buzzed in to tell us nothing. Thank you.'], ['judge', 'stern', 'Time. The buzzer is not a decoration, {a}.'], ['jax', 'happy', '{a} just likes the button. I get it.']],
+  steal: [['judge', 'smug', '{a} takes it. {b} did the reading, {a} got the grade.'], ['jax', 'shock', 'Stolen! Right off the plate!'], ['judge', 'smug', '{a} steals it. Dinner should be quiet.']],
+  nobody: [['judge', 'flat', 'Nobody. The answer was right there the whole time.'], ['jax', 'happy', 'I knew it. I also cannot prove that.'], ['judge', 'flat', 'Silence. The one thing you two agree on.'], ['judge', 'stern', 'We will both remember that you both forgot.']],
+  streak: [['judge', 'shock', 'That is {n} in a row for {a}. Someone check the phone.'], ['jax', 'shock', '{n} in a row! {b}, do something!']],
+  lead: [['judge', 'smug', '{a} takes the lead. {b}, the couch is comfortable, I hear.'], ['jax', 'shock', '{a} is winning now! It moves so fast!']],
+  doodle: [['jax', 'happy', 'My favorite part. I once drew a circle.'], ['judge', 'flat', 'Doodle Duel. Art is subjective. Points are not.']],
+  drawing: [['judge', 'flat', '{a} is thinking about where to start. A good sign or a bad one.'], ['jax', 'happy', '{a} has the pen. Everybody stand back.']],
+  guessed: [['judge', 'smug', '{t}. Of course. It was obvious, once you said it.'], ['jax', 'happy', 'It was {t}! I thought it was a potato!'], ['judge', 'flat', '{b} saw that and thought of {t}. That is a kind of love.'], ['judge', 'smug', '{t}, in {n} seconds. The museum has not called yet.']],
+  missed: [['judge', 'flat', 'It was {t}. We will take your word for it, {a}.'], ['jax', 'shock', 'THAT was {t}? Turn it around!'], ['judge', 'flat', '{t}. {a} drew it. {b} lived through it.'], ['judge', 'stern', 'It was meant to be {t}. {b} is not the only one to blame.']],
+  gallery: [['judge', 'flat', 'Four drawings. One fridge. Difficult choices ahead.'], ['jax', 'happy', 'I would hang all of these. I would also chew all of these.']],
+  death: [['judge', 'stern', 'Sudden death. Every wrong answer costs a life. The clock only gets shorter.'], ['judge', 'stern', 'No more buzzing. You both answer. The slime is ready.']],
+  bothright: [['judge', 'flat', 'Both right. The slime waits.'], ['judge', 'smug', 'Both of you. Annoying, but correct.'], ['jax', 'happy', 'Nobody gets slimed yet! Yet!']],
+  bothwrong: [['judge', 'flat', 'Both wrong. Together, at least.'], ['jax', 'shock', 'You both lost one! That is my kind of math!']],
+  hurt: [['judge', 'smug', '{a} loses a life. {b} did not even blink.'], ['judge', 'flat', 'That one costs you, {a}. The slime just leaned in.'], ['jax', 'shock', '{a}! Stay with us!']],
+  closest: [['judge', 'stern', 'Still tied. One number. Closest wins.']],
+  slimed: [['judge', 'smug', '{a}. It has been an honor. Close your eyes.'], ['jax', 'happy', 'Slime! Slime! Slime!']],
+  winner: [['judge', 'smug', '{a} wins. {b}, it washes out. Mostly.'], ['judge', 'smug', 'Congratulations, {a}. Please be unbearable about it for no more than a week.']] };
