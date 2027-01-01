@@ -9,6 +9,8 @@ import { More } from './more.js';
 export const GAMES = { show: 'The full show', board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', ...BONUS };
 // these do not use channels, so by themselves they start right away
 export const NO_CHANNELS = ['emoji', 'order', 'higher', 'map'];
+// channels about one story or one star have a much harder Board. The broad ones (sports, movies, history) keep the normal one
+export const STORY = ['friends', 'potter', 'thrones', 'starwars', 'rings', 'hobbit', 'scandal', 'disney', 'marvel', 'dc', 'sopranos', 'anarchy', 'wicked', 'tvshows', 'satc', 'onlymurders', 'ariana', 'cudi'];
 export const VALUES = [200, 400, 800], ROUND = 330000, DEATH = 300000;
 const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\b(a|an|the|some|my|its|it s|is it)\b/g, ' ').replace(/\s+/g, ' ').trim();
 export function apart(a, b) { const d = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { let p = d[0]; d[0] = i; for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = t; } } return d[b.length]; }
@@ -51,9 +53,12 @@ export class Show {
     if (m.k === 'skip') { if (['open', 'gallery'].includes(S.phase) || S.phase.endsWith('Intro')) { P.skip = S.n; if (this.humans.every(h => S.folks[h].skip === S.n)) this.end(); else this.changed(); } return; }
     const f = this['on_' + S.phase]; if (!f) return; this.by = i; this.at = S.play === 'team' ? i : this.side(i); f.call(this, this.side(i), m); }
   on_lobby(i, m) { const T = this.S; if (m.k === 'mode' && ['versus', 'team'].includes(m.m)) { T.mode = m.m; this.onEvent('click'); return this.changed(); } if (m.k === 'level' && [0, 1, 2].includes(m.l)) { T.level = m.l; this.onEvent('click'); return this.changed(); }
-    if (m.k === 'start' && this.humans.length) { const new_ = o => ({ score: 0, pie: [], streak: 0, ...o }), H = this.humans; T.folks.forEach(p => { if (p) Object.assign(p, new_({ done: false })); }); T.play = H.length === 1 ? 'solo' : T.mode; if (this.bot) { const f = T.folks[H[0]]; T.players = [new_(T.play === 'solo' ? { name: f.name, look: f.look } : { name: 'Team Human' }), new_({ name: 'Jax', bot: true })]; } this.S.lines = []; const game = Object.hasOwn(GAMES, m.game) ? m.game : 'show'; this.S.game = game; this.S.bonus = null; if (NO_CHANNELS.includes(game)) return this.opening(); if (game === 'show') { this.line('setup'); return this.go('setup', 0); } this.line('guide'); this.go('guide', 0); } }
+    if (m.k === 'start' && this.humans.length) { const new_ = o => ({ score: 0, pie: [], streak: 0, ...o }), H = this.humans; T.folks.forEach(p => { if (p) Object.assign(p, new_({ done: false })); }); T.play = H.length === 1 ? 'solo' : T.mode; if (this.bot) { const f = T.folks[H[0]]; T.players = [new_(T.play === 'solo' ? { name: f.name, look: f.look } : { name: 'Team Human' }), new_({ name: 'Jax', bot: true })]; } this.S.lines = []; const game = Object.hasOwn(GAMES, m.game) ? m.game : 'show'; this.S.game = game; this.S.bonus = []; this.S.bonusAt = 0; if (NO_CHANNELS.includes(game)) return this.opening(); if (game === 'show') { this.line('setup'); return this.go('setup', 0); } this.line('guide'); this.go('guide', 0); } }
   // the full show only: one more round before Sudden Death, or not
-  on_setup(i, m) { if (m.k !== 'bonus' || !(m.b === null || m.b === 'any' || Object.hasOwn(BONUS, m.b))) return; this.S.bonus = m.b; this.onEvent('click'); this.line('guide'); this.go('guide', 0); }
+  // as many bonus rounds as you like, in the order you tap them. 'any' is a surprise, and there can be more than one
+  get bonuses() { return [].concat(this.S.bonus || []); }
+  on_setup(i, m) { const S = this.S, L = this.bonuses, most = Object.keys(BONUS).length; if (m.k === 'bonusDone') { S.bonus = L; this.onEvent('click'); this.line('guide'); return this.go('guide', 0); } if (m.k !== 'bonus') return;
+    if (m.b === null) S.bonus = []; else if (m.b === 'any') { if (L.length >= most) return; S.bonus = [...L, 'any']; } else if (Object.hasOwn(BONUS, m.b)) { if (L.includes(m.b)) S.bonus = L.filter(b => b !== m.b); else { const s = L.length >= most ? L.lastIndexOf('any') : -1; S.bonus = [...L.filter((_, k) => k !== s), m.b]; } } else return; this.onEvent('click'); this.changed(); }
   on_guide(i, m) { const S = this.S, P = this.humans.map(h => S.folks[h]), me = S.folks[this.by];
     if (m.k === 'spoil') { S.spoilers = !S.spoilers; return this.changed(); }
     if (m.k === 'setup' && S.game === 'show') { S.folks.forEach(p => { if (p) p.done = false; }); this.quiet(); return this.go('setup', 0); }
@@ -64,7 +69,7 @@ export class Show {
     else if (m.k === 'topic' && Object.hasOwn(TOPICS, m.t)) { const at = S.topics.findIndex(q => q.t === m.t); if (m.off) { if (at < 0) return; S.topics.splice(at, 1); } else { const cats = Array.isArray(m.cats) ? [...new Set(m.cats)].filter(c => Object.hasOwn(TOPICS[m.t].cats, c)) : []; if (at >= 0) S.topics[at] = { ...S.topics[at], cats }; else if (S.topics.length < 6) S.topics.push({ t: m.t, by: i, cats }); else return; } }
     else return;
     P.forEach(p => { p.done = false; }); this.onEvent('click'); this.changed(); }
-  opening() { if (this.S.bonus === 'any') this.S.bonus = this.bonusPick(); this.build(); this.S.shown = ['show', 'board'].includes(this.S.game) ? this.S.board.flatMap(c => c.cells) : []; this.line('open', { a: 0 }); this.go('open', 7000); }
+  opening() { { const L = this.bonuses; L.forEach((b, k) => { if (b === 'any') L[k] = this.bonusPick(L); }); this.S.bonus = L; this.S.bonusAt = 0; } this.build(); this.S.shown = ['show', 'board'].includes(this.S.game) ? this.S.board.flatMap(c => c.cells) : []; this.line('open', { a: 0 }); this.go('open', 7000); }
 
   // ---- picking questions: the ones not seen before come first
   ask(id) { const [t, c, k] = id.split('/'), q = TOPICS[t].cats[c][k]; return { id, topic: t, cat: c, level: q[0], q: q[1], right: q[2], opts: q.slice(2, 6) }; }
@@ -72,12 +77,15 @@ export class Show {
   fresh(ids) { const f = ids.filter(q => !this.used.has(q)); return this.one(f.length ? f : ids); }
   use(id) { this.used.delete(id); this.used.add(id); }
   // six columns: one from every channel first, then the other ticked categories, then more from the same channels
-  build() { const S = this.S, taken = [], ok = (t, c) => !taken.some(q => q[0] === t && q[1] === c) && [1, 2, 3].every(l => this.list(t, c, l).length), seen = (t, c) => [1, 2, 3].filter(l => this.list(t, c, l).every(q => this.used.has(q))).length, T = this.shuffle(S.topics);
+  build() { const S = this.S, taken = [], ok = (t, c) => !taken.some(q => q[0] === t && q[1] === c) && this.rows(t).every(l => this.list(t, c, l).length), seen = (t, c) => this.rows(t).filter(l => this.list(t, c, l).every(q => this.used.has(q))).length, T = this.shuffle(S.topics);
     const best = (t, L) => { const c = this.shuffle(L).filter(c => ok(t, c)).sort((a, b) => seen(t, a) - seen(t, b))[0]; if (c && taken.length < 6) taken.push([t, c]); return !!c; }, all = q => Object.keys(TOPICS[q.t].cats), ticked = q => q.cats || [];
     for (const q of T) best(q.t, ticked(q)) || best(q.t, all(q));
     for (let go = true; go && taken.length < 6;) { go = false; for (const q of T) if (best(q.t, ticked(q))) go = true; }
     const open = T.filter(q => !ticked(q).length); for (const L of [open, T]) for (let go = true; go && taken.length < 6;) { go = false; for (const q of L) if (best(q.t, all(q))) go = true; }
-    S.board = this.shuffle(taken).map(([t, c]) => ({ topic: t, cat: c, title: c, cells: [1, 2, 3].map(l => this.fresh(this.list(t, c, l))) })); }
+    S.board = this.shuffle(taken).map(([t, c]) => ({ topic: t, cat: c, title: c, cells: this.cells(t, c) })); }
+  rows(t) { return STORY.includes(t) ? [2, 3, 4] : [1, 2, 3]; }
+  // when the 800s are all used up, the next hardest ones help out
+  cells(t, c) { const got = []; for (const l of this.rows(t)) { let L = this.list(t, c, l).filter(q => !got.includes(q)); if (got.length === 2 && L.every(q => this.used.has(q))) L = L.concat(this.list(t, c, l === 4 ? 3 : 4).filter(q => !got.includes(q))); got.push(this.fresh(L)); } return got; }
 
   // ---- 1. The Board
   end() { const f = this['end_' + this.S.phase]; if (f) f.call(this); }
@@ -94,7 +102,7 @@ export class Show {
   end_boardAnswer() { this.missed(null, true); }
   gotIt(i, o) { const S = this.S, P = S.players[i], v = S.q.value, first = !P.pie.includes(S.q.col); if (first) P.pie.push(S.q.col); P.streak++; S.players[1 - i].streak = 0; const flip = this.score(i, v); this.onEvent('right', i); const h = { a: i, n: P.streak }; this.line(S.steal ? 'steal' : flip ? 'lead' : P.streak >= 3 ? 'streak' : v === 800 ? 'hard' : 'right', h); S.turn = i; this.go('boardReveal', 5200, { result: 'right', picked: o, gain: v, slice: first }); }
   missed(o, late) { const S = this.S, i = S.who, half = S.q.value / 2, passed = o === null && !late; if (!passed && !(S.steal && late)) { this.score(i, -half); S.players[i].streak = 0; } if (o !== null) S.tried.push(o); S.picked = o; if (!passed) this.onEvent('wrong', i);
-    if (!S.steal) { this.line(late ? 'silent' : S.q.level === 1 ? 'easy' : 'wrong', { a: i }); this.go('boardAnswer', 9000, { who: 1 - i, whoBy: null, steal: true, lost: half }); }
+    if (!S.steal) { this.line(late ? 'silent' : S.q.value === 200 ? 'easy' : 'wrong', { a: i }); this.go('boardAnswer', 9000, { who: 1 - i, whoBy: null, steal: true, lost: half }); }
     else { this.line('nobody'); this.go('boardReveal', 5200, { result: 'nobody' }); } }
   end_boardReveal() { this.toPick(); }
 
@@ -115,7 +123,7 @@ export class Show {
   end_doodleDraw() { this.done(false); }
   done(ok) { const S = this.S, D = S.doodle, d = D.who, t = D.word.split('|')[0], secs = Math.max(1, Math.round((S.len - (S.until - this.now)) / 1000)); D.art.push({ who: d, word: t, ink: D.ink, ok }); if (this.bot) { D.fast = secs <= this.mark(); D.gain = ok ? D.fast ? 500 : 250 : 400; D.secs = secs; if (D.full && ok) D.art.at(-1).ink = D.ink = D.full; this.score(ok ? 0 : 1, D.gain); this.onEvent(ok ? 'right' : 'wrong', 0); } else if (ok) { this.score(d, 500); this.score(1 - d, 300); this.onEvent('right', d); } else { this.score(1 - d, -300); this.onEvent('wrong', 1 - d); } this.line(ok ? 'guessed' : 'missed', { ...this.pair(d), t: `"${t}"`, n: secs }); D.ok = ok; D.k++; this.go('doodleReveal', 6000); }
   end_doodleReveal() { this.toChoose(); }
-  end_gallery() { this.S.game === 'doodle' ? this.finish() : this.S.bonus ? this.toBonus(this.S.bonus) : this.toDeath(); }
+  end_gallery() { this.S.game === 'doodle' ? this.finish() : this.nextBonus(); }
   // one game by itself: the most points wins, and a tie goes to the closest number
   finish() { const [a, b] = this.S.players; this.S.clock = 0; if (a.score === b.score) this.toClosest(); else this.slime(a.score < b.score ? 0 : 1); }
 
@@ -146,8 +154,8 @@ export class Show {
     const D = S.doodle, q = S.q, extra = this.bonusView(i, v, who, mate) || this.moreView(i, v, who, mate); if (extra) return extra;
     switch (S.phase) {
       case 'lobby': return { ...v, key: 'lobby', screen: 'lobby', ready: S.folks.every(Boolean), mode: S.mode, level: S.level };
-      case 'setup': return { ...v, key: 'setup', screen: 'setup', left: 0, plots: this.plotsLeft() };
-      case 'guide': return { ...v, key: 'guide', screen: 'guide', bonus: S.bonus, topics: S.topics, game: S.game, done: !!me.done, otherDone: !!(this.bot ? mate : o)?.done, spoilers: S.spoilers };
+      case 'setup': return { ...v, key: 'setup', screen: 'setup', left: 0, bonus: this.bonuses, plots: this.plotsLeft() };
+      case 'guide': return { ...v, key: 'guide', screen: 'guide', bonus: this.bonuses, topics: S.topics, game: S.game, done: !!me.done, otherDone: !!(this.bot ? mate : o)?.done, spoilers: S.spoilers };
       case 'open': case 'boardIntro': case 'doodleIntro': case 'deathIntro': case 'gallery': return { ...v, screen: 'skip', did: me.skip === S.n, text: { open: 'The show is starting', boardIntro: 'The Board: wait for the light, then buzz', doodleIntro: 'Doodle Duel: draw it or guess it', deathIntro: `Sudden Death: you have ${p.lives} lives`, gallery: 'Enjoy the art' }[S.phase] };
       case 'boardPick': return i === S.turn ? { ...v, screen: 'pick', board: S.board.map(c => ({ t: c.title, topic: S.topics.length > 1 ? TOPICS[c.topic].name : '', cells: c.cells.map(Boolean) })) } : { ...v, text: `${o.name} is picking a square` };
       case 'boardRead': return { ...v, screen: 'buzz', on: false, value: q.value, cat: q.cat };

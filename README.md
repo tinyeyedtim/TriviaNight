@@ -7,7 +7,7 @@ A 90s game show for two. Your TV or computer is the stage, and your phones are t
 ## How to play
 1. Open the link on the TV or computer. Click once so the sound can start.
 2. Scan the code with both phones, or open the link on the phones and type the four letters.
-3. Pick your name and your look. Play against each other, on the same team against Jax, or alone against Jax (easy, normal or hard). Then choose the full show, or just one game: The Board, Doodle Duel, Sudden Death or one of the bonus games. The full show can have one bonus game before Sudden Death.
+3. Pick your name and your look. Play against each other, on the same team against Jax, or alone against Jax (easy, normal or hard). Then choose the full show, or just one game: The Board, Doodle Duel, Sudden Death or one of the bonus games. The full show can have as many bonus games as you like before Sudden Death, in the order you tap them.
 
 ## The show, about 20 minutes
 - **Channel Guide:** both of you pick, up to six channels. Tap one to tick exactly the categories you want. Pick just one channel and the whole show is about it.
