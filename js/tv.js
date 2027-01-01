@@ -1,5 +1,5 @@
 // The big screen: runs the show and draws it.
-import { Show, VALUES, GAMES } from './game.js'; import { CASES, PLOT, BONUS, clue } from './bonus.js'; import { LEVELS } from './jax.js'; import { TOPICS, SOON } from './questions.js'; import { TV, newCode } from './net.js'; import { XBOX, Xbox, pen } from './xbox.js'; import { Sound } from './sound.js';
+import { Show, VALUES, GAMES } from './game.js'; import { CASES, PLOT, BONUS, clue } from './bonus.js'; import { LEVELS } from './jax.js'; import { TOPICS, SOON } from './questions.js'; import { TV, newCode } from './net.js'; import { XBOX, Xbox, pen } from './xbox.js'; import { Sound } from './sound.js'; import { Music } from './music.js';
 import { STAGE, me, slimed, host, tv, screenBack, podium, pie, heart, drawing, slimeEdge, soft, ink, oval, INK } from './draw.js';
 if (XBOX) Xbox.start();
 const $ = q => document.querySelector(q), ui = $('#ui'), back = pen($('#back')), fx = pen($('#fx')), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])), COL = ['#1b86ff', '#ff5a48'], DARK = ['#1263c4', '#c1342a'], calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -88,7 +88,7 @@ function draw() { const S = show.S, P = S.players, g = S.phase, pre = g.replace(
   if (g !== 'slime') { if (shownAt) fx.clearRect(0, 0, 1600, 900); shownAt = 0; }
   for (const [k, p] of parts) if (!want.has(k)) { p.e.remove(); parts.delete(k); }
   const o = S.paused ? `<div class="veil"><div class="sh y" style="font-size:130px">PAUSED</div><div class="sh w" style="font-size:44px">Press go on a phone</div></div>` : S.away.length ? `<div class="veil"><div class="sh y" style="font-size:90px">Waiting for ${esc(S.away.map(i => S.folks[i].name).join(' and '))}</div><div class="sh w" style="font-size:44px">Open the phone again. The room is ${code}</div></div>` : ''; if ($('#over').innerHTML !== o) $('#over').innerHTML = o;
-  if (g !== was) { was = g; if (g === 'open' || g === 'boardIntro' || g === 'doodleIntro' || g === 'offerIntro' || g === 'plotIntro') Sound.play('theme'); if (g === 'deathIntro') Sound.play('doom'); } }
+  if (g !== was) { was = g; if (g === 'open' || g === 'boardIntro' || g === 'doodleIntro' || g === 'offerIntro' || g === 'plotIntro') { if (!S.music) Sound.play('theme'); } if (g === 'deathIntro') Sound.play('doom'); } }
 let was = '';
 
 /* ---------- the clock, and the slime ---------- */
@@ -99,7 +99,7 @@ function pour(t) { const x = fx, k = Math.max(0, Math.min(1, (t - 1500) / 900)),
 function sheet(on) { const c = $('#fx'), w = on ? 800 : 1; if (c.width === w) return; c.width = w; c.height = on ? 450 : 1; c.style.display = on ? '' : 'none'; if (on) fx.setTransform(.5, 0, 0, .5, 0, 0); }
 function calmLoop() { step(); const on = show.S.phase === 'slime' && !!shownAt; sheet(on); if (on && !show.held) pour(now() - shownAt); setTimeout(calmLoop, on ? 40 : 100); }
 function loop() { requestAnimationFrame(loop); step(); if (show.S.phase === 'slime' && shownAt && !show.held) pour(calm ? 5000 : now() - shownAt); }
-function step() { const t = now(); show.tick(t); const S = show.S, c = ui.querySelector('.clock i'); if (c && S.until && !show.held) { const left = S.until - t, k = Math.max(0, left / S.len); c.style.width = k * 100 + '%'; const s = Math.ceil(left / 1000); if (s <= 5 && s > 0 && s !== lastTick) { lastTick = s; Sound.play('tick'); } } else lastTick = 0; }
+function step() { const t = now(); show.tick(t); const S = show.S; Music.tune(S.phase, !!show.held, S.music); const c = ui.querySelector('.clock i'); if (c && S.until && !show.held) { const left = S.until - t, k = Math.max(0, left / S.len); c.style.width = k * 100 + '%'; const s = Math.ceil(left / 1000); if (s <= 5 && s > 0 && s !== lastTick) { lastTick = s; Sound.play('tick'); } } else lastTick = 0; }
 if (!XBOX) setInterval(() => { if (document.hidden) step(); }, 250);
 
 /* ---------- the window ---------- */
@@ -113,4 +113,4 @@ const net = new TV(code, { known: w => wires.has(w), onState: s => { if (s === '
   onMessage: (w, d) => { if (d.k === 'join') { const i = typeof d.id === 'string' ? show.join(d.id, d.name, d.look) : -1; if (i < 0) return w.send({ k: 'full' }); for (const [o, k] of wires) if (k === i && o !== w) { wires.delete(o); } wires.set(w, i); Sound.play('click'); tell(); return; } const i = wires.get(w); if (i !== undefined) { show.now = now(); show.act(i, d); } },
   onGone: w => { const i = wires.get(w); if (i === undefined) return; wires.delete(w); if (![...wires.values()].includes(i)) show.left(i); } });
 draw(); XBOX ? calmLoop() : loop();
-if (/[?&]test\b/.test(location.search)) window.TBN = { show, net };
+if (/[?&]test\b/.test(location.search)) window.TBN = { show, net, Music };
