@@ -18,7 +18,7 @@ export const Bonus = {
   miniPick(off = []) { const L = MINIS.filter(k => !off.includes(k)), M = L.filter(k => k !== this.said._mini), k = this.one(M.length ? M : L); this.said._mini = k; return k; },
   toBonus(k) { this.said._bonus = k; this.S.clock = 0; k === 'emoji' ? this.toPlot() : k === 'offer' ? this.toOffer() : this['to_' + k](); },
   afterBonus() { this.S.game === 'show' ? this.nextBonus() : this.finish(); },
-  nextBonus() { const S = this.S, b = this.bonuses[S.bonusAt || 0]; S.bonusAt = (S.bonusAt || 0) + 1; b ? this.toBonus(b) : this.toDeath(); },
+  nextBonus() { const S = this.S, b = this.bonuses[S.bonusAt || 0]; S.bonusAt = (S.bonusAt || 0) + 1; if (b) this.closeRound(b); b ? this.toBonus(b) : this.toDeath(); },
 
   // ---- Jax's Offer: 18 cases, eight questions, four calls
   toOffer() { this.S.offer = { vals: this.shuffle(CASES), open: [], mine: [null, null], heat: [0, 0], sold: [null, null], bid: [null, null], said: [null, null], pick: [null, null], last: [], k: 0, call: 0 }; this.line('offer'); this.go('offerIntro', 14000); },
