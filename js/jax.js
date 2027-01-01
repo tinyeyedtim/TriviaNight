@@ -1,7 +1,7 @@
 // Jax as a player: how much he knows, how fast he is, and what he draws. He never looks at an answer he did not "know".
 import { PUZZLES } from './puzzles.js';
 export const LEVELS = ['Easy', 'Normal', 'Hard'];
-const KNOWS = [[.52, .28, .1], [.74, .48, .26], [.92, .74, .52]], BUZZ = [[3200, 6500], [1900, 4800], [900, 3000]], PLOTS = [.3, .5, .72], MARK = [50, 38, 26];
+const KNOWS = [[.52, .28, .1, .05], [.74, .48, .26, .16], [.92, .74, .52, .38]], BUZZ = [[3200, 6500], [1900, 4800], [900, 3000]], PLOTS = [.3, .5, .72], MARK = [50, 38, 26];
 // everybody has channels they are good at
 const GOOD = ['disney', 'nintendo', 'hits', 'movies', 'food', 'animals'], BAD = ['history', 'geography', 'f1', 'scandal', 'science', 'satc'];
 export const Jax = {

@@ -4,6 +4,11 @@
 export const TOPICS = {
   friends: { name: 'Friends', ch: 4, cats: {
     'The Hangouts': [
+      [4, 'What was Gunther’s job before he worked at Central Perk?', 'Soap opera actor', 'Dancer', 'Cook', 'Bus driver'],
+      [4, 'What is the number of Chandler and Joey’s apartment in later seasons?', '19', '20', '4', '21'],
+      [4, 'Who did Phoebe get her taxi from?', 'Her grandmother', 'Her brother', 'Her father', 'Mike'],
+      [4, 'What was Central Perk before it was a coffee shop?', 'A bar', 'A bank', 'A bakery', 'A bookstore'],
+      [3, 'What is the name of the building superintendent?', 'Mr. Treeger', 'Mr. Heckles', 'Mr. Zelner', 'Mr. Bing'],
       [1, 'What is the name of the coffee shop where they all hang out?', 'Central Perk', "Java Joe's", 'The Daily Grind', 'Café Nervosa'],
       [1, "What color are the walls in Monica's apartment?", 'Purple', 'Yellow', 'Green', 'Red'],
       [1, 'What do Joey and Chandler use as a kitchen table for years?', 'A foosball table', 'A pool table', 'A ping-pong table', 'An air hockey table'],
@@ -13,6 +18,10 @@ export const TOPICS = {
       [3, "For most of the show, what number is on Monica's apartment door?", '20', '19', '14', '7'],
       [3, 'Which neighbor always complained about the noise from upstairs?', 'Mr. Heckles', 'Mr. Treeger', 'Ugly Naked Guy', 'Mr. Geller']],
     'Jobs': [
+      [4, 'Whose brain is put in Joey’s soap opera doctor? Jessica...', 'Lockhart', 'Ashley', 'Graystone', 'Bennett'],
+      [4, 'Which cologne does Joey spray at the store?', 'Bijan for Men', 'Old Spice', 'Brut', 'Drakkar Noir'],
+      [4, 'What is the last name of Rachel’s assistant, Tag?', 'Jones', 'Mitchell', 'Zelner', 'Green'],
+      [4, 'What was Chandler’s job in the office called?', 'Data reconfiguration', 'Network planning', 'Risk control', 'Systems audit'],
       [1, 'What does Ross study for a living?', 'Dinosaurs', 'Volcanoes', 'Stars', 'Insects'],
       [1, 'What does Monica do for work?', 'She is a chef', 'She is a nurse', 'She is a florist', 'She is a lawyer'],
       [1, 'What is Phoebe’s day job for most of the show?', 'Massage therapist', 'Dog walker', 'Yoga teacher', 'Taxi driver'],
@@ -22,6 +31,11 @@ export const TOPICS = {
       [3, 'Which fashion company does Rachel work for after Bloomingdale’s?', 'Ralph Lauren', 'Calvin Klein', 'Donna Karan', 'Tommy Hilfiger'],
       [3, 'Which field does Chandler start over in after quitting his office job?', 'Advertising', 'Real estate', 'Teaching', 'Law']],
     'Love Lives': [
+      [4, 'What is the last name of Janice’s ex-husband, the Mattress King?', 'Litman', 'Goralnik', 'Hosenstein', 'Zelner'],
+      [4, 'What is the name of the woman Carol marries?', 'Susan', 'Sandra', 'Julie', 'Nora'],
+      [4, 'What is the first name of Ross’s student girlfriend?', 'Elizabeth', 'Charlie', 'Mona', 'Julie'],
+      [4, 'What is the name of Chandler’s odd roommate after Joey moves out?', 'Eddie', 'Kip', 'Duncan', 'Barry'],
+      [3, 'What is the last name of Ross’s British wife, Emily?', 'Waltham', 'Chambers', 'Ashworth', 'Pemberton'],
       [1, 'Who is famous for saying "Oh. My. God."?', 'Janice', 'Carol', 'Emily', 'Ursula'],
       [1, 'Whose name does Ross say at the altar when he marries Emily?', 'Rachel', 'Carol', 'Julie', 'Janice', 's'],
       [1, 'Which of the friends does Monica marry?', 'Chandler', 'Joey', 'Ross', 'None of them', 's'],
@@ -31,6 +45,9 @@ export const TOPICS = {
       [3, 'What kind of doctor is Monica’s boyfriend Richard?', 'An eye doctor', 'A heart surgeon', 'A dentist', 'A vet'],
       [3, 'Which country does the scientist David leave Phoebe for?', 'Belarus', 'Finland', 'Peru', 'Iceland']],
     'Guest Stars': [
+      [4, 'Who plays the doctor who delivers Ross and Carol’s baby?', 'Jonathan Silverman', 'George Clooney', 'Noah Wyle', 'Hank Azaria'],
+      [4, 'Who plays Charlie, the professor Joey and Ross both date?', 'Aisha Tyler', 'Gabrielle Union', 'Lauren Tom', 'Anna Faris'],
+      [4, 'Who plays Chandler’s father?', 'Kathleen Turner', 'Morgan Fairchild', 'Christina Pickles', 'Marlo Thomas'],
       [1, 'Who came to Thanksgiving as Will, the man who hated Rachel in high school?', 'Brad Pitt', 'George Clooney', 'Tom Cruise', 'Ben Affleck'],
       [1, 'Who plays Mike, Phoebe’s boyfriend in the last seasons?', 'Paul Rudd', 'Ben Stiller', 'Hank Azaria', 'Jon Favreau'],
       [2, 'Who plays Richard, the man with the mustache?', 'Tom Selleck', 'Elliott Gould', 'Alec Baldwin', 'Burt Reynolds'],
@@ -39,6 +56,10 @@ export const TOPICS = {
       [3, 'Who plays Jack Geller, the dad?', 'Elliott Gould', 'Ron Leibman', 'Tom Selleck', 'Alan Alda'],
       [3, 'Christina Applegate plays which of Rachel’s sisters?', 'Amy', 'Jill', 'Emma', 'Mindy']],
     'Names': [
+      [4, 'What are the names of Frank’s triplets: Leslie, Chandler and...?', 'Frank Jr. Jr.', 'Joey', 'Phoebe', 'Alice'],
+      [4, 'What is the name of Phoebe’s birth mother?', 'Phoebe', 'Lily', 'Ursula', 'Frances'],
+      [4, 'Who had saved the baby name Emma for herself?', 'Monica', 'Phoebe', 'Jill', 'Janice'],
+      [4, 'What last name does Phoebe choose when she changes her name?', 'Bananahammock', 'Hannigan', 'Phalange', 'Crapbag'],
       [1, 'What is Ross and Monica’s last name?', 'Geller', 'Green', 'Bing', 'Buffay'],
       [1, 'What is Phoebe’s twin sister called?', 'Ursula', 'Lily', 'Regina', 'Amy'],
       [1, 'What was the name of Ross’s monkey?', 'Marcel', 'Maurice', 'Clyde', 'Hugsy'],
@@ -48,6 +69,11 @@ export const TOPICS = {
       [3, 'What is the name of Joey’s stuffed penguin?', 'Hugsy', 'Waddles', 'Pingu', 'Bobo'],
       [3, 'What is the name of Joey’s agent?', 'Estelle', 'Gladys', 'Bitsy', 'Doris']],
     'Famous Moments': [
+      [4, 'Which song makes baby Emma laugh for the first time?', '"Baby Got Back"', '"Ice Ice Baby"', '"Smelly Cat"', '"YMCA"'],
+      [4, 'What does Ross ask in the tie-breaker that loses the girls the apartment?', 'What is Chandler’s job?', 'Who is Joey’s agent?', 'What is Monica’s weight?', 'Where is Ross’s monkey?'],
+      [4, 'What is the name of Ross’s college band with Chandler?', 'Way, No Way', 'The Dinosaurs', 'Sound Wave', 'Hot Fossils'],
+      [3, 'In what city did Chandler and Monica first get together?', 'London', 'New York', 'Las Vegas', 'Barbados'],
+      [3, 'How many pages is Rachel’s letter to Ross, front and back?', '18', '8', '12', '24'],
       [1, 'What does Ross yell while carrying a couch up the stairs?', 'Pivot!', 'Lift!', 'Turn!', 'Freeze!'],
       [1, 'Which animal is Phoebe’s most famous song about?', 'A cat', 'A dog', 'A rat', 'A cow'],
       [1, 'What does Joey never share?', 'Food', 'Clothes', 'Secrets', 'The remote'],
@@ -60,6 +86,10 @@ export const TOPICS = {
 
   potter: { name: 'Harry Potter', ch: 9, cats: {
     'Hogwarts': [
+      [4, 'What do you tickle to get into the Hogwarts kitchen?', 'A pear', 'A feather', 'A dragon', 'A portrait’s toe'],
+      [4, 'Which ghost teaches History of Magic?', 'Professor Binns', 'The Fat Friar', 'The Bloody Baron', 'Nearly Headless Nick'],
+      [4, 'On which floor is the Room of Requirement?', 'The seventh', 'The third', 'The fifth', 'The second'],
+      [3, 'What is the first name of the founder of Slytherin?', 'Salazar', 'Godric', 'Severus', 'Cygnus'],
       [1, 'Which animal stands for Slytherin?', 'A snake', 'A lion', 'A badger', 'An eagle'],
       [1, 'Which platform does the Hogwarts Express leave from?', '9 3/4', '7 1/2', '10 1/4', '13'],
       [1, 'Who runs Hogwarts when Harry first arrives?', 'Dumbledore', 'Snape', 'McGonagall', 'Lockhart'],
@@ -69,6 +99,10 @@ export const TOPICS = {
       [3, 'The school motto says never to tickle a sleeping what?', 'Dragon', 'Giant', 'Troll', 'Wizard'],
       [3, 'What is the Ravenclaw ghost called?', 'The Grey Lady', 'The White Widow', 'The Fat Lady', 'The Silent Sister']],
     'Spells': [
+      [4, 'Which spell hangs a person in the air by the ankle?', 'Levicorpus', 'Locomotor', 'Impedimenta', 'Rictusempra'],
+      [4, 'Which dangerous spell did Snape invent "for enemies"?', 'Sectumsempra', 'Confringo', 'Diffindo', 'Reducto'],
+      [4, 'Which spell makes a person’s teeth grow?', 'Densaugeo', 'Tarantallegra', 'Furnunculus', 'Rictusempra'],
+      [3, 'Which spell makes a light go out at the wand tip?', 'Nox', 'Lumos', 'Finite', 'Silencio'],
       [1, 'What does Lumos do?', 'Makes light', 'Opens a door', 'Lifts a feather', 'Starts a fire'],
       [1, 'Which spell knocks the wand out of someone’s hand?', 'Expelliarmus', 'Lumos', 'Accio', 'Reparo'],
       [1, 'What does Wingardium Leviosa do?', 'Makes things float', 'Makes things vanish', 'Makes things grow', 'Makes things talk'],
@@ -78,6 +112,10 @@ export const TOPICS = {
       [3, 'What does Morsmordre put in the sky?', 'The Dark Mark', 'A thunderstorm', 'A Patronus', 'Fireworks'],
       [3, 'What does Muffliato do to people nearby?', 'Fills their ears with buzzing', 'Ties their shoes together', 'Makes them sneeze', 'Puts them to sleep']],
     'Creatures': [
+      [4, 'What new name does Hagrid give Buckbeak to hide him?', 'Witherwings', 'Stormfeather', 'Skywing', 'Greywing'],
+      [4, 'What is the name of Aragog’s wife?', 'Mosag', 'Arachne', 'Shelob', 'Nagini'],
+      [4, 'What is Hagrid’s baby dragon called after they learn it is a girl?', 'Norberta', 'Nora', 'Noreen', 'Norma'],
+      [3, 'What kind of creature is Firenze?', 'A centaur', 'A hippogriff', 'A giant', 'A goblin'],
       [1, 'What kind of animal is Hedwig?', 'An owl', 'A cat', 'A rat', 'A toad'],
       [1, 'How many heads does Fluffy have?', 'Three', 'Two', 'Five', 'Seven'],
       [1, 'What is the name of Hermione’s cat?', 'Crookshanks', 'Mrs. Norris', 'Scabbers', 'Trevor'],
@@ -87,6 +125,10 @@ export const TOPICS = {
       [3, 'Which dragon does Harry face in the Triwizard Tournament?', 'Hungarian Horntail', 'Swedish Short-Snout', 'Chinese Fireball', 'Common Welsh Green'],
       [3, 'Who can see a thestral?', 'People who have seen death', 'Only pure-blood wizards', 'Only Slytherins', 'People under a spell']],
     'People': [
+      [4, 'What is the first name of Neville’s grandmother?', 'Augusta', 'Arabella', 'Griselda', 'Minerva'],
+      [4, 'What was the last name of Harry’s mother before she married?', 'Evans', 'Prewett', 'Figg', 'Dursley'],
+      [4, 'What is Luna’s father’s first name?', 'Xenophilius', 'Lysander', 'Phineas', 'Amos'],
+      [3, 'What is Dumbledore’s brother called?', 'Aberforth', 'Percival', 'Elphias', 'Alphard'],
       [1, 'What is the name of Ron’s little sister?', 'Ginny', 'Luna', 'Fleur', 'Lavender'],
       [1, 'Who is Harry’s godfather?', 'Sirius Black', 'Remus Lupin', 'Hagrid', 'Arthur Weasley'],
       [1, 'What is the name of Harry’s cousin?', 'Dudley', 'Vernon', 'Neville', 'Percy'],
@@ -96,6 +138,10 @@ export const TOPICS = {
       [3, 'What is Tonks’s first name?', 'Nymphadora', 'Andromeda', 'Narcissa', 'Pandora'],
       [3, 'Which magazine does Luna’s father put out?', 'The Quibbler', 'The Daily Prophet', 'Witch Weekly', 'The Wand Report']],
     'Magic Stuff': [
+      [3, 'What does a Pensieve hold?', 'Memories', 'Prophecies', 'Potions', 'Souls'],
+      [4, 'How many Knuts make one silver Sickle?', '29', '17', '21', '50'],
+      [4, 'How many uses of dragon’s blood did Dumbledore discover?', '12', '7', '9', '13'],
+      [3, 'Which potion brings pure luck?', 'Felix Felicis', 'Amortentia', 'Veritaserum', 'Polyjuice'],
       [1, 'What are the gold coins of the wizard world called?', 'Galleons', 'Sickles', 'Knuts', 'Crowns'],
       [1, 'Which map shows where everyone at school is?', 'The Marauder’s Map', 'The Moony Map', 'The Mirror Map', 'The Merlin Map'],
       [1, 'Which potion makes you look like someone else?', 'Polyjuice Potion', 'Veritaserum', 'Amortentia', 'Pepperup Potion'],
@@ -105,6 +151,9 @@ export const TOPICS = {
       [3, 'How many silver Sickles make one gold Galleon?', '17', '10', '12', '29'],
       [3, 'How do you calm The Monster Book of Monsters?', 'Stroke its spine', 'Feed it paper', 'Sing to it', 'Turn it upside down']],
     'Quidditch and Beyond': [
+      [4, 'Which team does Ginny play for after school?', 'The Holyhead Harpies', 'Puddlemere United', 'The Chudley Cannons', 'The Montrose Magpies'],
+      [4, 'Which team does Ron love?', 'The Chudley Cannons', 'Puddlemere United', 'The Holyhead Harpies', 'The Wimbourne Wasps'],
+      [3, 'Which position does Ron play?', 'Keeper', 'Seeker', 'Beater', 'Chaser'],
       [1, 'Which position does Harry play?', 'Seeker', 'Keeper', 'Beater', 'Chaser'],
       [1, 'How many points is the Golden Snitch worth?', '150', '50', '100', '500'],
       [2, 'How many players are on a Quidditch team?', 'Seven', 'Five', 'Nine', 'Eleven'],
@@ -114,6 +163,11 @@ export const TOPICS = {
       [3, 'Who does Harry take to the Yule Ball?', 'Parvati Patil', 'Cho Chang', 'Ginny Weasley', 'Luna Lovegood'],
       [3, 'Who kills the snake Nagini?', 'Neville', 'Ron', 'Hermione', 'Harry', 's']],
     'The Sorcerer’s Stone': [
+      [4, 'How does Hagrid get the dragon egg?', 'He wins it at cards', 'He buys it', 'He finds it', 'It is a gift'],
+      [4, 'What is the name of the centaur who saves Harry in the forest?', 'Firenze', 'Bane', 'Ronan', 'Magorian'],
+      [4, 'Which plant guards the Stone, right under the trapdoor?', 'Devil’s Snare', 'Mandrake', 'Bubotuber', 'Venomous Tentacula'],
+      [4, 'What is the number of the Gringotts vault that held the Stone?', '713', '394', '687', '719'],
+      [3, 'What does Dumbledore say he sees in the Mirror of Erised?', 'Thick wool socks', 'His sister', 'The Stone', 'Nothing at all'],
       [1, 'Where does Harry sleep at the Dursleys’ house?', 'A cupboard under the stairs', 'The attic', 'The garage', 'The basement'],
       [1, 'Who tells Harry that he is a wizard?', 'Hagrid', 'Dumbledore', 'Ron', 'McGonagall'],
       [2, 'What is the name of the wizard bank?', 'Gringotts', 'Ollivanders', 'Borgin and Burkes', 'Flourish and Blotts'],
@@ -121,6 +175,11 @@ export const TOPICS = {
       [3, 'Who made the Sorcerer’s Stone?', 'Nicolas Flamel', 'Merlin', 'Albus Dumbledore', 'Salazar Slytherin'],
       [3, 'Who has Voldemort’s face on the back of his head?', 'Quirrell', 'Snape', 'Filch', 'Lockhart', 's']],
     'The Chamber of Secrets': [
+      [4, 'Whose ghost party do they go to on Halloween?', 'Nearly Headless Nick’s', 'The Bloody Baron’s', 'Peeves’s', 'Moaning Myrtle’s'],
+      [3, 'What does Hermione turn into when her potion goes wrong?', 'Half a cat', 'Half an owl', 'Half a rat', 'Half a toad'],
+      [4, 'What is Tom Riddle’s middle name?', 'Marvolo', 'Morfin', 'Mordred', 'Salazar'],
+      [4, 'What is the name of the shop in Knockturn Alley where Harry lands?', 'Borgin and Burkes', 'Dervish and Banges', 'Flourish and Blotts', 'Gladrags'],
+      [3, 'What kind of car is the flying car?', 'A Ford Anglia', 'A Mini Cooper', 'A Morris Minor', 'A Triumph Herald'],
       [1, 'How do Harry and Ron get to school when they miss the train?', 'A flying car', 'A broom', 'A dragon', 'A magic carpet'],
       [1, 'What is the name of the house-elf who warns Harry?', 'Dobby', 'Kreacher', 'Winky', 'Griphook'],
       [2, 'Which vain teacher loves his own picture?', 'Gilderoy Lockhart', 'Horace Slughorn', 'Remus Lupin', 'Alastor Moody'],
@@ -128,6 +187,11 @@ export const TOPICS = {
       [3, 'Which plant has a scream that can kill?', 'Mandrake', 'Gillyweed', 'Devil’s Snare', 'Wolfsbane'],
       [3, 'What is the name of Dumbledore’s phoenix?', 'Fawkes', 'Fang', 'Errol', 'Hermes']],
     'The Prisoner of Azkaban': [
+      [4, 'What is the name of the executioner sent for Buckbeak?', 'Macnair', 'Crabbe', 'Yaxley', 'Dolohov'],
+      [4, 'What is the name of the knight in the painting who guards the tower?', 'Sir Cadogan', 'Sir Nicholas', 'Sir Patrick', 'Sir Lancelot'],
+      [3, 'Which of the Marauders is called Prongs?', 'James', 'Sirius', 'Lupin', 'Pettigrew'],
+      [3, 'Who is Padfoot?', 'Sirius', 'Lupin', 'James', 'Pettigrew'],
+      [3, 'What is the name of the Knight Bus conductor?', 'Stan Shunpike', 'Ernie Macmillan', 'Mundungus Fletcher', 'Dedalus Diggle'],
       [1, 'Which hooded creatures guard Azkaban?', 'Dementors', 'Boggarts', 'Goblins', 'Death Eaters'],
       [1, 'What is the purple three-decker bus called?', 'The Knight Bus', 'The Night Owl', 'The Magic Bus', 'The Hogwarts Bus'],
       [2, 'What does Hermione use to be in two classes at once?', 'A Time-Turner', 'A Portkey', 'A Pensieve', 'A potion'],
@@ -135,6 +199,10 @@ export const TOPICS = {
       [3, 'Which animal is Harry’s Patronus?', 'A stag', 'An otter', 'A wolf', 'A lion'],
       [3, 'Who is Ron’s rat really?', 'Peter Pettigrew', 'Sirius Black', 'Barty Crouch Jr.', 'Lucius Malfoy', 's']],
     'The Goblet of Fire': [
+      [4, 'Who was the old gardener killed by Voldemort at the start?', 'Frank Bryce', 'Bob Ogden', 'Morfin Gaunt', 'Amos Diggory'],
+      [4, 'How much gold does the Triwizard winner get, in Galleons?', '1,000', '500', '5,000', '10,000'],
+      [4, 'What is the name of Barty Crouch’s house-elf?', 'Winky', 'Hokey', 'Kreacher', 'Dobby'],
+      [3, 'Which school does Viktor Krum go to?', 'Durmstrang', 'Beauxbatons', 'Ilvermorny', 'Uagadou'],
       [1, 'How many tasks are in the Triwizard Tournament?', 'Three', 'Two', 'Five', 'Seven'],
       [1, 'Who is the other champion from Hogwarts?', 'Cedric Diggory', 'Draco Malfoy', 'Neville Longbottom', 'Oliver Wood'],
       [2, 'What is the name of the French magic school?', 'Beauxbatons', 'Durmstrang', 'Ilvermorny', 'Castelobruxo'],
@@ -143,6 +211,9 @@ export const TOPICS = {
       [3, 'What is Hermione’s club for house-elf rights called?', 'S.P.E.W.', 'E.L.F.', 'D.A.', 'H.E.L.P.'],
       [3, 'Who is pretending to be Mad-Eye Moody?', 'Barty Crouch Jr.', 'Peter Pettigrew', 'Lucius Malfoy', 'Igor Karkaroff', 's']],
     'The Order of the Phoenix': [
+      [4, 'Who betrays Dumbledore’s Army?', 'Marietta Edgecombe', 'Cho Chang', 'Zacharias Smith', 'Lavender Brown'],
+      [4, 'What must Harry write with Umbridge’s cruel pen?', 'I must not tell lies', 'I must not break rules', 'I will obey', 'I am a liar'],
+      [4, 'What is the name of the healer hospital?', 'St Mungo’s', 'St Oswald’s', 'St Brutus’s', 'St Hedwig’s'],
       [1, 'Which cruel teacher wears pink and loves kittens?', 'Dolores Umbridge', 'Sybill Trelawney', 'Rita Skeeter', 'Narcissa Malfoy'],
       [1, 'What is Harry’s secret defense club called?', 'Dumbledore’s Army', 'Potter’s Pals', 'The Marauders', 'The Inquisitors'],
       [2, 'Which street is the Order’s secret house on?', 'Grimmauld Place', 'Privet Drive', 'Diagon Alley', 'Spinner’s End'],
@@ -151,6 +222,10 @@ export const TOPICS = {
       [3, 'What are the big fifth-year exams called?', 'O.W.L.s', 'N.E.W.T.s', 'S.P.E.L.L.s', 'W.A.N.D.s'],
       [3, 'Who falls through the veil?', 'Sirius Black', 'Remus Lupin', 'Mad-Eye Moody', 'Tonks', 's']],
     'The Half-Blood Prince': [
+      [4, 'Which rich old witch did young Tom Riddle rob?', 'Hepzibah Smith', 'Bathilda Bagshot', 'Griselda Marchbanks', 'Helena Ravenclaw'],
+      [4, 'What was Snape’s mother’s first name?', 'Eileen', 'Merope', 'Petunia', 'Irma'],
+      [4, 'What was the last name of Voldemort’s mother’s family?', 'Gaunt', 'Peverell', 'Black', 'Lestrange'],
+      [3, 'Which professor likes to collect famous students?', 'Slughorn', 'Sprout', 'Flitwick', 'Vector'],
       [1, 'Where does Harry find the Prince’s notes?', 'In a Potions book', 'In a diary', 'On a map', 'On a wall'],
       [1, 'Which girl calls Ron "Won-Won"?', 'Lavender Brown', 'Cho Chang', 'Pansy Parkinson', 'Padma Patil'],
       [1, 'Who is the Half-Blood Prince?', 'Snape', 'Voldemort', 'Sirius', 'Draco', 's'],
@@ -159,6 +234,10 @@ export const TOPICS = {
       [3, 'Which promise does Snape make with Draco’s mother?', 'The Unbreakable Vow', 'The Blood Oath', 'The Silent Pact', 'The Dark Promise'],
       [3, 'What does Draco spend the year fixing?', 'A Vanishing Cabinet', 'A broomstick', 'A flying carpet', 'A broken mirror']],
     'The Deathly Hallows': [
+      [4, 'Who wrote A History of Magic and lived in Godric’s Hollow?', 'Bathilda Bagshot', 'Rita Skeeter', 'Newt Scamander', 'Miranda Goshawk'],
+      [4, 'Who kills Bellatrix?', 'Molly Weasley', 'Neville', 'Hermione', 'Ginny', 's'],
+      [4, 'What is the secret radio show called?', 'Potterwatch', 'Order FM', 'Wizard Hour', 'Phoenix Call'],
+      [4, 'What wood is Harry’s own wand made of?', 'Holly', 'Yew', 'Oak', 'Willow'],
       [1, 'How many Deathly Hallows are there?', 'Three', 'Two', 'Seven', 'Four'],
       [1, 'What is the most powerful wand called?', 'The Elder Wand', 'The Holly Wand', 'The King’s Wand', 'The Dark Wand'],
       [2, 'What does Dumbledore leave to Ron?', 'The Deluminator', 'A Golden Snitch', 'A sword', 'A book of stories'],
@@ -166,6 +245,10 @@ export const TOPICS = {
       [3, 'In which village did Harry’s parents live?', 'Godric’s Hollow', 'Hogsmeade', 'Little Whinging', 'Ottery St. Catchpole'],
       [3, 'Who wrote down the story of the three brothers?', 'Beedle the Bard', 'Bathilda Bagshot', 'Rita Skeeter', 'Newt Scamander']],
     'The Movies': [
+      [4, 'Which castle did they use for the first flying lesson?', 'Alnwick', 'Windsor', 'Edinburgh', 'Bamburgh'],
+      [4, 'Who plays Professor Slughorn?', 'Jim Broadbent', 'David Thewlis', 'Timothy Spall', 'Jason Isaacs'],
+      [4, 'Who directed the movie of The Goblet of Fire?', 'Mike Newell', 'Alfonso Cuarón', 'David Yates', 'Chris Columbus'],
+      [3, 'Who wrote the famous "Hedwig’s Theme"?', 'John Williams', 'Hans Zimmer', 'Danny Elfman', 'Alexandre Desplat'],
       [1, 'Who plays Harry in the movies?', 'Daniel Radcliffe', 'Rupert Grint', 'Tom Felton', 'Elijah Wood'],
       [1, 'Who plays Hermione in the movies?', 'Emma Watson', 'Emma Stone', 'Bonnie Wright', 'Evanna Lynch'],
       [2, 'Who plays Snape in the movies?', 'Alan Rickman', 'Ralph Fiennes', 'Jason Isaacs', 'Gary Oldman'],
@@ -173,6 +256,10 @@ export const TOPICS = {
       [3, 'Who directed the first two movies?', 'Chris Columbus', 'David Yates', 'Alfonso Cuarón', 'Mike Newell'],
       [3, 'Who took over as Dumbledore in the third movie?', 'Michael Gambon', 'Richard Harris', 'Ian McKellen', 'Jim Broadbent']],
     'Fantastic Beasts': [
+      [4, 'What is the first name of the baker, Kowalski?', 'Jacob', 'Joseph', 'Henry', 'Abel'],
+      [4, 'What is the first name of Newt’s brother?', 'Theseus', 'Perseus', 'Leander', 'Orion'],
+      [4, 'What is the American school of magic called?', 'Ilvermorny', 'Durmstrang', 'Castelobruxo', 'Mahoutokoro'],
+      [3, 'What is the name of Newt’s treasure-loving beast?', 'The Niffler', 'The Bowtruckle', 'The Demiguise', 'The Occamy'],
       [1, 'Who is the hero of Fantastic Beasts?', 'Newt Scamander', 'Percival Graves', 'Theseus Black', 'Rubeus Hagrid'],
       [1, 'In which city does the first Fantastic Beasts take place?', 'New York', 'London', 'Paris', 'Boston'],
       [2, 'What does the Niffler love to steal?', 'Shiny things', 'Cheese', 'Socks', 'Books'],
@@ -180,6 +267,11 @@ export const TOPICS = {
       [3, 'What do American wizards call people without magic?', 'No-Majs', 'Muggles', 'Normals', 'Squibs'],
       [3, 'Who plays young Dumbledore?', 'Jude Law', 'Johnny Depp', 'Colin Farrell', 'Ewan McGregor']],
     'Games, Stage and Parks': [
+      [4, 'Since which year B.C. has Ollivanders made wands?', '382', '100', '731', '990'],
+      [4, 'What is the name of the villain goblin in Hogwarts Legacy?', 'Ranrok', 'Griphook', 'Bogrod', 'Gornuk'],
+      [3, 'In which city did the Cursed Child play open first?', 'London', 'Edinburgh', 'New York', 'Dublin'],
+      [3, 'What is the name of Draco’s son in the stage play?', 'Scorpius', 'Albus', 'Lucius', 'Cygnus'],
+      [3, 'In which century does Hogwarts Legacy take place?', 'The 1800s', 'The 1600s', 'The 1700s', 'The 1900s'],
       [1, 'What is the big 2023 Hogwarts video game called?', 'Hogwarts Legacy', 'Wizards Unite', 'Hogwarts Mystery', 'Quidditch Champions'],
       [1, 'What is the famous sweet drink of the wizard world?', 'Butterbeer', 'Pumpkin soda', 'Dragon milk', 'Witch cola'],
       [2, 'What is the Harry Potter stage play called?', 'The Cursed Child', 'The Lost Wizard', 'The Final Spell', 'The Dark Mark'],
@@ -190,6 +282,11 @@ export const TOPICS = {
 
   thrones: { name: 'Game of Thrones', ch: 13, cats: {
     'Great Houses': [
+      [3, 'Which family rules the Twins bridge?', 'Frey', 'Tully', 'Umber', 'Hornwood'],
+      [4, 'Which house has a black bear on its banner?', 'Mormont', 'Umber', 'Karstark', 'Manderly'],
+      [3, 'Which house’s words are "Growing Strong"?', 'Tyrell', 'Tully', 'Frey', 'Mormont'],
+      [3, 'Which house’s words are "We Do Not Sow"?', 'Greyjoy', 'Arryn', 'Bolton', 'Karstark'],
+      [3, 'What are the words of House Lannister, officially?', 'Hear Me Roar', 'Fire and Blood', 'Growing Strong', 'Ours Is the Fury'],
       [1, 'Which animal stands for House Stark?', 'A direwolf', 'A bear', 'A stag', 'A lion'],
       [1, 'Which animal stands for House Lannister?', 'A lion', 'A dragon', 'A wolf', 'An eagle'],
       [2, 'Which animal stands for House Baratheon?', 'A stag', 'A boar', 'A bull', 'A horse'],
@@ -198,6 +295,8 @@ export const TOPICS = {
       [3, 'What is on the Bolton banner?', 'A flayed man', 'A black dog', 'A broken sword', 'A burning tree'],
       [3, 'Which animal stands for House Tully?', 'A trout', 'A falcon', 'A fox', 'A turtle']],
     'Places': [
+      [4, 'What is the largest castle in Westeros, half melted by dragons?', 'Harrenhal', 'Dragonstone', 'Riverrun', 'The Twins'],
+      [4, 'What is the seat of House Martell?', 'Sunspear', 'Storm’s End', 'Casterly Rock', 'Pyke'],
       [1, 'What is the name of the Stark family’s castle?', 'Winterfell', 'Dragonstone', 'Harrenhal', 'Riverrun'],
       [1, 'Where is the Iron Throne?', 'King’s Landing', 'Winterfell', 'Meereen', 'Oldtown'],
       [1, 'What does the Night’s Watch guard?', 'The Wall', 'The Iron Bank', 'The dragons', 'The harbor'],
@@ -206,6 +305,9 @@ export const TOPICS = {
       [3, 'Which castle belongs to the Tyrells?', 'Highgarden', 'Sunspear', 'Horn Hill', 'Riverrun'],
       [3, 'Where does Catelyn’s sister Lysa live?', 'The Eyrie', 'The Twins', 'Pyke', 'Moat Cailin']],
     'Beasts': [
+      [3, 'What is the name of Sansa’s direwolf?', 'Lady', 'Nymeria', 'Summer', 'Ghost'],
+      [3, 'What is Robb’s direwolf called?', 'Grey Wind', 'Summer', 'Ghost', 'Lady'],
+      [4, 'What is the name of the biggest dragon of the old Targaryen kings?', 'Balerion', 'Vhagar', 'Meraxes', 'Syrax'],
       [1, 'How many dragons hatch for Daenerys?', 'Three', 'One', 'Two', 'Five'],
       [1, 'What do the Dothraki ride?', 'Horses', 'Camels', 'Elephants', 'Wolves'],
       [2, 'What is the name of Jon Snow’s direwolf?', 'Ghost', 'Summer', 'Grey Wind', 'Lady'],
@@ -214,6 +316,9 @@ export const TOPICS = {
       [3, 'Which dragon ends up with the Night King?', 'Viserion', 'Rhaegal', 'Drogon', 'Vhagar', 's'],
       [3, 'What did little Rickon name his direwolf?', 'Shaggydog', 'Grey Wind', 'Summer', 'Fang']],
     'Famous Words': [
+      [4, 'What are the words of House Arryn?', 'As High as Honor', 'Winter Is Coming', 'Unbowed, Unbent', 'Here We Stand'],
+      [4, 'What is the name of the sword of House Stark?', 'Ice', 'Oathkeeper', 'Heartsbane', 'Dawn'],
+      [3, 'Who says "Chaos is a ladder"?', 'Littlefinger', 'Varys', 'Tyrion', 'Cersei'],
       [1, 'What are the words of House Stark?', 'Winter Is Coming', 'Fire and Blood', 'Hear Me Roar', 'Growing Strong'],
       [1, 'According to Ygritte, what does Jon Snow know?', 'Nothing', 'Everything', 'Too much', 'The way home'],
       [1, 'What does a Lannister always pay?', 'His debts', 'His soldiers', 'His taxes', 'His respects'],
@@ -222,6 +327,10 @@ export const TOPICS = {
       [3, 'What is the right answer to "Valar morghulis"?', 'Valar dohaeris', 'Valar dracarys', 'Not today', 'Winter is coming'],
       [3, 'Whose words are "Unbowed, Unbent, Unbroken"?', 'House Martell', 'House Arryn', 'House Mormont', 'House Tarly']],
     'Characters': [
+      [4, 'What is the name of Gilly’s father?', 'Craster', 'Tormund', 'Mance', 'Orell'],
+      [4, 'What is the first name of the Onion Knight?', 'Davos', 'Stannis', 'Barristan', 'Jaqen'],
+      [4, 'What is the Hound’s first name?', 'Sandor', 'Gregor', 'Beric', 'Thoros'],
+      [3, 'What is the real name of Littlefinger?', 'Petyr Baelish', 'Davos Seaworth', 'Jorah Mormont', 'Roose Bolton'],
       [1, 'Who is called the Mother of Dragons?', 'Daenerys', 'Cersei', 'Sansa', 'Melisandre'],
       [1, 'What is Hodor’s favorite word?', 'Hodor', 'Winter', 'Bran', 'No'],
       [1, 'What is Sandor Clegane’s nickname?', 'The Hound', 'The Mountain', 'The Bear', 'The Viper'],
@@ -231,6 +340,10 @@ export const TOPICS = {
       [3, 'Which island is Brienne from?', 'Tarth', 'Pyke', 'Dragonstone', 'Bear Island'],
       [3, 'What is Samwell’s last name?', 'Tarly', 'Tully', 'Tyrell', 'Payne']],
     'The Cast': [
+      [3, 'Who plays Ramsay Bolton?', 'Iwan Rheon', 'Alfie Allen', 'Joe Dempsie', 'Finn Jones'],
+      [4, 'Who plays Tywin Lannister?', 'Charles Dance', 'Liam Cunningham', 'Iain Glen', 'Stephen Dillane'],
+      [3, 'Who plays Brienne?', 'Gwendoline Christie', 'Rose Leslie', 'Indira Varma', 'Nathalie Emmanuel'],
+      [4, 'Which singer pops up as a soldier in season 7?', 'Ed Sheeran', 'Chris Martin', 'Sam Smith', 'Hozier'],
       [1, 'Who plays Jon Snow?', 'Kit Harington', 'Richard Madden', 'Alfie Allen', 'Sean Bean'],
       [1, 'Who plays Tyrion?', 'Peter Dinklage', 'Warwick Davis', 'Iain Glen', 'Charles Dance'],
       [1, 'Who plays Khal Drogo?', 'Jason Momoa', 'Dave Bautista', 'Vin Diesel', 'Dwayne Johnson'],
@@ -239,6 +352,11 @@ export const TOPICS = {
       [3, 'Who plays Oberyn, the Red Viper?', 'Pedro Pascal', 'Oscar Isaac', 'Diego Luna', 'Michiel Huisman'],
       [3, 'Who plays Olenna Tyrell?', 'Diana Rigg', 'Maggie Smith', 'Judi Dench', 'Helen Mirren']],
     'Big Moments': [
+      [4, 'In which battle does wildfire burn Stannis’s fleet?', 'Blackwater Bay', 'Castle Black', 'Hardhome', 'Winterfell'],
+      [3, 'At which castle does the Red Wedding happen?', 'The Twins', 'Riverrun', 'The Dreadfort', 'Harrenhal'],
+      [4, 'Which building does Cersei blow up with her enemies inside?', 'The Sept of Baelor', 'The Citadel', 'The Red Keep', 'The Dragonpit', 's'],
+      [3, 'What does Hodor’s name come from?', 'Hold the door', 'Hot iron', 'Home road', 'His old horse', 's'],
+      [3, 'What poison kills King Joffrey?', 'The Strangler', 'Greyscale', 'Milk of the poppy', 'Nightshade', 's'],
       [1, 'Who is poisoned at his own wedding?', 'Joffrey', 'Robb', 'Tyrion', 'Renly', 's'],
       [1, 'Who loses his sword hand?', 'Jaime', 'Jon', 'Theon', 'Bronn', 's'],
       [2, 'Who kills the Night King?', 'Arya', 'Jon', 'Daenerys', 'Bran', 's'],
@@ -250,6 +368,9 @@ export const TOPICS = {
 
   movies: { name: 'Movies', ch: 21, cats: {
     'Famous Lines': [
+      [4, '"I am big. It’s the pictures that got small." Which movie?', 'Sunset Boulevard', 'All About Eve', 'Singin’ in the Rain', 'Citizen Kane'],
+      [4, '"Badges? We ain’t got no badges!" Which movie?', 'The Treasure of the Sierra Madre', 'The Magnificent Seven', 'High Noon', 'Rio Bravo'],
+      [3, '"Forget it, Jake." Which 1974 movie?', 'Chinatown', 'L.A. Confidential', 'Serpico', 'The Conversation'],
       [1, '"I’ll be back."', 'The Terminator', 'RoboCop', 'Predator', 'Die Hard'],
       [1, '"I see dead people."', 'The Sixth Sense', 'The Others', 'Ghost', 'Poltergeist'],
       [1, '"You’re gonna need a bigger boat."', 'Jaws', 'Titanic', 'The Perfect Storm', 'Moby Dick'],
@@ -259,6 +380,9 @@ export const TOPICS = {
       [3, '"I’m walkin’ here!"', 'Midnight Cowboy', 'Taxi Driver', 'Serpico', 'Mean Streets'],
       [3, '"Leave the gun. Take the cannoli."', 'The Godfather', 'Casino', 'Donnie Brasco', 'The Untouchables']],
     'Cartoons': [
+      [4, 'In which cartoon does a boy called Hogarth find a robot?', 'The Iron Giant', 'Treasure Planet', 'Big Hero 6', 'Titan A.E.'],
+      [4, 'What is the name of the kingdom in Tangled?', 'Corona', 'Arendelle', 'Genovia', 'Auradon'],
+      [3, 'What does the rat cook in Ratatouille’s big review scene?', 'Ratatouille', 'Onion soup', 'An omelet', 'Beef stew'],
       [1, 'What kind of fish is Nemo?', 'A clownfish', 'A goldfish', 'A blue tang', 'A pufferfish'],
       [1, 'What is the name of the snowman in Frozen?', 'Olaf', 'Sven', 'Hans', 'Kristoff'],
       [1, 'What lifts the house in Up?', 'Balloons', 'A tornado', 'A helicopter', 'Birds'],
@@ -268,6 +392,9 @@ export const TOPICS = {
       [3, 'Which city does the family move to in Inside Out?', 'San Francisco', 'Minneapolis', 'Seattle', 'Chicago'],
       [3, 'What is the name of Jasmine’s tiger in Aladdin?', 'Rajah', 'Abu', 'Iago', 'Shere']],
     'Oscar Night': [
+      [4, 'Who has won the most best director Oscars, with four?', 'John Ford', 'Steven Spielberg', 'Frank Capra', 'William Wyler'],
+      [4, 'Which movie won the very first Oscar for best picture?', 'Wings', 'Sunrise', 'The Jazz Singer', 'Metropolis'],
+      [3, 'Which movie shares the record of 11 Oscars with Ben-Hur and Titanic?', 'The Return of the King', 'Gone with the Wind', 'Gladiator', 'West Side Story'],
       [1, 'Which movie about a ship won 11 Oscars?', 'Titanic', 'Master and Commander', 'The Poseidon Adventure', 'Captain Phillips'],
       [1, 'Which role won Heath Ledger an Oscar?', 'The Joker', 'Loki', 'The Riddler', 'Bane'],
       [2, 'Which movie was named Best Picture by mistake instead of Moonlight?', 'La La Land', 'Arrival', 'Lion', 'Fences'],
@@ -277,6 +404,9 @@ export const TOPICS = {
       [3, 'Who was the first woman to win Best Director?', 'Kathryn Bigelow', 'Jane Campion', 'Sofia Coppola', 'Greta Gerwig'],
       [3, 'What was the first animated movie up for Best Picture?', 'Beauty and the Beast', 'The Lion King', 'Toy Story', 'Up']],
     'Who’s In It?': [
+      [4, 'Who plays Salieri in Amadeus?', 'F. Murray Abraham', 'Tom Hulce', 'Ben Kingsley', 'Jeremy Irons'],
+      [4, 'Who plays the warden in The Shawshank Redemption?', 'Bob Gunton', 'Clancy Brown', 'James Whitmore', 'William Sadler'],
+      [3, 'Who plays the hitman Anton Chigurh in No Country for Old Men?', 'Javier Bardem', 'Benicio del Toro', 'Josh Brolin', 'Antonio Banderas'],
       [1, 'Who plays Forrest Gump?', 'Tom Hanks', 'Kevin Costner', 'Robin Williams', 'Bill Murray'],
       [1, 'Who plays Barbie in the 2023 movie?', 'Margot Robbie', 'Emma Stone', 'Florence Pugh', 'Blake Lively'],
       [1, 'Who plays Neo in The Matrix?', 'Keanu Reeves', 'Nicolas Cage', 'Will Smith', 'Johnny Depp'],
@@ -286,6 +416,9 @@ export const TOPICS = {
       [3, 'Who plays the pregnant police chief in Fargo?', 'Frances McDormand', 'Holly Hunter', 'Laura Dern', 'Joan Cusack'],
       [3, 'Who drinks your milkshake in There Will Be Blood?', 'Daniel Day-Lewis', 'Gary Oldman', 'Christian Bale', 'Paul Dano']],
     'The 80s': [
+      [4, 'How high do the amplifiers go in This Is Spinal Tap?', '11', '12', '10', '100'],
+      [4, 'Which high school do they sit in during The Breakfast Club?', 'Shermer High', 'Ridgemont High', 'Bayside High', 'Westerberg High'],
+      [3, 'Which game does the computer want to play in WarGames?', 'Global Thermonuclear War', 'Battleship', 'Risk', 'Tic-tac-toe'],
       [1, 'Which car is the time machine in Back to the Future?', 'A DeLorean', 'A Mustang', 'A Corvette', 'A Porsche'],
       [1, 'Who teaches the Karate Kid?', 'Mr. Miyagi', 'Mr. Feeny', 'Mr. Belding', 'Mr. Han'],
       [1, 'Why are the kids in The Breakfast Club at school on a Saturday?', 'Detention', 'A dance', 'Band practice', 'A snowstorm'],
@@ -295,6 +428,9 @@ export const TOPICS = {
       [3, 'What is the name of the building in Die Hard?', 'Nakatomi Plaza', 'Gruber Tower', 'Century Plaza', 'McClane Center'],
       [3, 'Whose treasure are the Goonies looking for?', 'One-Eyed Willy', 'Blackbeard', 'Long John Silver', 'Captain Hook']],
     'Directors': [
+      [4, 'Who directed Parasite?', 'Bong Joon-ho', 'Park Chan-wook', 'Wong Kar-wai', 'Ang Lee'],
+      [4, 'Who directed Seven Samurai?', 'Akira Kurosawa', 'Yasujiro Ozu', 'Hayao Miyazaki', 'Takashi Miike'],
+      [3, 'Who directed Lost in Translation?', 'Sofia Coppola', 'Greta Gerwig', 'Jane Campion', 'Nora Ephron'],
       [1, 'Who directed Jaws?', 'Steven Spielberg', 'George Lucas', 'Francis Ford Coppola', 'Ridley Scott'],
       [1, 'Who directed Titanic and Avatar?', 'James Cameron', 'Michael Bay', 'Peter Jackson', 'Ron Howard'],
       [1, 'Who directed Psycho?', 'Alfred Hitchcock', 'Orson Welles', 'Billy Wilder', 'John Ford'],
@@ -307,6 +443,9 @@ export const TOPICS = {
 
   music: { name: 'Music', ch: 27, cats: {
     'Bands': [
+      [4, 'Which band is named after a villain in the movie Barbarella?', 'Duran Duran', 'Depeche Mode', 'Simple Minds', 'Talk Talk'],
+      [4, 'Who was the Beatles’ drummer right before Ringo?', 'Pete Best', 'Stuart Sutcliffe', 'Keith Moon', 'Mick Avory'],
+      [3, 'Which band has a bass player called Flea?', 'Red Hot Chili Peppers', 'Jane’s Addiction', 'Faith No More', 'Primus'],
       [1, 'Which band did Freddie Mercury sing for?', 'Queen', 'Kiss', 'Journey', 'Genesis'],
       [1, 'Which city are the Beatles from?', 'Liverpool', 'London', 'Manchester', 'Birmingham'],
       [1, 'Who was the singer of Nirvana?', 'Kurt Cobain', 'Eddie Vedder', 'Chris Cornell', 'Layne Staley'],
@@ -316,6 +455,10 @@ export const TOPICS = {
       [3, 'Who was the drummer of the Rolling Stones for almost 60 years?', 'Charlie Watts', 'Keith Moon', 'John Bonham', 'Ginger Baker'],
       [3, 'Who sings for Radiohead?', 'Thom Yorke', 'Damon Albarn', 'Chris Martin', 'Liam Gallagher']],
     'Pop Stars': [
+      [4, 'Which singer was in the Sugarcubes?', 'Björk', 'Robyn', 'Dido', 'Sinéad O’Connor'],
+      [4, 'Which songwriter wrote Britney’s "...Baby One More Time"?', 'Max Martin', 'Diane Warren', 'Ryan Tedder', 'Babyface'],
+      [3, 'What was the name of Michael Jackson’s record-setting tour of 1987 to 1989?', 'Bad', 'Dangerous', 'HIStory', 'Victory'],
+      [3, 'What was the name of Prince’s band on Purple Rain?', 'The Revolution', 'The Time', 'The Family', 'The Power'],
       [1, 'Which group was Beyoncé in?', 'Destiny’s Child', 'TLC', 'En Vogue', 'The Pussycat Dolls'],
       [1, 'Who wore a dress made of meat?', 'Lady Gaga', 'Katy Perry', 'Madonna', 'Björk'],
       [1, 'Which Taylor Swift album is named after the year she was born?', '1989', '1999', '1984', '1991'],
@@ -325,6 +468,9 @@ export const TOPICS = {
       [3, 'Which city was Prince’s home?', 'Minneapolis', 'Detroit', 'Chicago', 'Memphis'],
       [3, 'What is the title of Adele’s first album?', '19', '21', '25', '18']],
     'Hip-Hop': [
+      [4, 'Who made the album Illmatic?', 'Nas', 'Jay-Z', 'Rakim', 'Mos Def'],
+      [4, 'What was the first rap album to win a Grammy for Album of the Year?', 'The Miseducation of Lauryn Hill', 'Speakerboxxx/The Love Below', 'The Marshall Mathers LP', 'Graduation'],
+      [3, 'Which DJ is called the father of hip-hop?', 'Kool Herc', 'Grandmaster Flash', 'Jam Master Jay', 'DJ Premier'],
       [1, 'Which city is Eminem tied to?', 'Detroit', 'Chicago', 'Cleveland', 'Houston'],
       [1, 'Which country is Drake from?', 'Canada', 'The United States', 'England', 'Jamaica'],
       [1, 'Who is Jay-Z married to?', 'Beyoncé', 'Rihanna', 'Alicia Keys', 'Ciara'],
@@ -334,6 +480,8 @@ export const TOPICS = {
       [3, 'Which Kendrick Lamar album won a Pulitzer Prize?', 'DAMN.', 'To Pimp a Butterfly', 'good kid, m.A.A.d city', 'untitled unmastered.'],
       [3, 'Which part of New York is the Wu-Tang Clan from?', 'Staten Island', 'The Bronx', 'Queens', 'Harlem']],
     'Real Names': [
+      [4, 'Declan MacManus', 'Elvis Costello', 'Bono', 'Van Morrison', 'Morrissey'],
+      [3, 'Who was born Farrokh Bulsara?', 'Freddie Mercury', 'Cat Stevens', 'Elton John', 'George Michael'],
       [1, 'Marshall Mathers', 'Eminem', '50 Cent', 'Macklemore', 'Post Malone'],
       [1, 'Stefani Germanotta', 'Lady Gaga', 'Gwen Stefani', 'Lana Del Rey', 'Kesha'],
       [2, 'Reginald Dwight', 'Elton John', 'Rod Stewart', 'George Michael', 'Phil Collins'],
@@ -343,6 +491,8 @@ export const TOPICS = {
       [3, 'Gordon Sumner', 'Sting', 'Bono', 'Slash', 'Seal'],
       [3, 'Peter Hernandez', 'Bruno Mars', 'The Weeknd', 'Pitbull', 'Frank Ocean']],
     'Instruments': [
+      [3, 'How many strings does a standard violin have?', '4', '5', '6', '8'],
+      [4, 'Which instrument is named after its Belgian inventor?', 'The saxophone', 'The sousaphone', 'The melodica', 'The euphonium'],
       [1, 'How many keys are on a full piano?', '88', '76', '92', '100'],
       [1, 'What did Ringo play in the Beatles?', 'Drums', 'Bass', 'Piano', 'Guitar'],
       [1, 'How many strings are on a normal guitar?', 'Six', 'Four', 'Five', 'Eight'],
@@ -352,6 +502,9 @@ export const TOPICS = {
       [3, 'Which instrument do you play without touching it?', 'The theremin', 'The harmonium', 'The zither', 'The dulcimer'],
       [3, 'How many pedals are on a concert harp?', 'Seven', 'Three', 'Five', 'Ten']],
     'Who Sang It?': [
+      [4, 'Who sang "Ain’t No Sunshine"?', 'Bill Withers', 'Al Green', 'Otis Redding', 'Curtis Mayfield'],
+      [3, 'Who first recorded "I Will Always Love You"?', 'Dolly Parton', 'Whitney Houston', 'Linda Ronstadt', 'Patsy Cline'],
+      [3, 'Who sang "Solsbury Hill"?', 'Peter Gabriel', 'Phil Collins', 'Cat Stevens', 'David Bowie'],
       [1, '"Purple Rain"', 'Prince', 'Michael Jackson', 'Lionel Richie', 'Rick James'],
       [1, '"Rolling in the Deep"', 'Adele', 'Amy Winehouse', 'Duffy', 'Florence + the Machine'],
       [1, '"Hips Don’t Lie"', 'Shakira', 'Jennifer Lopez', 'Rihanna', 'Christina Aguilera'],
@@ -364,6 +517,9 @@ export const TOPICS = {
 
   nineties: { name: 'The 90s', ch: 90, cats: {
     'Toys': [
+      [4, 'Which voice recorder became a real toy after Home Alone 2?', 'Talkboy', 'Yak Bak', 'HitClips', 'Pocket Rocker'],
+      [4, 'Which company made the Tamagotchi?', 'Bandai', 'Tiger', 'Hasbro', 'Mattel'],
+      [3, 'What was the foam-bead slime from Nickelodeon called?', 'Floam', 'Gak', 'Skwoosh', 'Moon Shoes'],
       [1, 'Which toy pet lived on a keychain and died if you forgot it?', 'Tamagotchi', 'Furby', 'Beanie Baby', 'Polly Pocket'],
       [1, 'Which furry toy with big eyes would not stop talking?', 'Furby', 'Teddy Ruxpin', 'Troll doll', 'Gizmo'],
       [1, 'Which small bean-filled animals did people think would make them rich?', 'Beanie Babies', 'Care Bears', 'Pound Puppies', 'Popples'],
@@ -373,6 +529,9 @@ export const TOPICS = {
       [3, 'What was the stretchy goo that Nickelodeon sold?', 'Gak', 'Ooze', 'Splat', 'Blorp'],
       [3, 'In which year did the Nintendo 64 come out in America?', '1996', '1992', '1994', '1999']],
     'TV Time': [
+      [4, 'Which show asked who killed Laura Palmer?', 'Twin Peaks', 'The X-Files', 'Northern Exposure', 'Picket Fences'],
+      [3, 'Which town do they live in on Dawson’s Creek?', 'Capeside', 'Everwood', 'Stars Hollow', 'Tree Hill'],
+      [3, 'What is the name of the coffee shop in Frasier?', 'Café Nervosa', 'The Peach Pit', 'Monk’s', 'Central Perk'],
       [1, 'Who was the Fresh Prince of Bel-Air?', 'Will Smith', 'Martin Lawrence', 'Jamie Foxx', 'Chris Rock'],
       [1, 'Which 90s sitcom was called a show about nothing?', 'Seinfeld', 'Frasier', 'Cheers', 'Mad About You'],
       [1, 'Which zip code did Brandon and Brenda live in?', '90210', '10001', '60614', '33139'],
@@ -382,6 +541,10 @@ export const TOPICS = {
       [3, 'What is the name of the school in Saved by the Bell?', 'Bayside High', 'West Beverly High', 'Sunnydale High', 'Capeside High'],
       [3, 'Which teacher lived next door in Boy Meets World?', 'Mr. Feeny', 'Mr. Belding', 'Mr. Turner', 'Mr. Kotter']],
     'Gadgets': [
+      [4, 'Which company made the StarTAC flip phone?', 'Motorola', 'Nokia', 'Ericsson', 'Siemens'],
+      [4, 'Which web browser ruled the mid 1990s?', 'Netscape Navigator', 'Firefox', 'Opera', 'Safari'],
+      [3, 'What was Apple’s failed pocket computer of 1993 called?', 'Newton', 'Pippin', 'Lisa', 'Quartz'],
+      [3, 'What did Palm’s 1996 pocket organizer get called?', 'The PalmPilot', 'The Newton', 'The BlackBerry', 'The Psion'],
       [1, 'Whose e-mail said "You’ve got mail"?', 'AOL', 'Yahoo', 'Hotmail', 'Netscape'],
       [1, 'Where did you go on Friday night to rent a movie?', 'Blockbuster', 'RadioShack', 'Circuit City', 'Tower Records'],
       [1, 'Which bug was supposed to break computers in the year 2000?', 'Y2K', 'The Melissa bug', 'The Omega bug', 'Code Red'],
@@ -391,6 +554,9 @@ export const TOPICS = {
       [3, 'Which computer beat chess champion Garry Kasparov?', 'Deep Blue', 'Watson', 'HAL', 'Big Mac'],
       [3, 'Which Rolling Stones song launched Windows 95?', '"Start Me Up"', '"Satisfaction"', '"Paint It Black"', '"Gimme Shelter"']],
     'Mixtape': [
+      [4, 'Who sang "Breakfast at Tiffany’s"?', 'Deep Blue Something', 'Gin Blossoms', 'Toad the Wet Sprocket', 'Better Than Ezra'],
+      [4, 'Who sang "You Get What You Give"?', 'New Radicals', 'Fastball', 'Semisonic', 'Eve 6'],
+      [3, 'Which band sang "Semi-Charmed Life"?', 'Third Eye Blind', 'Matchbox Twenty', 'Sugar Ray', 'Smash Mouth'],
       [1, 'Who told us "U Can’t Touch This"?', 'MC Hammer', 'Vanilla Ice', 'Coolio', 'Sir Mix-a-Lot'],
       [1, 'How many Spice Girls were there at the start?', 'Five', 'Three', 'Four', 'Six'],
       [1, 'Who sang "...Baby One More Time"?', 'Britney Spears', 'Christina Aguilera', 'Jessica Simpson', 'Mandy Moore'],
@@ -400,6 +566,10 @@ export const TOPICS = {
       [3, 'Who had the hit version of "Macarena"?', 'Los del Río', 'Los Lobos', 'Gipsy Kings', 'Ricky Martin'],
       [3, 'What is Baby Spice’s real name?', 'Emma Bunton', 'Melanie Chisholm', 'Geri Halliwell', 'Victoria Adams']],
     'In the News': [
+      [4, 'Which space telescope was sent up in 1990?', 'Hubble', 'Kepler', 'Spitzer', 'Webb'],
+      [3, 'Which comet was easy to see in the sky in 1997?', 'Hale-Bopp', 'Halley', 'Shoemaker-Levy', 'Lovejoy'],
+      [4, 'In which country was Dolly the sheep cloned?', 'Scotland', 'Australia', 'New Zealand', 'Canada'],
+      [3, 'Which figure skater was hit on the knee in 1994?', 'Nancy Kerrigan', 'Tonya Harding', 'Michelle Kwan', 'Kristi Yamaguchi'],
       [1, 'What was the name of the cloned sheep?', 'Dolly', 'Molly', 'Polly', 'Holly'],
       [1, 'Who became president of South Africa in 1994?', 'Nelson Mandela', 'Desmond Tutu', 'F.W. de Klerk', 'Thabo Mbeki'],
       [1, 'Who was the U.S. president for most of the 90s?', 'Bill Clinton', 'Ronald Reagan', 'George W. Bush', 'Jimmy Carter'],
@@ -409,6 +579,9 @@ export const TOPICS = {
       [3, 'Who won the 1998 men’s soccer World Cup?', 'France', 'Brazil', 'Germany', 'Italy'],
       [3, 'What was the name of the little rover that drove on Mars in 1997?', 'Sojourner', 'Spirit', 'Curiosity', 'Opportunity']],
     'At the Movies': [
+      [4, 'Which 1999 movie follows three students lost in Maryland woods?', 'The Blair Witch Project', 'The Haunting', 'Stir of Echoes', 'Wrong Turn'],
+      [4, 'What is in the briefcase’s lock code in Pulp Fiction?', '666', '123', '777', '911'],
+      [3, 'What is the name of the boy in The Sixth Sense?', 'Cole', 'Kyle', 'Elliott', 'Danny'],
       [1, 'Which movie had a theme park full of dinosaurs?', 'Jurassic Park', 'Godzilla', 'Congo', 'Anaconda'],
       [1, 'What is the name of the boy in Home Alone?', 'Kevin', 'Buzz', 'Harry', 'Fuller'],
       [1, 'Which basketball star played with cartoons in Space Jam?', 'Michael Jordan', 'Shaquille O’Neal', 'Magic Johnson', 'Larry Bird'],
@@ -421,6 +594,9 @@ export const TOPICS = {
 
   sports: { name: 'Sports', ch: 40, cats: {
     'Football': [
+      [4, 'In which city was the very first Super Bowl played?', 'Los Angeles', 'Miami', 'New Orleans', 'Houston'],
+      [4, 'Who is the only player to win the Heisman Trophy twice?', 'Archie Griffin', 'Tim Tebow', 'Bo Jackson', 'Herschel Walker'],
+      [3, 'Which quarterback threw the "Hail Mary" that gave the play its name?', 'Roger Staubach', 'Doug Flutie', 'Joe Montana', 'Fran Tarkenton'],
       [1, 'How many points is a touchdown worth, before the extra point?', '6', '7', '3', '5'],
       [1, 'How many football players does each team have on the field?', '11', '9', '10', '12'],
       [1, 'What is the name of the team from Green Bay?', 'The Packers', 'The Bears', 'The Vikings', 'The Lions'],
@@ -430,6 +606,8 @@ export const TOPICS = {
       [3, 'Which team won every single game in the 1972 season?', 'Miami Dolphins', 'Pittsburgh Steelers', 'Oakland Raiders', 'Washington'],
       [3, 'Which team lost four Super Bowls in a row?', 'Buffalo Bills', 'Minnesota Vikings', 'Denver Broncos', 'Cincinnati Bengals']],
     'Basketball': [
+      [4, 'Who scored 81 points in a game in 2006?', 'Kobe Bryant', 'Tracy McGrady', 'LeBron James', 'Allen Iverson'],
+      [4, 'Which team picked Sam Bowie one place before Michael Jordan?', 'Portland', 'Houston', 'Dallas', 'Philadelphia'],
       [1, 'Which team did Michael Jordan win six titles with?', 'Chicago Bulls', 'Washington Wizards', 'New York Knicks', 'Detroit Pistons'],
       [1, 'How many points is a shot from behind the arc worth?', 'Three', 'Two', 'Four', 'Five'],
       [1, 'How high is a basketball hoop?', '10 feet', '8 feet', '12 feet', '14 feet'],
@@ -439,6 +617,9 @@ export const TOPICS = {
       [3, 'What did the first basketball players shoot the ball into?', 'Peach baskets', 'Milk crates', 'Flour barrels', 'Laundry bins'],
       [3, 'How many NBA titles did Bill Russell win as a player?', '11', '6', '8', '9']],
     'Baseball': [
+      [4, 'Who was the first player with 40 homers and 40 steals in a season?', 'José Canseco', 'Barry Bonds', 'Rickey Henderson', 'Bobby Bonds'],
+      [4, 'Who has the most career wins as a pitcher?', 'Cy Young', 'Walter Johnson', 'Greg Maddux', 'Christy Mathewson'],
+      [3, 'Which pitcher has the most strikeouts of all time?', 'Nolan Ryan', 'Randy Johnson', 'Roger Clemens', 'Steve Carlton'],
       [1, 'How many strikes make an out?', 'Three', 'Two', 'Four', 'Five'],
       [1, 'How many innings are in a normal big league game?', 'Nine', 'Seven', 'Eight', 'Ten'],
       [1, 'Which team plays at Fenway Park?', 'Boston Red Sox', 'New York Yankees', 'Chicago Cubs', 'Baltimore Orioles'],
@@ -448,6 +629,9 @@ export const TOPICS = {
       [3, 'Which team ended a 108-year wait for a title in 2016?', 'Chicago Cubs', 'Cleveland', 'Boston Red Sox', 'Chicago White Sox'],
       [3, 'Who got a hit in 56 games in a row?', 'Joe DiMaggio', 'Ted Williams', 'Pete Rose', 'Stan Musial']],
     'The Olympics': [
+      [4, 'Which American won four gold medals in Los Angeles in 1984?', 'Carl Lewis', 'Ben Johnson', 'Michael Johnson', 'Calvin Smith'],
+      [4, 'Which swimmer won seven gold medals in Munich in 1972?', 'Mark Spitz', 'Ian Thorpe', 'Matt Biondi', 'Johnny Weissmuller'],
+      [3, 'Which French town hosted the 1992 Winter Games?', 'Albertville', 'Grenoble', 'Chamonix', 'Nice'],
       [1, 'How many rings are on the Olympic flag?', 'Five', 'Four', 'Six', 'Seven'],
       [1, 'How many years are there normally between two Summer Olympics?', 'Four', 'Two', 'Three', 'Five'],
       [1, 'Which swimmer has won the most Olympic gold medals?', 'Michael Phelps', 'Mark Spitz', 'Ryan Lochte', 'Ian Thorpe'],
@@ -457,6 +641,10 @@ export const TOPICS = {
       [3, 'Who won four gold medals in Berlin in 1936?', 'Jesse Owens', 'Carl Lewis', 'Jim Thorpe', 'Bob Beamon'],
       [3, 'Who was the first gymnast to score a perfect 10 at the Olympics?', 'Nadia Comaneci', 'Olga Korbut', 'Mary Lou Retton', 'Simone Biles']],
     'Around the World': [
+      [4, 'Which country invented the sport of curling?', 'Scotland', 'Canada', 'Norway', 'Switzerland'],
+      [4, 'Which country won the first soccer World Cup, in 1930?', 'Uruguay', 'Brazil', 'Argentina', 'Italy'],
+      [3, 'What color jersey does the best climber in the Tour de France wear?', 'White with red dots', 'Green', 'Yellow', 'White'],
+      [3, 'In which sport can you win the Ashes?', 'Cricket', 'Rugby', 'Sailing', 'Polo'],
       [1, 'Which sport is played at Wimbledon?', 'Tennis', 'Golf', 'Cricket', 'Rugby'],
       [1, 'Which country is sumo wrestling from?', 'Japan', 'China', 'Korea', 'Mongolia'],
       [1, 'What do ice hockey players hit with their sticks?', 'A puck', 'A ball', 'A stone', 'A shuttlecock'],
@@ -466,6 +654,10 @@ export const TOPICS = {
       [3, 'How long is a marathon?', '26.2 miles', '20 miles', '24.5 miles', '30 miles'],
       [3, 'Which country’s rugby team is called the All Blacks?', 'New Zealand', 'Australia', 'South Africa', 'Wales']],
     'Legends': [
+      [4, 'Who was called the Flying Finn for his nine running golds?', 'Paavo Nurmi', 'Lasse Virén', 'Emil Zátopek', 'Hannes Kolehmainen'],
+      [4, 'What was Pelé’s home club for most of his career?', 'Santos', 'Flamengo', 'Botafogo', 'Palmeiras'],
+      [3, 'Who ran the first mile in under four minutes?', 'Roger Bannister', 'Paavo Nurmi', 'Jim Ryun', 'Sebastian Coe'],
+      [3, 'Who did Muhammad Ali beat in the Rumble in the Jungle?', 'George Foreman', 'Joe Frazier', 'Sonny Liston', 'Ken Norton'],
       [1, 'Who said he would float like a butterfly and sting like a bee?', 'Muhammad Ali', 'Mike Tyson', 'Joe Frazier', 'George Foreman'],
       [1, 'What is the name of Serena Williams’s tennis star sister?', 'Venus', 'Vera', 'Naomi', 'Coco'],
       [1, 'Which sport made Tiger Woods famous?', 'Golf', 'Tennis', 'Baseball', 'Swimming'],
@@ -478,6 +670,9 @@ export const TOPICS = {
 
   history: { name: 'History', ch: 48, cats: {
     'Ancient World': [
+      [4, 'Which Roman emperor is said to have wanted his horse as consul?', 'Caligula', 'Nero', 'Commodus', 'Tiberius'],
+      [4, 'Which people lived in the city of Carthage?', 'Phoenicians', 'Persians', 'Etruscans', 'Hittites'],
+      [3, 'Which wonder of the ancient world stood in Babylon?', 'The Hanging Gardens', 'The Colossus', 'The Lighthouse', 'The Great Pyramid'],
       [1, 'What were the kings of ancient Egypt called?', 'Pharaohs', 'Emperors', 'Sultans', 'Czars'],
       [1, 'Which volcano buried Pompeii?', 'Vesuvius', 'Etna', 'Krakatoa', 'Fuji'],
       [1, 'What did the Greeks hide inside to get into Troy?', 'A wooden horse', 'A giant boat', 'A hay wagon', 'A wine barrel'],
@@ -487,6 +682,9 @@ export const TOPICS = {
       [3, 'Which stone helped people read ancient Egyptian writing?', 'The Rosetta Stone', 'The Blarney Stone', 'The Stone of Scone', 'The Moabite Stone'],
       [3, 'Which general took elephants over the Alps?', 'Hannibal', 'Alexander the Great', 'Spartacus', 'Attila the Hun']],
     'American History': [
+      [4, 'Which leaky ship had to turn back and leave the Mayflower to sail alone?', 'Speedwell', 'Godspeed', 'Discovery', 'Fortune'],
+      [4, 'In which Virginia village did Lee surrender to Grant?', 'Appomattox', 'Gettysburg', 'Manassas', 'Fredericksburg'],
+      [3, 'Which purchase in 1867 was called Seward’s Folly?', 'Alaska', 'Louisiana', 'Florida', 'Hawaii'],
       [1, 'In which year was the Declaration of Independence adopted?', '1776', '1492', '1812', '1865'],
       [1, 'Which ship brought the Pilgrims to America?', 'The Mayflower', 'The Santa Maria', 'The Titanic', 'The Beagle'],
       [1, 'What did angry colonists dump into Boston Harbor?', 'Tea', 'Coffee', 'Sugar', 'Rum'],
@@ -496,6 +694,9 @@ export const TOPICS = {
       [3, 'Which was the first state to approve the Constitution?', 'Delaware', 'Virginia', 'Pennsylvania', 'Massachusetts'],
       [3, 'In which city did George Washington first become president?', 'New York', 'Philadelphia', 'Boston', 'Washington, D.C.']],
     'Presidents': [
+      [4, 'Who was president for only 31 days?', 'William Henry Harrison', 'James Garfield', 'Zachary Taylor', 'John Tyler'],
+      [4, 'Which president never married?', 'James Buchanan', 'Martin Van Buren', 'Millard Fillmore', 'Franklin Pierce'],
+      [3, 'Who became president when McKinley was shot?', 'Theodore Roosevelt', 'William Taft', 'Chester Arthur', 'Woodrow Wilson'],
       [1, 'Who was the first U.S. president?', 'George Washington', 'Thomas Jefferson', 'John Adams', 'Benjamin Franklin'],
       [1, 'Which president is on the five-dollar bill?', 'Abraham Lincoln', 'Andrew Jackson', 'George Washington', 'Ulysses S. Grant'],
       [1, 'In which city was John F. Kennedy shot?', 'Dallas', 'Houston', 'Memphis', 'Washington, D.C.'],
@@ -505,6 +706,8 @@ export const TOPICS = {
       [3, 'Who was the first president to live in the White House?', 'John Adams', 'George Washington', 'Thomas Jefferson', 'James Madison'],
       [3, 'Who was the first president to serve two terms that were not in a row?', 'Grover Cleveland', 'William McKinley', 'Theodore Roosevelt', 'Benjamin Harrison']],
     'Wars and Walls': [
+      [4, 'Which treaty ended the First World War with Germany?', 'Versailles', 'Ghent', 'Paris', 'Utrecht'],
+      [4, 'What was the code name for the German attack on the Soviet Union?', 'Barbarossa', 'Overlord', 'Sea Lion', 'Market Garden'],
       [1, 'Which war ended in 1945?', 'World War II', 'World War I', 'The Korean War', 'The Vietnam War'],
       [1, 'Which state is Pearl Harbor in?', 'Hawaii', 'California', 'Alaska', 'Florida'],
       [1, 'Which wall was opened in 1989?', 'The Berlin Wall', 'The Western Wall', 'Hadrian’s Wall', 'The Great Wall'],
@@ -514,6 +717,9 @@ export const TOPICS = {
       [3, 'How long was the Hundred Years’ War, from start to end?', '116 years', '99 years', '100 years', '84 years'],
       [3, 'Who did Britain fight in a war of under an hour in 1896?', 'Zanzibar', 'Malta', 'Iceland', 'Fiji']],
     'Inventions and Firsts': [
+      [4, 'Who made the first vaccine, against smallpox?', 'Edward Jenner', 'Louis Pasteur', 'Jonas Salk', 'Joseph Lister'],
+      [4, 'Who made the first successful steam engine for mines, in 1712?', 'Thomas Newcomen', 'James Watt', 'George Stephenson', 'Robert Fulton'],
+      [3, 'Who was the first woman in space?', 'Valentina Tereshkova', 'Sally Ride', 'Svetlana Savitskaya', 'Mae Jemison'],
       [1, 'Who was the first person to walk on the Moon?', 'Neil Armstrong', 'Buzz Aldrin', 'John Glenn', 'Alan Shepard'],
       [1, 'What are the Wright brothers famous for?', 'The airplane', 'The car', 'The submarine', 'The steam train'],
       [1, 'Who got the first U.S. patent for the telephone?', 'Alexander Graham Bell', 'Thomas Edison', 'Nikola Tesla', 'Samuel Morse'],
@@ -523,6 +729,9 @@ export const TOPICS = {
       [3, 'Who was the first person in space?', 'Yuri Gagarin', 'John Glenn', 'Alan Shepard', 'Neil Armstrong'],
       [3, 'What was the first satellite in space called?', 'Sputnik', 'Explorer', 'Vostok', 'Telstar']],
     'Kings and Queens': [
+      [4, 'Who was queen for only nine days?', 'Lady Jane Grey', 'Mary I', 'Anne of Cleves', 'Matilda'],
+      [4, 'Which house won the Wars of the Roses in the end?', 'Tudor', 'York', 'Stuart', 'Windsor'],
+      [3, 'Who was the mother of Elizabeth I?', 'Anne Boleyn', 'Catherine of Aragon', 'Jane Seymour', 'Mary Tudor'],
       [1, 'Which English king had six wives?', 'Henry VIII', 'Richard III', 'George III', 'Charles I'],
       [1, 'Which French queen lost her head in 1793?', 'Marie Antoinette', 'Joan of Arc', 'Josephine', 'Catherine de Medici'],
       [1, 'Which queen of Egypt loved Mark Antony?', 'Cleopatra', 'Nefertiti', 'Hatshepsut', 'Isis'],
@@ -535,6 +744,9 @@ export const TOPICS = {
 
   geography: { name: 'Geography', ch: 44, cats: {
     'Capitals': [
+      [4, 'What is the capital of Mongolia?', 'Ulaanbaatar', 'Astana', 'Dushanbe', 'Thimphu'],
+      [4, 'What is the capital of Burkina Faso?', 'Ouagadougou', 'Bamako', 'Niamey', 'Lomé'],
+      [3, 'What is the capital of Kazakhstan?', 'Astana', 'Almaty', 'Tashkent', 'Bishkek'],
       [1, 'What is the capital of France?', 'Paris', 'Lyon', 'Nice', 'Marseille'],
       [1, 'What is the capital of Japan?', 'Tokyo', 'Kyoto', 'Osaka', 'Seoul'],
       [1, 'What is the capital of Spain?', 'Madrid', 'Barcelona', 'Seville', 'Lisbon'],
@@ -544,6 +756,8 @@ export const TOPICS = {
       [3, 'What is the capital of Turkey?', 'Ankara', 'Istanbul', 'Izmir', 'Antalya'],
       [3, 'What is the capital of New Zealand?', 'Wellington', 'Auckland', 'Christchurch', 'Queenstown']],
     'The 50 States': [
+      [4, 'Which state has the most counties?', 'Texas', 'Georgia', 'California', 'Virginia'],
+      [3, 'Which state has the longest coastline after Alaska?', 'Florida', 'California', 'Texas', 'Maine'],
       [1, 'Which state is the biggest?', 'Alaska', 'Texas', 'California', 'Montana'],
       [1, 'Which state is the smallest?', 'Rhode Island', 'Delaware', 'Connecticut', 'Hawaii'],
       [1, 'Which state is the Grand Canyon in?', 'Arizona', 'Utah', 'Colorado', 'New Mexico'],
@@ -553,6 +767,10 @@ export const TOPICS = {
       [3, 'What is the capital of Kentucky?', 'Frankfort', 'Louisville', 'Lexington', 'Bowling Green'],
       [3, 'How many states start with the letter M?', 'Eight', 'Five', 'Six', 'Ten']],
     'Land and Water': [
+      [4, 'Which is the lowest place on dry land?', 'The Dead Sea shore', 'Death Valley', 'Lake Assal', 'The Caspian shore'],
+      [4, 'Which river flows through the most countries?', 'The Danube', 'The Nile', 'The Rhine', 'The Amazon'],
+      [3, 'Which strait separates Russia from Alaska?', 'Bering', 'Denmark', 'Hudson', 'Davis'],
+      [3, 'Which is the largest hot desert in the world?', 'The Sahara', 'The Gobi', 'The Kalahari', 'The Arabian'],
       [1, 'What is the highest mountain in the world, above the sea?', 'Mount Everest', 'K2', 'Mont Blanc', 'Denali'],
       [1, 'Which ocean is the biggest?', 'The Pacific', 'The Atlantic', 'The Indian', 'The Arctic'],
       [1, 'Which long river runs through Egypt?', 'The Nile', 'The Amazon', 'The Congo', 'The Tigris'],
@@ -562,6 +780,9 @@ export const TOPICS = {
       [3, 'Which lake is the deepest in the world?', 'Lake Baikal', 'Lake Superior', 'Lake Victoria', 'Loch Ness'],
       [3, 'Which waterfall is the tallest in the world?', 'Angel Falls', 'Niagara Falls', 'Victoria Falls', 'Iguazu Falls']],
     'Landmarks': [
+      [4, 'In which country are the stone churches of Lalibela?', 'Ethiopia', 'Egypt', 'Armenia', 'Georgia'],
+      [4, 'On which island are the ruins of Knossos?', 'Crete', 'Rhodes', 'Cyprus', 'Sicily'],
+      [3, 'In which city is the Alhambra?', 'Granada', 'Seville', 'Madrid', 'Lisbon'],
       [1, 'Which city is Big Ben in?', 'London', 'Dublin', 'Edinburgh', 'Boston'],
       [1, 'Which country gave the United States the Statue of Liberty?', 'France', 'England', 'Italy', 'Spain'],
       [1, 'Which country is the Great Wall in?', 'China', 'Japan', 'India', 'Vietnam'],
@@ -571,6 +792,9 @@ export const TOPICS = {
       [3, 'Which country is Angkor Wat in?', 'Cambodia', 'Thailand', 'Vietnam', 'Indonesia'],
       [3, 'Which country is the rose-red city of Petra in?', 'Jordan', 'Egypt', 'Israel', 'Morocco']],
     'Countries': [
+      [4, 'Which country was called Upper Volta until 1984?', 'Burkina Faso', 'Benin', 'Ghana', 'Mali'],
+      [4, 'Liechtenstein is landlocked twice over. Which other country is too?', 'Uzbekistan', 'Chad', 'Bolivia', 'Nepal'],
+      [3, 'Which is the smallest country in mainland Africa?', 'The Gambia', 'Rwanda', 'Togo', 'Djibouti'],
       [1, 'Which country is shaped like a boot?', 'Italy', 'Greece', 'Portugal', 'Croatia'],
       [1, 'Which country is the smallest in the world?', 'Vatican City', 'Monaco', 'San Marino', 'Malta'],
       [1, 'Which country do wild kangaroos live in?', 'Australia', 'South Africa', 'Brazil', 'New Zealand'],
@@ -580,6 +804,8 @@ export const TOPICS = {
       [3, 'Which country is completely surrounded by South Africa?', 'Lesotho', 'Botswana', 'Namibia', 'Zimbabwe'],
       [3, 'Which country has more ancient pyramids than Egypt?', 'Sudan', 'Libya', 'Ethiopia', 'Greece']],
     'Flags': [
+      [4, 'Which country’s flag has two sides that are different?', 'Paraguay', 'Bolivia', 'Moldova', 'Ecuador'],
+      [4, 'Which country has an AK-47 on its flag?', 'Mozambique', 'Angola', 'Zimbabwe', 'Yemen'],
       [1, 'Which country has a maple leaf on its flag?', 'Canada', 'Norway', 'Ireland', 'Austria'],
       [1, 'Which country’s flag is a red circle on white?', 'Japan', 'China', 'Poland', 'Turkey'],
       [1, 'How many stripes are on the American flag?', '13', '11', '15', '50'],
@@ -592,6 +818,9 @@ export const TOPICS = {
 
   starwars: { name: 'Star Wars', ch: 22, cats: {
     'Heroes': [
+      [4, 'Who was Qui-Gon Jinn’s own teacher?', 'Dooku', 'Yoda', 'Mace Windu', 'Plo Koon'],
+      [4, 'What is Luke’s aunt called?', 'Beru', 'Shmi', 'Padmé', 'Breha'],
+      [3, 'In which card game did Han win the Falcon?', 'Sabacc', 'Dejarik', 'Pazaak', 'Blackjack'],
       [1, 'Who is Han Solo’s furry co-pilot?', 'Chewbacca', 'Greedo', 'Watto', 'Wicket'],
       [1, 'Who teaches Luke on the swamp planet Dagobah?', 'Yoda', 'Mace Windu', 'Qui-Gon Jinn', 'Lando'],
       [2, 'Which desert planet does Luke grow up on?', 'Tatooine', 'Jakku', 'Geonosis', 'Mustafar'],
@@ -599,6 +828,9 @@ export const TOPICS = {
       [3, 'Which planet does Princess Leia grow up on?', 'Alderaan', 'Naboo', 'Coruscant', 'Corellia'],
       [3, 'What does Rey do for a living on Jakku?', 'She is a scavenger', 'She is a farmer', 'She is a pilot', 'She is a cook']],
     'The Dark Side': [
+      [4, 'On which hidden Sith planet does The Rise of Skywalker end?', 'Exegol', 'Korriban', 'Malachor', 'Mustafar'],
+      [4, 'Who was the Emperor’s own Sith master?', 'Darth Plagueis', 'Darth Bane', 'Darth Malak', 'Darth Revan'],
+      [3, 'What is the Emperor’s first name?', 'Sheev', 'Wilhuff', 'Maul', 'Orson'],
       [1, 'What color is Darth Vader’s lightsaber?', 'Red', 'Blue', 'Green', 'Purple'],
       [1, 'Who is Luke Skywalker’s father?', 'Darth Vader', 'Obi-Wan Kenobi', 'Han Solo', 'The Emperor', 's'],
       [2, 'Who fights with a double-ended red lightsaber in The Phantom Menace?', 'Darth Maul', 'Count Dooku', 'General Grievous', 'Boba Fett'],
@@ -606,6 +838,8 @@ export const TOPICS = {
       [3, 'What is Count Dooku’s Sith name?', 'Darth Tyranus', 'Darth Sidious', 'Darth Plagueis', 'Darth Bane'],
       [3, 'What name was Kylo Ren born with?', 'Ben Solo', 'Luke Solo', 'Poe Organa', 'Jacen Skywalker', 's']],
     'Droids and Creatures': [
+      [4, 'What kind of creature does Obi-Wan ride on Utapau?', 'A varactyl', 'A fathier', 'A bantha', 'An eopie'],
+      [4, 'What is the silver droid at the start of The Phantom Menace called?', 'TC-14', '4-LOM', 'K-3PO', 'R4-P17'],
       [1, 'What is the name of the golden droid who worries a lot?', 'C-3PO', 'R2-D2', 'BB-8', 'IG-11'],
       [1, 'Which furry little creatures live on the forest moon of Endor?', 'Ewoks', 'Jawas', 'Porgs', 'Gungans'],
       [2, 'What does Luke ride in the snow on Hoth?', 'A tauntaun', 'A bantha', 'A wampa', 'A dewback'],
@@ -613,6 +847,9 @@ export const TOPICS = {
       [3, 'Which monster lives in the pit under Jabba’s throne room?', 'A rancor', 'A sarlacc', 'A wampa', 'A krayt dragon'],
       [3, 'Which movie has the blunt droid K-2SO?', 'Rogue One', 'Solo', 'The Last Jedi', 'Attack of the Clones']],
     'Ships and Places': [
+      [4, 'What is the name of Jabba’s sail barge?', 'The Khetanna', 'The Outrider', 'The Executor', 'The Halcyon'],
+      [4, 'What company built the Millennium Falcon?', 'Corellian Engineering', 'Kuat Drive Yards', 'Incom', 'Sienar'],
+      [3, 'What is Boba Fett’s ship called in the old movies?', 'Slave I', 'The Ghost', 'The Outrider', 'Razor Crest'],
       [1, 'What is the giant round space station that blows up planets?', 'The Death Star', 'The Star Destroyer', 'The Black Moon', 'Cloud City'],
       [1, 'What is the name of Han Solo’s ship?', 'The Millennium Falcon', 'The Razor Crest', 'The Ghost', 'The Executor'],
       [2, 'Who runs Cloud City?', 'Lando Calrissian', 'Boba Fett', 'Admiral Ackbar', 'Wedge Antilles'],
@@ -620,6 +857,9 @@ export const TOPICS = {
       [3, 'Han says he made the Kessel Run in less than how many parsecs?', '12', '20', '9', '15'],
       [3, 'What are the underwater people of Naboo called?', 'Gungans', 'Mon Calamari', 'Rodians', 'Kaminoans']],
     'The Movies': [
+      [4, 'Who played Darth Vader’s face without the mask in 1983?', 'Sebastian Shaw', 'David Prowse', 'James Earl Jones', 'Hayden Christensen'],
+      [4, 'What was the working title of Return of the Jedi, to fool people?', 'Blue Harvest', 'Space Opera', 'Red Dawn', 'Black Falcon'],
+      [3, 'Who directed The Force Awakens?', 'J. J. Abrams', 'Rian Johnson', 'Gareth Edwards', 'Ron Howard'],
       [1, 'In which year did the first Star Wars movie come out?', '1977', '1971', '1980', '1983'],
       [1, 'Who created Star Wars?', 'George Lucas', 'Steven Spielberg', 'James Cameron', 'Gene Roddenberry'],
       [2, 'Who wrote the famous Star Wars music?', 'John Williams', 'Hans Zimmer', 'Danny Elfman', 'Howard Shore'],
@@ -627,6 +867,9 @@ export const TOPICS = {
       [3, 'Who directed The Empire Strikes Back?', 'Irvin Kershner', 'George Lucas', 'Richard Marquand', 'Ron Howard'],
       [3, 'In which movie do we first meet Jar Jar Binks?', 'The Phantom Menace', 'Attack of the Clones', 'Return of the Jedi', 'Solo']],
     'On TV': [
+      [4, 'Who was the voice of Ahsoka in the cartoons?', 'Ashley Eckstein', 'Tiya Sircar', 'Vanessa Marshall', 'Catherine Taber'],
+      [4, 'Who is the client that hires the Mandalorian played by?', 'Werner Herzog', 'Nick Nolte', 'Carl Weathers', 'Giancarlo Esposito'],
+      [3, 'What is the bounty hunter droid in the first Mandalorian episode called?', 'IG-11', 'IG-88', 'HK-47', '4-LOM'],
       [1, 'What did fans call Grogu before they knew his name?', 'Baby Yoda', 'Little Jedi', 'Green Bean', 'Tiny Luke'],
       [1, 'Who plays the Mandalorian?', 'Pedro Pascal', 'Oscar Isaac', 'Diego Luna', 'Ewan McGregor'],
       [2, 'What is the Mandalorian’s real name?', 'Din Djarin', 'Jango Fett', 'Cobb Vanth', 'Paz Vizsla'],
@@ -634,6 +877,9 @@ export const TOPICS = {
       [3, 'What is Andor’s first name?', 'Cassian', 'Bodhi', 'Luthen', 'Galen'],
       [3, 'Which metal is Mandalorian armor made of?', 'Beskar', 'Kyber', 'Durasteel', 'Carbonite']],
     'A New Hope': [
+      [4, 'Who loses an arm to Obi-Wan in the cantina?', 'Ponda Baba', 'Greedo', 'Wuher', 'Labria'],
+      [3, 'What is the number of Leia’s cell on the Death Star?', '2187', '1138', '3263', '94'],
+      [4, 'What number is the trash compactor they fall into?', '3263827', '2187', '1138', '4488'],
       [1, 'Whose help does Leia ask for in her message?', 'Obi-Wan Kenobi', 'Yoda', 'Han Solo', 'Luke Skywalker'],
       [1, 'Which droid is carrying the Death Star plans?', 'R2-D2', 'C-3PO', 'BB-8', 'R5-D4'],
       [2, 'In which town is the famous cantina?', 'Mos Eisley', 'Mos Espa', 'Theed', 'Tosche'],
@@ -641,6 +887,9 @@ export const TOPICS = {
       [3, 'What is Luke’s call sign in the Death Star attack?', 'Red Five', 'Gold Leader', 'Blue Two', 'Rogue One'],
       [3, 'Which monster lives in the trash compactor?', 'A dianoga', 'A rancor', 'A wampa', 'A gundark']],
     'The Empire Strikes Back': [
+      [4, 'What is the name of Lando’s silent cyborg helper?', 'Lobot', 'Ree-Yees', 'Ugnaught', 'Bossk'],
+      [4, 'Which actor is inside the Yoda puppet?', 'Frank Oz', 'Jim Henson', 'Warwick Davis', 'Kenny Baker'],
+      [3, 'Which captain does Vader choke for losing the Falcon?', 'Captain Needa', 'Admiral Piett', 'General Veers', 'Admiral Ozzel'],
       [1, 'What are the giant walking machines on Hoth called?', 'AT-ATs', 'TIE fighters', 'X-wings', 'Podracers'],
       [1, 'What does Han say back when Leia says "I love you"?', 'I know', 'Me too', 'Not now', 'Prove it'],
       [2, 'Which bounty hunter flies off with frozen Han?', 'Boba Fett', 'Bossk', 'IG-88', 'Dengar'],
@@ -648,6 +897,8 @@ export const TOPICS = {
       [3, 'The Falcon hides in a cave that is really what?', 'A giant space slug', 'A Star Destroyer', 'A sleeping dragon', 'A black hole'],
       [3, 'Which part of Luke does Vader cut off?', 'His hand', 'His foot', 'His ear', 'His hair', 's']],
     'Return of the Jedi': [
+      [4, 'What is the name of the Ewok who finds Leia?', 'Wicket', 'Teebo', 'Logray', 'Chirpa'],
+      [4, 'What is the name of the blue, elephant-like piano player at Jabba’s?', 'Max Rebo', 'Sy Snootles', 'Salacious Crumb', 'Bib Fortuna'],
       [1, 'What color is Luke’s new lightsaber?', 'Green', 'Blue', 'Purple', 'Yellow'],
       [1, 'What do the Ewoks think C-3PO is?', 'A god', 'A king', 'A ghost', 'A toaster'],
       [2, 'Who shouts "It’s a trap!"?', 'Admiral Ackbar', 'Lando', 'Wedge', 'General Madine'],
@@ -656,6 +907,8 @@ export const TOPICS = {
       [3, 'Who is Lando’s co-pilot in the last battle?', 'Nien Nunb', 'Chewbacca', 'Bib Fortuna', 'Wicket'],
       [3, 'Who throws the Emperor down the shaft?', 'Darth Vader', 'Luke', 'Leia', 'Han', 's']],
     'The Phantom Menace': [
+      [4, 'What is the big podrace on Tatooine called?', 'The Boonta Eve Classic', 'The Kessel Run', 'The Hutt Cup', 'The Dune Dash'],
+      [4, 'Who leads the Gungans?', 'Boss Nass', 'Captain Tarpals', 'Sio Bibble', 'Rune Haako'],
       [1, 'What kind of race does young Anakin win?', 'A podrace', 'A horse race', 'A foot race', 'A speeder bike race'],
       [1, 'What is the first name of the boy the Jedi find on Tatooine?', 'Anakin', 'Luke', 'Owen', 'Ben'],
       [2, 'What is the name of the young queen of Naboo?', 'Padmé Amidala', 'Leia Organa', 'Mon Mothma', 'Satine Kryze'],
@@ -663,6 +916,8 @@ export const TOPICS = {
       [3, 'Who is the cheating racer Anakin beats?', 'Sebulba', 'Watto', 'Greedo', 'Ben Quadinaros'],
       [3, 'What do the Jedi count in Anakin’s blood?', 'Midi-chlorians', 'Kyber cells', 'Force crystals', 'Holocrons']],
     'Attack of the Clones': [
+      [4, 'Who is the bounty hunter that tries to kill Padmé in her bed?', 'Zam Wesell', 'Aurra Sing', 'Cad Bane', 'Dengar'],
+      [4, 'Which Jedi ordered the clone army?', 'Sifo-Dyas', 'Mace Windu', 'Plo Koon', 'Ki-Adi-Mundi'],
       [1, 'What does Anakin say he hates because it gets everywhere?', 'Sand', 'Snow', 'Water', 'Smoke'],
       [1, 'Which tiny Jedi surprises everyone in a duel with Count Dooku?', 'Yoda', 'Grogu', 'Yaddle', 'Ezra'],
       [2, 'Who are the clones copied from?', 'Jango Fett', 'Boba Fett', 'Mace Windu', 'Count Dooku'],
@@ -670,6 +925,9 @@ export const TOPICS = {
       [3, 'On which planet is the big arena fight?', 'Geonosis', 'Mustafar', 'Utapau', 'Tatooine'],
       [3, 'What is the name of Obi-Wan’s four-armed friend with the diner?', 'Dex', 'Max', 'Rex', 'Lex']],
     'Revenge of the Sith': [
+      [4, 'Which Jedi falls to clone fire on Felucia?', 'Aayla Secura', 'Shaak Ti', 'Kit Fisto', 'Luminara Unduli'],
+      [3, 'Which color is Mace Windu’s lightsaber?', 'Purple', 'Green', 'Blue', 'Yellow'],
+      [4, 'On which planet does Obi-Wan fight General Grievous?', 'Utapau', 'Mustafar', 'Felucia', 'Mygeeto'],
       [1, 'What is the number of the order to wipe out the Jedi?', '66', '99', '13', '501'],
       [1, 'What does Anakin become at the end?', 'Darth Vader', 'Jedi Master', 'A clone', 'King of Naboo'],
       [2, 'On which lava planet do Anakin and Obi-Wan fight?', 'Mustafar', 'Geonosis', 'Hoth', 'Jakku'],
@@ -677,6 +935,9 @@ export const TOPICS = {
       [3, 'What is the name of the Wookiee home planet?', 'Kashyyyk', 'Endor', 'Kamino', 'Felucia'],
       [3, 'Which clone commander orders the shot at Obi-Wan?', 'Cody', 'Rex', 'Bly', 'Wolffe']],
     'The Sequels': [
+      [4, 'What is the name of the small old pirate who runs a castle?', 'Maz Kanata', 'Zorii Bliss', 'Rose Tico', 'Jannah'],
+      [4, 'What is Finn’s Stormtrooper number?', 'FN-2187', 'FN-1138', 'TK-421', 'FN-2003'],
+      [3, 'What is the name of the Stormtrooper captain in silver?', 'Phasma', 'Hux', 'Pryde', 'Krennic'],
       [1, 'Who is the main heroine of The Force Awakens?', 'Rey', 'Rose', 'Jyn', 'Leia'],
       [1, 'Which hero used to be a stormtrooper?', 'Finn', 'Poe', 'Han', 'Lando'],
       [2, 'Who plays Kylo Ren?', 'Adam Driver', 'Oscar Isaac', 'Domhnall Gleeson', 'John Boyega'],
@@ -684,6 +945,9 @@ export const TOPICS = {
       [3, 'On which island planet do we find old Luke?', 'Ahch-To', 'Scarif', 'Crait', 'Exegol'],
       [3, 'What is the name of the rich casino city?', 'Canto Bight', 'Cloud City', 'Coronet', 'Mos Espa']],
     'Rogue One and Solo': [
+      [4, 'What is the code name of the Death Star plans in Rogue One?', 'Stardust', 'Moonlight', 'Lodestar', 'Firefly'],
+      [4, 'Which crime group does Dryden Vos work for?', 'Crimson Dawn', 'Black Sun', 'The Pykes', 'The Hutts'],
+      [3, 'Who leads the work on the Death Star in Rogue One?', 'Krennic', 'Tarkin', 'Hux', 'Thrawn'],
       [1, 'What does the Rogue One team steal?', 'The Death Star plans', 'The Falcon', 'A lightsaber', 'Vader’s helmet'],
       [1, 'Who plays young Lando in Solo?', 'Donald Glover', 'Michael B. Jordan', 'John Boyega', 'Anthony Mackie'],
       [2, 'Who is the heroine of Rogue One?', 'Jyn Erso', 'Rey', 'Qi’ra', 'Hera Syndulla'],
@@ -691,6 +955,9 @@ export const TOPICS = {
       [3, 'On which beach planet does Rogue One end?', 'Scarif', 'Jedha', 'Naboo', 'Corellia'],
       [3, 'What is the name of Han’s first love in Solo?', 'Qi’ra', 'Val', 'Enfys', 'Sabé']],
     'The Clone Wars and Rebels': [
+      [4, 'What is the name of Maul’s brother?', 'Savage Opress', 'Feral Vizsla', 'Cad Bane', 'Embo'],
+      [4, 'What is Hera’s home planet?', 'Ryloth', 'Lothal', 'Shili', 'Onderon'],
+      [3, 'What was Anakin’s nickname for Ahsoka?', 'Snips', 'Skyguy', 'Spark', 'Rookie'],
       [1, 'Who is Anakin’s student in The Clone Wars?', 'Ahsoka Tano', 'Barriss Offee', 'Ezra Bridger', 'Aayla Secura'],
       [1, 'What color is Ahsoka’s skin?', 'Orange', 'Blue', 'Green', 'Purple'],
       [2, 'Which clone captain is Ahsoka’s good friend?', 'Rex', 'Fox', 'Cody', 'Gree'],
@@ -698,6 +965,8 @@ export const TOPICS = {
       [3, 'Which blue-skinned admiral hunts the Rebels crew?', 'Thrawn', 'Tarkin', 'Piett', 'Ozzel'],
       [3, 'What is the name of the Rebels crew’s ship?', 'The Ghost', 'The Phantom Eye', 'The Raven', 'The Outrider']],
     'The Mandalorian and Boba Fett': [
+      [4, 'Which animal is the sign on Din Djarin’s armor?', 'A mudhorn', 'A mythosaur', 'A bantha', 'A rancor'],
+      [4, 'What is the spear of pure beskar able to stop?', 'The Darksaber', 'A tractor beam', 'A rancor', 'A sonic charge'],
       [1, 'Finish the Mandalorian saying: "This is the..."', 'Way', 'End', 'Law', 'Truth'],
       [1, 'What does the Mandalorian almost never take off?', 'His helmet', 'His boots', 'His cape', 'His watch'],
       [2, 'Which part of the ship does Grogu love to play with?', 'A shiny metal ball', 'A steering wheel', 'A light bulb', 'A seat belt'],
@@ -705,6 +974,9 @@ export const TOPICS = {
       [3, 'What is the name of the Mandalorian’s first ship?', 'The Razor Crest', 'The Slave I', 'The Outrider', 'The Night Hawk'],
       [3, 'Who is Boba Fett’s right hand in his own show?', 'Fennec Shand', 'Cobb Vanth', 'Peli Motto', 'Black Krrsantan']],
     'Andor, Ahsoka and More': [
+      [4, 'On which planet was Cassian Andor born?', 'Kenari', 'Ferrix', 'Aldhani', 'Ghorman'],
+      [4, 'Who plays Luthen Rael?', 'Stellan Skarsgård', 'Mads Mikkelsen', 'Ben Mendelsohn', 'Andy Serkis'],
+      [3, 'On which prison world is Cassian locked up?', 'Narkina 5', 'Kessel', 'Ferrix', 'Aldhani'],
       [1, 'Who plays Obi-Wan in his own series?', 'Ewan McGregor', 'Liam Neeson', 'Alec Guinness', 'Hayden Christensen'],
       [1, 'Who plays Ahsoka in her own series?', 'Rosario Dawson', 'Zoe Kravitz', 'Tessa Thompson', 'Gina Torres'],
       [2, 'Who plays Cassian Andor?', 'Diego Luna', 'Pedro Pascal', 'Gael García Bernal', 'Oscar Isaac'],
@@ -712,6 +984,8 @@ export const TOPICS = {
       [3, 'Which senator secretly pays for the rebellion in Andor?', 'Mon Mothma', 'Bail Organa', 'Padmé Amidala', 'Jar Jar Binks'],
       [3, 'What are the twin sisters in The Acolyte called?', 'Osha and Mae', 'Jaina and Mara', 'Shin and Sabine', 'Rose and Paige']],
     'Star Wars Video Games': [
+      [4, 'Which studio made the first Knights of the Old Republic?', 'BioWare', 'Raven', 'Obsidian', 'Respawn'],
+      [4, 'Who is the hero of the Dark Forces games?', 'Kyle Katarn', 'Cal Kestis', 'Dash Rendar', 'Galen Marek'],
       [1, 'Which toy bricks have their own Star Wars games?', 'LEGO', 'Mega Bloks', 'K’NEX', 'Lincoln Logs'],
       [1, 'Whose secret apprentice are you in The Force Unleashed?', 'Darth Vader', 'Yoda', 'The Emperor', 'Count Dooku'],
       [2, 'Who is the hero of Jedi: Fallen Order?', 'Cal Kestis', 'Kyle Katarn', 'Starkiller', 'Ezra Bridger'],
@@ -719,6 +993,9 @@ export const TOPICS = {
       [3, 'Who is the main villain of Knights of the Old Republic?', 'Darth Malak', 'Darth Maul', 'Darth Nihilus', 'Darth Bane'],
       [3, 'Who is the thief hero of Star Wars Outlaws?', 'Kay Vess', 'Iden Versio', 'Jyn Erso', 'Bode Akuna']],
     'Books, Comics and the Real World': [
+      [4, 'In which real country did they film the planet Tatooine in 1976?', 'Tunisia', 'Morocco', 'Jordan', 'Egypt'],
+      [4, 'Who really wrote the book of the first movie, under George Lucas’s name?', 'Alan Dean Foster', 'Timothy Zahn', 'Ray Bradbury', 'Lawrence Kasdan'],
+      [3, 'In which California county is Skywalker Ranch?', 'Marin', 'Napa', 'Orange', 'San Diego'],
       [1, 'On which day do fans celebrate Star Wars Day?', 'May 4', 'May 25', 'July 7', 'December 1'],
       [1, 'Which company bought Star Wars in 2012?', 'Disney', 'Netflix', 'Warner Bros.', 'Amazon'],
       [2, 'What is the Star Wars land at the Disney parks called?', 'Galaxy’s Edge', 'Cloud City', 'Rebel Base', 'Outer Rim World'],
@@ -729,6 +1006,9 @@ export const TOPICS = {
 
   rings: { name: 'The Lord of the Rings', ch: 25, cats: {
     'The Fellowship': [
+      [4, 'What is the name of Legolas’s father?', 'Thranduil', 'Elrond', 'Celeborn', 'Haldir'],
+      [4, 'What is the name of Boromir’s brother?', 'Faramir', 'Denethor', 'Éomer', 'Isildur'],
+      [3, 'What is Gimli’s weapon of choice?', 'An axe', 'A hammer', 'A sword', 'A mace'],
       [1, 'How many members does the Fellowship have at the start?', 'Nine', 'Seven', 'Eight', 'Twelve'],
       [1, 'Who is the elf with the bow?', 'Legolas', 'Elrond', 'Haldir', 'Celeborn'],
       [2, 'What kind of being is Gimli?', 'A dwarf', 'An elf', 'A hobbit', 'A wizard'],
@@ -736,6 +1016,9 @@ export const TOPICS = {
       [3, 'Which land does Boromir come from?', 'Gondor', 'Rohan', 'Mordor', 'Arnor'],
       [3, 'What is Pippin’s full first name?', 'Peregrin', 'Philip', 'Pimpernel', 'Perrin']],
     'Hobbits': [
+      [4, 'What is the name of Frodo’s mother?', 'Primula', 'Belladonna', 'Lobelia', 'Esmeralda'],
+      [4, 'What is the name of Sam’s father, known as the Gaffer?', 'Hamfast', 'Drogo', 'Bungo', 'Paladin'],
+      [3, 'What is the name of Bilbo’s nasty relatives who want his house?', 'The Sackville-Bagginses', 'The Proudfoots', 'The Boffins', 'The Bracegirdles'],
       [1, 'What is the hobbits’ homeland called?', 'The Shire', 'Rohan', 'Rivendell', 'The Vale'],
       [1, 'Which hobbit carries the Ring to Mordor?', 'Frodo', 'Merry', 'Pippin', 'Bilbo'],
       [2, 'What is the name of Frodo and Bilbo’s home?', 'Bag End', 'Brandy Hall', 'The Green Dragon', 'Bree House'],
@@ -743,6 +1026,9 @@ export const TOPICS = {
       [3, 'Who does Sam marry?', 'Rosie Cotton', 'Lobelia', 'Daisy Gamgee', 'Belladonna Took'],
       [3, 'What is Merry’s full first name?', 'Meriadoc', 'Meredith', 'Merrimac', 'Merlin']],
     'The Bad Side': [
+      [4, 'Who was Sauron’s old master?', 'Morgoth', 'Saruman', 'Gothmog', 'Ungoliant'],
+      [4, 'What is the name of the huge battering ram at Minas Tirith?', 'Grond', 'Glamdring', 'Gorgoroth', 'Gothmog'],
+      [3, 'What is the name of the king of the Nazgûl, by title?', 'The Witch-king of Angmar', 'The Mouth of Sauron', 'The Lord of Barad-dûr', 'The Pale King'],
       [1, 'What does Gollum call the Ring?', 'My precious', 'My treasure', 'My darling', 'My secret'],
       [1, 'Who made the One Ring?', 'Sauron', 'Saruman', 'Gandalf', 'Elrond'],
       [2, 'Which white wizard turns to the bad side?', 'Saruman', 'Radagast', 'Gandalf', 'Denethor'],
@@ -750,6 +1036,10 @@ export const TOPICS = {
       [3, 'What is the name of the giant spider?', 'Shelob', 'Aragog', 'Ungol', 'Charlotte'],
       [3, 'What kind of fiery monster does Gandalf fight in Moria?', 'A Balrog', 'A dragon', 'A troll', 'A Nazgûl']],
     'Places': [
+      [4, 'Which mountain pass does the Fellowship fail to cross in the snow?', 'Caradhras', 'Cirith Ungol', 'Erebor', 'Amon Sûl'],
+      [3, 'In which wood does Treebeard live?', 'Fangorn', 'Lothlórien', 'Mirkwood', 'The Old Forest'],
+      [4, 'What is the inn in Bree called?', 'The Prancing Pony', 'The Green Dragon', 'The Golden Perch', 'The Ivy Bush'],
+      [3, 'What is the name of the king’s golden hall in Rohan?', 'Meduseld', 'Helm’s Deep', 'Isengard', 'Amon Hen'],
       [1, 'Where must the Ring be destroyed?', 'Mount Doom', 'The Lonely Mountain', 'Helm’s Deep', 'Weathertop'],
       [1, 'What is Sauron’s dark land called?', 'Mordor', 'Moria', 'Rohan', 'Gondor'],
       [2, 'Where does Elrond live?', 'Rivendell', 'Lothlórien', 'Mirkwood', 'Isengard'],
@@ -757,6 +1047,9 @@ export const TOPICS = {
       [3, 'What is the white capital city of Gondor?', 'Minas Tirith', 'Edoras', 'Osgiliath', 'Minas Ithil'],
       [3, 'What is the name of Saruman’s tower?', 'Orthanc', 'Barad-dûr', 'Cirith Ungol', 'Amon Hen']],
     'Making the Movies': [
+      [4, 'Who sings "May It Be" in the first movie?', 'Enya', 'Annie Lennox', 'Emilíana Torrini', 'Loreena McKennitt'],
+      [4, 'Who was first hired to play Aragorn, and then replaced?', 'Stuart Townsend', 'Russell Crowe', 'Daniel Day-Lewis', 'Vin Diesel'],
+      [3, 'Who wrote the music for the movies?', 'Howard Shore', 'John Williams', 'Hans Zimmer', 'James Horner'],
       [1, 'Who directed The Lord of the Rings movies?', 'Peter Jackson', 'Ridley Scott', 'Guillermo del Toro', 'Sam Raimi'],
       [1, 'In which country were the movies filmed?', 'New Zealand', 'Iceland', 'Ireland', 'Norway'],
       [2, 'Who plays Gollum?', 'Andy Serkis', 'Elijah Wood', 'Dominic Monaghan', 'Billy Boyd'],
@@ -764,6 +1057,9 @@ export const TOPICS = {
       [3, 'Who plays Arwen?', 'Liv Tyler', 'Cate Blanchett', 'Miranda Otto', 'Winona Ryder'],
       [3, 'What did Viggo Mortensen break by kicking a helmet?', 'His toes', 'His ankle', 'His knee', 'A camera']],
     'Big Moments': [
+      [4, 'Which broken sword is made new for Aragorn?', 'Narsil', 'Herugrim', 'Glamdring', 'Orcrist'],
+      [4, 'On which hill is Frodo stabbed by the Witch-king?', 'Weathertop', 'Amon Hen', 'Caradhras', 'Cerin Amroth'],
+      [3, 'What does Pippin knock down the well in Moria?', 'A skeleton', 'His sword', 'A lantern', 'A book'],
       [1, 'What does Gandalf shout on the bridge?', 'You shall not pass!', 'Run for your lives!', 'This is the end!', 'I will be back!'],
       [2, 'What are the giant talking trees called?', 'Ents', 'Orcs', 'Wargs', 'Wights'],
       [2, 'Who kills the Witch-king?', 'Éowyn', 'Aragorn', 'Gandalf', 'Legolas', 's'],
@@ -773,6 +1069,8 @@ export const TOPICS = {
 
   scandal: { name: 'Scandal', ch: 17, cats: {
     'Olivia Pope': [
+      [4, 'What sport did Olivia do at boarding school?', 'Swimming', 'Tennis', 'Fencing', 'Rowing'],
+      [4, 'What is Olivia’s middle name?', 'Carolyn', 'Maya', 'Denise', 'Elaine'],
       [1, 'What is Olivia’s last name?', 'Pope', 'Grant', 'Keating', 'Bishop'],
       [1, 'Who plays Olivia?', 'Kerry Washington', 'Viola Davis', 'Gabrielle Union', 'Taraji P. Henson'],
       [2, 'What does Olivia fix for a living?', 'Scandals and crises', 'Broken cars', 'Old houses', 'Bad haircuts'],
@@ -780,6 +1078,10 @@ export const TOPICS = {
       [3, 'What is the name of Olivia’s father?', 'Rowan', 'Cyrus', 'Hollis', 'Edison'],
       [3, 'Which senator was once engaged to Olivia?', 'Edison Davis', 'Jake Ballard', 'Hollis Doyle', 'David Rosen']],
     'The White House': [
+      [4, 'Which state was Fitz the governor of?', 'California', 'Texas', 'Vermont', 'Virginia'],
+      [4, 'What is the name of Fitz’s loyal Secret Service man?', 'Tom', 'Hal', 'Jake', 'Edison'],
+      [4, 'What is the name of Fitz and Mellie’s son who dies?', 'Jerry', 'Teddy', 'Andrew', 'Karl', 's'],
+      [3, 'What is Fitz’s middle name?', 'Thomas', 'James', 'Warren', 'Gerald'],
       [1, 'What does everyone call President Grant for short?', 'Fitz', 'Jack', 'Teddy', 'Ben'],
       [1, 'What is the First Lady called?', 'Mellie', 'Abby', 'Sally', 'Quinn'],
       [2, 'Who is the president’s chief of staff at the start?', 'Cyrus Beene', 'David Rosen', 'Harrison Wright', 'Tom Larsen'],
@@ -787,6 +1089,8 @@ export const TOPICS = {
       [3, 'Which party does President Grant belong to?', 'Republican', 'Democratic', 'Independent', 'Green'],
       [3, 'What job does Cyrus’s husband James have?', 'Reporter', 'Doctor', 'Judge', 'Chef']],
     'The Gladiators': [
+      [4, 'What is Marcus’s last name?', 'Walker', 'Wright', 'Davis', 'Ballard'],
+      [4, 'What is Huck’s real first name?', 'Diego', 'Carlos', 'Javier', 'Miguel'],
       [1, 'Olivia’s team call themselves gladiators in what?', 'Suits', 'Heels', 'Armor', 'Ties'],
       [1, 'Who on the team is a hacker and a former assassin?', 'Huck', 'Harrison', 'Stephen', 'David'],
       [2, 'What is Quinn’s last name when we meet her?', 'Perkins', 'Whelan', 'Langston', 'Foster'],
@@ -794,6 +1098,9 @@ export const TOPICS = {
       [3, 'What is Quinn’s real name?', 'Lindsay Dwyer', 'Amanda Tanner', 'Jenny Nystrom', 'Becky Flynn'],
       [3, 'What is Harrison’s last name?', 'Wright', 'Finch', 'Reed', 'Cole']],
     'Secrets': [
+      [4, 'What is the fake paper company that hides B613?', 'Acme Limited', 'Wonderland Inc.', 'Remington Ltd.', 'Publius Group'],
+      [4, 'In which Ohio place was the election stolen?', 'Defiance', 'Toledo', 'Dayton', 'Akron'],
+      [3, 'In which state were the votes stolen for Fitz?', 'Ohio', 'Florida', 'Iowa', 'Virginia'],
       [1, 'What does Olivia snack on with her wine?', 'Popcorn', 'Pretzels', 'Olives', 'Chocolate'],
       [1, 'What is the secret spy group called?', 'B613', 'A113', 'Section 9', 'Unit 51'],
       [2, 'In which state did Fitz build a dream house for Olivia?', 'Vermont', 'Maine', 'Virginia', 'Montana'],
@@ -801,6 +1108,8 @@ export const TOPICS = {
       [3, 'What do Olivia and Fitz dream of making in Vermont?', 'Jam', 'Cheese', 'Candles', 'Maple syrup'],
       [3, 'What is the top job in B613 called?', 'Command', 'Control', 'Captain', 'Chief']],
     'The Cast': [
+      [4, 'Who plays Abby?', 'Darby Stanchfield', 'Katie Lowes', 'Kate Burton', 'Bellamy Young'],
+      [4, 'Who plays David Rosen?', 'Joshua Malina', 'Jeff Perry', 'George Newbern', 'Dan Bucatinsky'],
       [1, 'Who plays President Fitz?', 'Tony Goldwyn', 'Scott Foley', 'Josh Charles', 'Rob Lowe'],
       [1, 'Who plays Mellie?', 'Bellamy Young', 'Darby Stanchfield', 'Katie Lowes', 'Kate Burton'],
       [2, 'Who plays Cyrus?', 'Jeff Perry', 'Joe Morton', 'Joshua Malina', 'Dan Bucatinsky'],
@@ -808,6 +1117,8 @@ export const TOPICS = {
       [3, 'Who plays Huck?', 'Guillermo Diaz', 'Columbus Short', 'Henry Ian Cusick', 'George Newbern'],
       [3, 'Who plays Jake Ballard?', 'Scott Foley', 'Tony Goldwyn', 'Matt Letscher', 'Norm Lewis']],
     'Behind the Scenes': [
+      [4, 'In which year did the last episode of Scandal air?', '2018', '2016', '2017', '2019'],
+      [4, 'In which year did Scandal first air?', '2012', '2010', '2013', '2011'],
       [1, 'Who created Scandal?', 'Shonda Rhimes', 'Ava DuVernay', 'Tina Fey', 'Ryan Murphy'],
       [1, 'In which city does Scandal take place?', 'Washington, D.C.', 'New York', 'Chicago', 'Los Angeles'],
       [2, 'Which channel was Scandal on?', 'ABC', 'NBC', 'CBS', 'HBO'],
@@ -818,6 +1129,12 @@ export const TOPICS = {
 
   disney: { name: 'Disney', ch: 33, cats: {
     'Princesses': [
+      [4, 'How many older sisters does Ariel have?', '6', '5', '7', '3'],
+      [4, 'Which kingdom is Prince Hans from?', 'The Southern Isles', 'Corona', 'Weselton', 'DunBroch'],
+      [4, 'What is the name of Tiana’s best friend?', 'Charlotte La Bouff', 'Mama Odie', 'Eudora', 'Drizella'],
+      [3, 'What is the name of Belle’s father?', 'Maurice', 'Gaston', 'Cogsworth', 'Philippe'],
+      [4, 'What is Aurora’s name while she hides with the fairies?', 'Briar Rose', 'Snowdrop', 'Merryweather', 'Lily'],
+      [3, 'What is the name of Mulan’s horse?', 'Khan', 'Maximus', 'Philippe', 'Angus'],
       [1, 'Who loses a glass slipper?', 'Cinderella', 'Belle', 'Aurora', 'Jasmine'],
       [1, 'Who bites the poisoned apple?', 'Snow White', 'Ariel', 'Rapunzel', 'Tiana'],
       [2, 'What is the name of Ariel’s little fish friend?', 'Flounder', 'Sebastian', 'Scuttle', 'Bubbles'],
@@ -825,6 +1142,11 @@ export const TOPICS = {
       [3, 'What is the name of Rapunzel’s chameleon?', 'Pascal', 'Maximus', 'Meeko', 'Gus'],
       [3, 'Which country is Merida from?', 'Scotland', 'Ireland', 'Norway', 'Wales']],
     'Villains': [
+      [4, 'Where do the bad boys turn into donkeys in Pinocchio?', 'Pleasure Island', 'Monstro Bay', 'Fun Town', 'Donkey Cove'],
+      [3, 'What is Jafar’s job?', 'Grand vizier', 'General', 'Court wizard', 'Treasurer'],
+      [4, 'What is the name of the hunter in Tarzan?', 'Clayton', 'McLeach', 'Ratcliffe', 'Rourke'],
+      [4, 'What is the name of Maleficent’s raven?', 'Diablo', 'Iago', 'Lucifer', 'Archimedes'],
+      [3, 'What are the names of Ursula’s two eels?', 'Flotsam and Jetsam', 'Pain and Panic', 'Si and Am', 'Jasper and Horace'],
       [1, 'Who is Simba’s evil uncle?', 'Scar', 'Jafar', 'Zazu', 'Shere Khan'],
       [1, 'Who wants to make a coat out of puppies?', 'Cruella de Vil', 'Ursula', 'Lady Tremaine', 'Madam Mim'],
       [2, 'Who puts the curse on Sleeping Beauty?', 'Maleficent', 'The Evil Queen', 'Mother Gothel', 'Yzma'],
@@ -832,6 +1154,11 @@ export const TOPICS = {
       [3, 'Who is the villain in The Princess and the Frog?', 'Dr. Facilier', 'Hans', 'Gaston', 'Ratcliffe'],
       [3, 'Who is the villain in The Hunchback of Notre Dame?', 'Frollo', 'Clopin', 'Phoebus', 'Rourke']],
     'Songs': [
+      [3, 'Who wrote the songs of The Lion King with Tim Rice?', 'Elton John', 'Phil Collins', 'Billy Joel', 'Sting'],
+      [4, 'Which Disney movie has the song "Baby Mine"?', 'Dumbo', 'Bambi', 'Lady and the Tramp', 'The Aristocats'],
+      [4, 'Which brothers wrote the songs for Mary Poppins?', 'The Shermans', 'The Gershwins', 'The Everlys', 'The Gibbs'],
+      [4, 'Which singer recorded the pop version of "Reflection" at 17?', 'Christina Aguilera', 'Britney Spears', 'Mandy Moore', 'Jessica Simpson'],
+      [3, 'Who wrote the songs for Encanto?', 'Lin-Manuel Miranda', 'Alan Menken', 'Randy Newman', 'Pasek and Paul'],
       [1, 'Which movie is "Let It Go" from?', 'Frozen', 'Moana', 'Tangled', 'Brave'],
       [1, 'Which movie is "Under the Sea" from?', 'The Little Mermaid', 'Finding Nemo', 'Moana', 'Lilo & Stitch'],
       [2, 'What does "Hakuna Matata" mean?', 'No worries', 'Good morning', 'Long live the king', 'Be brave'],
@@ -839,6 +1166,11 @@ export const TOPICS = {
       [3, 'Who sang "You’ll Be in My Heart" for Tarzan?', 'Phil Collins', 'Elton John', 'Sting', 'Randy Newman'],
       [3, 'Which movie first had "When You Wish Upon a Star"?', 'Pinocchio', 'Peter Pan', 'Cinderella', 'Dumbo']],
     'The Parks': [
+      [4, 'What is the name of the purple dragon at Epcot?', 'Figment', 'Elliott', 'Mushu', 'Sparks'],
+      [4, 'Which ride was first shown at the 1964 World’s Fair?', 'It’s a Small World', 'Space Mountain', 'Peter Pan’s Flight', 'The Haunted Mansion'],
+      [4, 'In which city did a Disney park open in 2016?', 'Shanghai', 'Hong Kong', 'Singapore', 'Seoul'],
+      [4, 'What is the secret club at Disneyland called?', 'Club 33', 'Club 55', 'The 1901', 'The Magic Key'],
+      [3, 'What is the giant tree at Animal Kingdom called?', 'The Tree of Life', 'The Tree of Souls', 'The Great Oak', 'Grandmother Willow'],
       [1, 'In which state is the first Disneyland?', 'California', 'Florida', 'Texas', 'New York'],
       [1, 'Which city is Walt Disney World near?', 'Orlando', 'Miami', 'Tampa', 'Atlanta'],
       [2, 'Whose castle is in the middle of Florida’s Magic Kingdom?', 'Cinderella’s', 'Sleeping Beauty’s', 'Belle’s', 'Elsa’s'],
@@ -846,6 +1178,11 @@ export const TOPICS = {
       [3, 'Which Disney park has the giant silver ball?', 'Epcot', 'Animal Kingdom', 'Magic Kingdom', 'Hollywood Studios'],
       [3, 'How many happy haunts live in the Haunted Mansion?', '999', '666', '100', '1,313']],
     'Sidekicks': [
+      [3, 'What is the name of the pig in Moana?', 'Pua', 'Heihei', 'Puka', 'Bacon'],
+      [4, 'What is the name of the raccoon in Pocahontas?', 'Meeko', 'Flit', 'Percy', 'Rajah'],
+      [3, 'What is the name of Ariel’s seagull friend?', 'Scuttle', 'Zazu', 'Kevin', 'Becky'],
+      [4, 'What is the name of Cinderella’s dog?', 'Bruno', 'Pluto', 'Copper', 'Toby'],
+      [3, 'What is the name of the cricket in Mulan?', 'Cri-Kee', 'Jiminy', 'Chirpy', 'Gus'],
       [1, 'What is the name of the cowboy in Toy Story?', 'Woody', 'Buzz', 'Rex', 'Slinky'],
       [1, 'What is the name of the meerkat in The Lion King?', 'Timon', 'Pumbaa', 'Rafiki', 'Zazu'],
       [2, 'What is Stitch’s experiment number?', '626', '101', '313', '747'],
@@ -853,6 +1190,9 @@ export const TOPICS = {
       [3, 'What is the name of Moana’s rooster?', 'Heihei', 'Pua', 'Maui', 'Tamatoa'],
       [3, 'What kind of fish is Dory?', 'A blue tang', 'An angelfish', 'A parrotfish', 'A betta']],
     'Mickey and Friends': [
+      [4, 'What is the name of Minnie’s cat?', 'Figaro', 'Lucifer', 'Marie', 'Duchess'],
+      [4, 'What coin is Scrooge McDuck’s lucky Number One?', 'A dime', 'A penny', 'A nickel', 'A quarter'],
+      [4, 'What is Donald Duck’s middle name?', 'Fauntleroy', 'Ferdinand', 'Horace', 'Fitzgerald'],
       [1, 'What is the name of Mickey’s dog?', 'Pluto', 'Goofy', 'Bruno', 'Butch'],
       [1, 'What kind of animals are Chip and Dale?', 'Chipmunks', 'Beavers', 'Mice', 'Hamsters'],
       [2, 'Who are Donald Duck’s three nephews?', 'Huey, Dewey and Louie', 'Chip, Dale and Max', 'Morty, Ferdie and Gus', 'Larry, Moe and Curly'],
@@ -863,6 +1203,8 @@ export const TOPICS = {
 
   marvel: { name: 'Marvel Universe', ch: 35, cats: {
     'Heroes': [
+      [4, 'What is Scarlet Witch’s twin brother’s first name?', 'Pietro', 'Viktor', 'Stefan', 'Dmitri'],
+      [4, 'What is the name of Ant-Man’s daughter?', 'Cassie', 'Hope', 'Janet', 'Peggy'],
       [1, 'What is Iron Man’s real name?', 'Tony Stark', 'Steve Rogers', 'Bruce Banner', 'Scott Lang'],
       [1, 'What does Thor carry?', 'A hammer', 'A shield', 'A bow', 'A whip'],
       [2, 'What metal is Captain America’s shield made of?', 'Vibranium', 'Adamantium', 'Titanium', 'Steel'],
@@ -870,6 +1212,9 @@ export const TOPICS = {
       [3, 'What is Hawkeye’s real name?', 'Clint Barton', 'Sam Wilson', 'Phil Coulson', 'James Rhodes'],
       [3, 'What was Doctor Strange’s job before he learned magic?', 'Surgeon', 'Lawyer', 'Pilot', 'Teacher']],
     'Villains': [
+      [4, 'What is Red Skull’s real name?', 'Johann Schmidt', 'Arnim Zola', 'Helmut Zemo', 'Wolfgang von Strucker'],
+      [4, 'Which villain splits up the Avengers in Civil War?', 'Zemo', 'Crossbones', 'Ultron', 'Whiplash'],
+      [3, 'What is the real name of Killmonger?', 'Erik Stevens', 'Ulysses Klaue', 'Victor Shade', 'Brock Rumlow'],
       [1, 'Which purple villain snaps his fingers?', 'Thanos', 'Ultron', 'Loki', 'Galactus'],
       [1, 'Who is Thor’s trouble-making brother?', 'Loki', 'Odin', 'Heimdall', 'Fandral'],
       [2, 'Who fights T’Challa for the throne in Black Panther?', 'Killmonger', 'Klaue', 'Namor', 'Zemo'],
@@ -877,6 +1222,10 @@ export const TOPICS = {
       [3, 'Which World War II villain does Captain America fight?', 'Red Skull', 'Doctor Doom', 'Whiplash', 'Mandarin'],
       [3, 'Who does Doctor Strange annoy by saying he came to bargain?', 'Dormammu', 'Mordo', 'Hela', 'Ego']],
     'Stones and Gadgets': [
+      [4, 'What is the name of Tony Stark’s second AI helper?', 'F.R.I.D.A.Y.', 'E.D.I.T.H.', 'K.A.R.E.N.', 'H.E.R.B.I.E.'],
+      [3, 'What metal is Thor’s hammer made of?', 'Uru', 'Vibranium', 'Adamantium', 'Mithril'],
+      [4, 'Which dwarf makes Thor’s new axe?', 'Eitri', 'Brokk', 'Sindri', 'Dvalin'],
+      [3, 'Which stone was inside the Tesseract?', 'Space', 'Power', 'Mind', 'Reality'],
       [1, 'How many Infinity Stones are there?', 'Six', 'Five', 'Seven', 'Three'],
       [1, 'Which feeling turns Bruce Banner into the Hulk?', 'Anger', 'Sadness', 'Hunger', 'Joy'],
       [2, 'What is the name of Thor’s first hammer?', 'Mjolnir', 'Gungnir', 'Stormbreaker', 'Hofund'],
@@ -885,6 +1234,10 @@ export const TOPICS = {
       [3, 'On which planet is the Soul Stone hidden?', 'Vormir', 'Titan', 'Xandar', 'Knowhere'],
       [3, 'Who snaps their fingers to beat Thanos at the end?', 'Iron Man', 'Hulk', 'Thor', 'Captain Marvel', 's']],
     'Spider-Man': [
+      [4, 'What is the real name of the Lizard?', 'Curt Connors', 'Max Dillon', 'Flint Marko', 'Adrian Toomes'],
+      [4, 'What is the first name of J. Jonah Jameson’s astronaut son?', 'John', 'Eddie', 'Harry', 'Flash'],
+      [3, 'In which comic did Spider-Man first appear?', 'Amazing Fantasy 15', 'Tales of Suspense 39', 'Journey into Mystery 83', 'Strange Tales 110'],
+      [3, 'What is the name of Miles Morales’s uncle?', 'Aaron', 'Jefferson', 'Ben', 'Otto'],
       [1, 'What is Spider-Man’s real name?', 'Peter Parker', 'Harry Osborn', 'Eddie Brock', 'Ned Leeds'],
       [1, 'What is the name of Peter’s aunt?', 'May', 'June', 'Anna', 'Martha'],
       [2, 'Who is the main hero of Into the Spider-Verse?', 'Miles Morales', 'Gwen Stacy', 'Miguel O’Hara', 'Ben Reilly'],
@@ -892,6 +1245,9 @@ export const TOPICS = {
       [3, 'Which newspaper hates Spider-Man?', 'The Daily Bugle', 'The Daily Planet', 'The Daily Prophet', 'The Gotham Gazette'],
       [3, 'What is Doctor Octopus’s real first name?', 'Otto', 'Oscar', 'Norman', 'Curt']],
     'The Guardians': [
+      [4, 'What is the city inside a giant dead being’s skull called?', 'Knowhere', 'Xandar', 'Morag', 'Contraxia'],
+      [4, 'What is the name of the telepathic Soviet dog?', 'Cosmo', 'Laika', 'Lucky', 'Rocky'],
+      [3, 'What is the name of Star-Lord’s father?', 'Ego', 'Yondu', 'Ronan', 'Stakar'],
       [1, 'What kind of animal does Rocket look like?', 'A raccoon', 'A fox', 'A badger', 'A weasel'],
       [1, 'Which Guardian only says his own name?', 'Groot', 'Drax', 'Yondu', 'Kraglin'],
       [2, 'What is Star-Lord’s real name?', 'Peter Quill', 'Peter Parker', 'Scott Lang', 'Richard Rider'],
@@ -899,6 +1255,11 @@ export const TOPICS = {
       [3, 'What is the name of the Guardians’ first ship?', 'The Milano', 'The Benatar', 'The Statesman', 'The Bowie'],
       [3, 'Who does the voice of Groot?', 'Vin Diesel', 'Bradley Cooper', 'Dave Bautista', 'Michael Rooker']],
     'On Screen': [
+      [4, 'Who played the Hulk in the 2008 movie?', 'Edward Norton', 'Eric Bana', 'Mark Ruffalo', 'Lou Ferrigno'],
+      [4, 'Who directed the first Avengers movie?', 'Joss Whedon', 'Joe Russo', 'Kenneth Branagh', 'Jon Favreau'],
+      [3, 'In which year did the first Avengers movie come out?', '2012', '2010', '2013', '2014'],
+      [3, 'Which Marvel show had the song "Agatha All Along"?', 'WandaVision', 'Loki', 'Hawkeye', 'Moon Knight'],
+      [3, 'Who directed Black Panther?', 'Ryan Coogler', 'Jon Favreau', 'Joe Russo', 'Chloé Zhao'],
       [1, 'Who plays Iron Man?', 'Robert Downey Jr.', 'Chris Pratt', 'Mark Ruffalo', 'Paul Rudd'],
       [1, 'Who plays Captain America in the first Avengers movie?', 'Chris Evans', 'Chris Hemsworth', 'Chris Pratt', 'Sebastian Stan'],
       [2, 'Who plays Black Widow in the Avengers movies?', 'Scarlett Johansson', 'Elizabeth Olsen', 'Brie Larson', 'Zoe Saldaña'],
@@ -909,6 +1270,9 @@ export const TOPICS = {
 
   dc: { name: 'DC Universe', ch: 37, cats: {
     'Batman': [
+      [4, 'In which issue of Detective Comics did Batman first appear?', '27', '1', '38', '100'],
+      [4, 'Who was the second Robin?', 'Jason Todd', 'Tim Drake', 'Damian Wayne', 'Dick Grayson'],
+      [3, 'What is the first name of Batman’s mother?', 'Martha', 'Mary', 'Margaret', 'Selina'],
       [1, 'What is Batman’s real name?', 'Bruce Wayne', 'Clark Kent', 'Dick Grayson', 'Harvey Dent'],
       [1, 'What is the name of Batman’s butler?', 'Alfred', 'Jeeves', 'Lucius', 'Gordon'],
       [2, 'Which city does Batman protect?', 'Gotham City', 'Metropolis', 'Star City', 'Central City'],
@@ -916,6 +1280,9 @@ export const TOPICS = {
       [3, 'Which villain breaks Batman’s back in the comics?', 'Bane', 'Killer Croc', 'Deathstroke', 'Clayface'],
       [3, 'What is the name of the asylum for Batman’s villains?', 'Arkham', 'Belle Reve', 'Blackgate', 'Ravencroft']],
     'Superman': [
+      [4, 'In which year did Superman first appear?', '1938', '1929', '1945', '1951'],
+      [4, 'What is the name of Superman’s dog?', 'Krypto', 'Ace', 'Cosmo', 'Rex'],
+      [3, 'Who are Superman’s Earth parents?', 'Jonathan and Martha', 'Jor-El and Lara', 'Joseph and Mary', 'Sam and Ella'],
       [1, 'What makes Superman weak?', 'Kryptonite', 'Silver', 'Salt water', 'Loud noise'],
       [1, 'What is Clark Kent’s job?', 'Reporter', 'Teacher', 'Lawyer', 'Police officer'],
       [2, 'Which city does Superman live in?', 'Metropolis', 'Gotham City', 'National City', 'Coast City'],
@@ -923,6 +1290,9 @@ export const TOPICS = {
       [3, 'What name was Superman given on Krypton?', 'Kal-El', 'Jor-El', 'Zor-El', 'General Zod'],
       [3, 'Which newspaper does Lois Lane write for?', 'The Daily Planet', 'The Daily Bugle', 'The Metropolis Times', 'The Gotham Gazette']],
     'The Justice League': [
+      [4, 'What is the name of the Green Lantern who was a Marine, John...?', 'Stewart', 'Jordan', 'Gardner', 'Rayner'],
+      [4, 'What is the Martian Manhunter’s real name?', 'J’onn J’onzz', 'M’gann M’orzz', 'Kal-El', 'Katar Hol'],
+      [3, 'What is Aquaman’s first name on land?', 'Arthur', 'Orin', 'Garth', 'Orm'],
       [1, 'What does Wonder Woman’s lasso make people do?', 'Tell the truth', 'Fall asleep', 'Dance', 'Forget everything'],
       [1, 'Which hero runs faster than anyone?', 'The Flash', 'Cyborg', 'Aquaman', 'Green Arrow'],
       [2, 'What is Wonder Woman’s home island called?', 'Themyscira', 'Atlantis', 'Genosha', 'Corto Maltese'],
@@ -930,6 +1300,9 @@ export const TOPICS = {
       [3, 'What does Barry Allen do for work when he is not the Flash?', 'Police scientist', 'Race car driver', 'Mailman', 'Doctor'],
       [3, 'Which magic word does Billy Batson shout?', 'Shazam', 'Abracadabra', 'Excelsior', 'Kapow']],
     'Villains': [
+      [4, 'What is the real name of Mr. Freeze?', 'Victor Fries', 'Victor Zsasz', 'Waylon Jones', 'Basil Karlo'],
+      [4, 'What is the name of Darkseid’s planet?', 'Apokolips', 'New Genesis', 'Oa', 'Krypton'],
+      [3, 'What is Two-Face’s real name?', 'Harvey Dent', 'Edward Nygma', 'Jonathan Crane', 'Victor Fries'],
       [1, 'Which clown is Batman’s worst enemy?', 'The Joker', 'The Riddler', 'Two-Face', 'Mr. Freeze'],
       [1, 'Who is Superman’s bald enemy?', 'Lex Luthor', 'Doomsday', 'Brainiac', 'Darkseid'],
       [2, 'Which villain flips a coin to decide?', 'Two-Face', 'The Penguin', 'Black Mask', 'Scarecrow'],
@@ -937,6 +1310,10 @@ export const TOPICS = {
       [3, 'What is the Penguin’s real name in the comics?', 'Oswald Cobblepot', 'Edward Nygma', 'Victor Fries', 'Jonathan Crane'],
       [3, 'What was Harley Quinn’s job before she met the Joker?', 'Psychiatrist', 'Judge', 'Teacher', 'Acrobat']],
     'At the Movies': [
+      [3, 'Who played Bane in The Dark Knight Rises?', 'Tom Hardy', 'Tom Hiddleston', 'Jason Momoa', 'Idris Elba'],
+      [3, 'Which actor was the Riddler in Batman Forever?', 'Jim Carrey', 'Tommy Lee Jones', 'Paul Dano', 'Frank Gorshin'],
+      [4, 'Who directed Batman & Robin in 1997?', 'Joel Schumacher', 'Tim Burton', 'Richard Donner', 'Ivan Reitman'],
+      [3, 'Who wrote the music for the 1989 Batman?', 'Danny Elfman', 'Hans Zimmer', 'John Williams', 'Alan Silvestri'],
       [1, 'Who plays Batman in The Dark Knight?', 'Christian Bale', 'Ben Affleck', 'George Clooney', 'Val Kilmer'],
       [1, 'Who plays Aquaman?', 'Jason Momoa', 'Henry Cavill', 'Ezra Miller', 'Ray Fisher'],
       [2, 'Who played Batman in the 1989 movie?', 'Michael Keaton', 'Val Kilmer', 'George Clooney', 'Adam West'],
@@ -944,6 +1321,9 @@ export const TOPICS = {
       [3, 'Who won an Oscar for playing the Joker in 2019’s Joker?', 'Joaquin Phoenix', 'Jared Leto', 'Jack Nicholson', 'Willem Dafoe'],
       [3, 'Who played Superman in the 1978 movie?', 'Christopher Reeve', 'Brandon Routh', 'Dean Cain', 'George Reeves']],
     'On TV': [
+      [4, 'Who played Lex Luthor in Smallville?', 'Michael Rosenbaum', 'Tom Welling', 'John Glover', 'Jon Cryer'],
+      [4, 'What is the name of Oliver Queen’s home city in Arrow?', 'Star City', 'Central City', 'National City', 'Coast City'],
+      [3, 'Who played Catwoman first in the 1960s Batman show?', 'Julie Newmar', 'Eartha Kitt', 'Lee Meriwether', 'Yvonne Craig'],
       [1, 'Which hero did Adam West play on TV?', 'Batman', 'Superman', 'The Flash', 'Green Lantern'],
       [1, 'Which show is about the archer Oliver Queen?', 'Arrow', 'Gotham', 'Titans', 'Hawkeye'],
       [2, 'Which show followed Clark Kent as a teenager?', 'Smallville', 'Krypton', 'Young Justice', 'Lois & Clark'],
@@ -954,6 +1334,9 @@ export const TOPICS = {
 
   games: { name: 'Video Games', ch: 64, cats: {
     'Classics': [
+      [4, 'What is the name of the hero of Pitfall!?', 'Pitfall Harry', 'Jungle Jim', 'Lode Runner', 'Indy'],
+      [4, 'What was Pac-Man called at first in Japan?', 'Puck-Man', 'Pakku-Man X', 'Chomp', 'Mr. Dot'],
+      [3, 'Who made Tetris?', 'Alexey Pajitnov', 'Shigeru Miyamoto', 'Nolan Bushnell', 'Hideo Kojima'],
       [1, 'In which game do you stack falling blocks?', 'Tetris', 'Pong', 'Frogger', 'Asteroids'],
       [1, 'Which yellow hero eats dots in a maze?', 'Pac-Man', 'Q*bert', 'Dig Dug', 'Kirby'],
       [2, 'What kind of animal is Sonic?', 'A hedgehog', 'A fox', 'A porcupine', 'A mole'],
@@ -961,6 +1344,9 @@ export const TOPICS = {
       [3, 'Which company made Space Invaders?', 'Taito', 'Namco', 'Atari', 'Capcom'],
       [3, 'What is the name of the orange ghost in Pac-Man?', 'Clyde', 'Blinky', 'Inky', 'Pinky']],
     'Heroes': [
+      [4, 'What is the first name of the hero in BioShock Infinite, DeWitt?', 'Booker', 'Jack', 'Andrew', 'Zachary'],
+      [4, 'What is the name of the scientist hero of Half-Life?', 'Gordon Freeman', 'Isaac Clarke', 'Adam Jensen', 'Alan Wake'],
+      [3, 'What is the name of Kratos’s son?', 'Atreus', 'Baldur', 'Magni', 'Modi'],
       [1, 'Who is the hero of Tomb Raider?', 'Lara Croft', 'Jill Valentine', 'Bayonetta', 'Aloy'],
       [1, 'Who is the angry bald hero of God of War?', 'Kratos', 'Zeus', 'Marcus', 'Ajax'],
       [2, 'Who is the white-haired hero of The Witcher?', 'Geralt', 'Dandelion', 'Vesemir', 'Alucard'],
@@ -968,6 +1354,8 @@ export const TOPICS = {
       [3, 'Who is the cowboy hero of Red Dead Redemption 2?', 'Arthur Morgan', 'Dutch van der Linde', 'Micah Bell', 'Bill Williamson'],
       [3, 'What is the code name of the hero of Metal Gear Solid?', 'Snake', 'Wolf', 'Raven', 'Mantis']],
     'Worlds': [
+      [4, 'What is the foggy town in Konami’s horror games called?', 'Silent Hill', 'Raccoon City', 'Bright Falls', 'Hope County'],
+      [4, 'What is the name of the land in Elden Ring?', 'The Lands Between', 'Lordran', 'Drangleic', 'Yharnam'],
       [1, 'What is almost everything in Minecraft made of?', 'Blocks', 'Circles', 'Paper', 'Sand'],
       [1, 'What do Fortnite players jump out of at the start?', 'A flying bus', 'A rocket', 'A blimp', 'A dragon'],
       [2, 'Which green Minecraft monster sneaks up and explodes?', 'A Creeper', 'A Zombie', 'An Enderman', 'A Slime'],
@@ -975,6 +1363,9 @@ export const TOPICS = {
       [3, 'Which series does Skyrim belong to?', 'The Elder Scrolls', 'Dragon Age', 'Final Fantasy', 'Dark Souls'],
       [3, 'What is the underwater city in BioShock called?', 'Rapture', 'Columbia', 'Atlantis', 'Arcadia']],
     'Consoles': [
+      [4, 'What was NEC’s rival to the Genesis and Super Nintendo called?', 'TurboGrafx-16', 'Neo Geo', '3DO', 'Jaguar'],
+      [4, 'In which year did the Xbox 360 come out?', '2005', '2003', '2007', '2009'],
+      [3, 'Which was the first home console ever sold?', 'Magnavox Odyssey', 'Atari 2600', 'ColecoVision', 'Fairchild Channel F'],
       [1, 'Which company makes the PlayStation?', 'Sony', 'Sega', 'Nintendo', 'Panasonic'],
       [1, 'What was the name of Sega’s 16-bit console in America?', 'Genesis', 'Saturn', 'Jaguar', 'Exodus'],
       [2, 'What was Sega’s last home console?', 'Dreamcast', 'Saturn', 'Master System', 'Game Gear'],
@@ -982,6 +1373,9 @@ export const TOPICS = {
       [3, 'What number is in the name of Atari’s famous 1977 console?', '2600', '1977', '5000', '64'],
       [3, 'In which year did the first PlayStation come out in America?', '1995', '1991', '1998', '2000']],
     'With Friends': [
+      [4, 'Which company made Rocket League?', 'Psyonix', 'Bungie', 'Valve', 'Respawn'],
+      [4, 'What was the first map in Apex Legends?', 'Kings Canyon', 'World’s Edge', 'Olympus', 'Storm Point'],
+      [3, 'What company made Among Us?', 'Innersloth', 'Mojang', 'Riot', 'Epic'],
       [1, 'In which game do you look for the impostor?', 'Among Us', 'Fall Guys', 'Overcooked', 'Roblox'],
       [1, 'Which game is soccer with cars?', 'Rocket League', 'Mario Kart', 'Burnout', 'Twisted Metal'],
       [2, 'Which online game takes place in Azeroth?', 'World of Warcraft', 'EverQuest', 'RuneScape', 'Guild Wars'],
@@ -989,6 +1383,9 @@ export const TOPICS = {
       [3, 'What is the name of the evil computer in Portal?', 'GLaDOS', 'SHODAN', 'Cortana', 'Wheatley'],
       [3, 'What is the town in Stardew Valley called?', 'Pelican Town', 'Mineral Town', 'Harvest Hill', 'Twoson']],
     'Fights and Sports': [
+      [4, 'Which series has the heroes Sol Badguy and Ky Kiske?', 'Guilty Gear', 'King of Fighters', 'Soulcalibur', 'Virtua Fighter'],
+      [4, 'What is the finishing blow in Mortal Kombat where you become friends called?', 'Friendship', 'Babality', 'Mercy', 'Brutality'],
+      [3, 'Which Street Fighter hero throws a Sonic Boom?', 'Guile', 'Ken', 'Blanka', 'Ryu'],
       [1, 'Which game shouts "Finish him!"?', 'Mortal Kombat', 'Street Fighter', 'Tekken', 'Soulcalibur'],
       [1, 'Which coach is the big football game named after?', 'John Madden', 'Bill Walsh', 'Mike Ditka', 'Vince Lombardi'],
       [2, 'Which Street Fighter hero throws the Hadouken?', 'Ryu', 'Guile', 'Blanka', 'Zangief'],
@@ -999,6 +1396,10 @@ export const TOPICS = {
 
   nintendo: { name: 'Nintendo Games', ch: 65, cats: {
     'Mario': [
+      [4, 'Who made Mario?', 'Shigeru Miyamoto', 'Satoru Iwata', 'Gunpei Yokoi', 'Koji Kondo'],
+      [4, 'Which princess comes from Sarasaland?', 'Daisy', 'Peach', 'Rosalina', 'Pauline'],
+      [3, 'In which game did Yoshi first appear?', 'Super Mario World', 'Super Mario Bros. 3', 'Yoshi’s Story', 'Super Mario Land'],
+      [3, 'What is the name of Mario’s first girlfriend, in Donkey Kong?', 'Pauline', 'Daisy', 'Rosalina', 'Toadette'],
       [1, 'What is Mario’s job?', 'Plumber', 'Carpenter', 'Chef', 'Mailman'],
       [1, 'What is the name of Mario’s brother?', 'Luigi', 'Wario', 'Toad', 'Giovanni'],
       [2, 'What is the name of the green dinosaur Mario rides?', 'Yoshi', 'Birdo', 'Bowser', 'Petey'],
@@ -1006,6 +1407,9 @@ export const TOPICS = {
       [3, 'In which game did Mario first appear?', 'Donkey Kong', 'Super Mario Bros.', 'Mario Bros.', 'Wrecking Crew'],
       [3, 'What is the water machine in Super Mario Sunshine called?', 'F.L.U.D.D.', 'S.P.L.A.S.H.', 'Poltergust', 'Cappy']],
     'Zelda': [
+      [4, 'In which game does Link turn into a wolf?', 'Twilight Princess', 'Majora’s Mask', 'Wind Waker', 'Skyward Sword'],
+      [4, 'In how many days does the moon fall in Majora’s Mask?', '3', '7', '5', '10'],
+      [3, 'What are Ganondorf’s people called?', 'The Gerudo', 'The Zora', 'The Sheikah', 'The Rito'],
       [1, 'What is the name of the hero in The Legend of Zelda?', 'Link', 'Zelda', 'Ganon', 'Navi'],
       [1, 'What is Zelda?', 'A princess', 'A fairy', 'A witch', 'A sword'],
       [2, 'What is the name of the kingdom in Zelda?', 'Hyrule', 'Lorule', 'Mushroom Kingdom', 'Termina'],
@@ -1013,6 +1417,10 @@ export const TOPICS = {
       [3, 'Which fairy says "Hey! Listen!"?', 'Navi', 'Tatl', 'Midna', 'Fi'],
       [3, 'What is the name of Link’s horse?', 'Epona', 'Shadowfax', 'Roach', 'Agro']],
     'Pokémon': [
+      [4, 'What is the last Pokémon in the first 151?', 'Mew', 'Mewtwo', 'Dragonite', 'Moltres'],
+      [3, 'What is the name of the region in the first games?', 'Kanto', 'Johto', 'Hoenn', 'Sinnoh'],
+      [4, 'Which was the very first Pokémon that was designed?', 'Rhydon', 'Bulbasaur', 'Pikachu', 'Clefairy'],
+      [3, 'What is the number of Pikachu in the Pokédex?', '25', '1', '52', '100'],
       [1, 'What type of Pokémon is Pikachu?', 'Electric', 'Fire', 'Water', 'Grass'],
       [1, 'Which of these is a fire lizard you can start with?', 'Charmander', 'Squirtle', 'Bulbasaur', 'Pidgey'],
       [2, 'What does Pikachu evolve into?', 'Raichu', 'Pichu', 'Jolteon', 'Electabuzz'],
@@ -1020,6 +1428,9 @@ export const TOPICS = {
       [3, 'How many Pokémon were there in the first games?', '151', '100', '125', '250'],
       [3, 'Which Pokémon was made in a lab from Mew?', 'Mewtwo', 'Ditto', 'Porygon', 'Lugia']],
     'Mario Kart': [
+      [4, 'In which year did the first Mario Kart come out?', '1992', '1990', '1994', '1996'],
+      [4, 'What was the fastest class in the first Mario Kart?', '150cc', '125cc', '100cc', '200cc'],
+      [3, 'Which was the first Mario Kart with motorcycles?', 'Mario Kart Wii', 'Double Dash', 'Mario Kart 7', 'Mario Kart DS'],
       [1, 'What color is the shell that hunts whoever is in first place?', 'Blue', 'Red', 'Green', 'Yellow'],
       [1, 'What do you drop on the road to make others slip?', 'A banana peel', 'An oil can', 'Ice cream', 'Soap'],
       [2, 'What is the famous colorful track in space called?', 'Rainbow Road', 'Star Cup', 'Galaxy Loop', 'Moonview Highway'],
@@ -1027,6 +1438,9 @@ export const TOPICS = {
       [3, 'What lets karts drive up walls in Mario Kart 8?', 'Anti-gravity', 'Magnets', 'Sticky tires', 'A cape'],
       [3, 'Which item turns you into a giant flying bullet?', 'Bullet Bill', 'Bob-omb', 'Chain Chomp', 'Boo']],
     'More Heroes': [
+      [4, 'What is the name of the boy hero of EarthBound?', 'Ness', 'Lucas', 'Jeff', 'Poo'],
+      [4, 'On which planet did Samus fight in the first Metroid?', 'Zebes', 'Tallon IV', 'SR388', 'Aether'],
+      [3, 'What is the name of Kirby’s home?', 'Dream Land', 'Skyworld', 'Corneria', 'Zebes'],
       [1, 'Which pink puffball swallows its enemies?', 'Kirby', 'Jigglypuff', 'Birdo', 'Toadette'],
       [1, 'What does Donkey Kong love to eat?', 'Bananas', 'Coconuts', 'Peanuts', 'Apples'],
       [2, 'Who is the space hunter in Metroid?', 'Samus', 'Peach', 'Ripley', 'Fox'],
@@ -1034,6 +1448,9 @@ export const TOPICS = {
       [3, 'Who tells you to do a barrel roll in Star Fox 64?', 'Peppy', 'Slippy', 'Falco', 'Fox'],
       [3, 'Which game is Captain Falcon from?', 'F-Zero', 'Star Fox', 'Kid Icarus', 'EarthBound']],
     'The Machines': [
+      [4, 'What was the code name of the Wii?', 'Revolution', 'Dolphin', 'Nitro', 'Café'],
+      [4, 'What was the code name of the GameCube?', 'Dolphin', 'Revolution', 'Café', 'Atlantis'],
+      [3, 'What was the Nintendo 64 going to be called at first?', 'Ultra 64', 'Super 64', 'Dolphin', 'Revolution'],
       [1, 'On which console do you bowl by swinging the remote?', 'Wii', 'GameCube', 'Switch', 'Nintendo 64'],
       [1, 'Which Nintendo handheld had two screens first?', 'Nintendo DS', 'Game Boy Color', 'Game Boy Advance', 'Switch'],
       [2, 'Which NES game has a dog that laughs at you?', 'Duck Hunt', 'Excitebike', 'Hogan’s Alley', 'Kung Fu'],
@@ -1044,6 +1461,9 @@ export const TOPICS = {
 
   xbox: { name: 'Xbox Games', ch: 66, cats: {
     'Halo': [
+      [4, 'What is the name of Master Chief’s alien friend, by title?', 'The Arbiter', 'The Prophet', 'The Didact', 'The Gravemind'],
+      [4, 'What is the number of the ring in the first Halo?', '04', '01', '05', '07'],
+      [3, 'What is Master Chief’s first name?', 'John', 'Jacob', 'Thomas', 'Samuel'],
       [1, 'Who is the hero of Halo?', 'Master Chief', 'Marcus Fenix', 'Commander Shepard', 'Doomguy'],
       [1, 'What is the name of Master Chief’s computer friend?', 'Cortana', 'Alexa', 'Siri', 'Joker'],
       [2, 'What is the alien army in Halo called?', 'The Covenant', 'The Locust', 'The Reapers', 'The Horde'],
@@ -1051,6 +1471,8 @@ export const TOPICS = {
       [3, 'Which studio made the first Halo?', 'Bungie', 'Rare', '343 Industries', 'Epic Games'],
       [3, 'In which year did Halo 3 come out?', '2007', '2001', '2004', '2010']],
     'Gears of War': [
+      [4, 'What is the nickname of Augustus Cole, the former sports star?', 'Cole Train', 'Big Gus', 'The Tank', 'Thrashball King'],
+      [4, 'What is the big gun with the chainsaw called?', 'Lancer', 'Hammerburst', 'Gnasher', 'Longshot'],
       [1, 'What is attached to the famous Lancer rifle?', 'A chainsaw', 'A hammer', 'A shovel', 'A flag'],
       [1, 'Who is the hero of the first Gears of War?', 'Marcus Fenix', 'Master Chief', 'Nathan Drake', 'Sam Fisher'],
       [2, 'Which monsters come out of the ground in Gears of War?', 'The Locust', 'The Covenant', 'The Zerg', 'The Flood'],
@@ -1058,6 +1480,8 @@ export const TOPICS = {
       [3, 'On which planet does Gears of War take place?', 'Sera', 'Reach', 'Pandora', 'Tuchanka'],
       [3, 'Which studio made the first Gears of War?', 'Epic Games', 'Bungie', 'Rare', 'Valve']],
     'Forza': [
+      [4, 'Which two countries are in Forza Horizon 2?', 'France and Italy', 'Spain and Portugal', 'Germany and Austria', 'Greece and Turkey'],
+      [4, 'Which studio makes the Forza Motorsport games?', 'Turn 10', 'Playground', 'Bizarre Creations', 'Codemasters'],
       [1, 'What do you do in Forza?', 'Race cars', 'Fight zombies', 'Build cities', 'Fly planes'],
       [1, 'In which country is Forza Horizon 5?', 'Mexico', 'Brazil', 'Spain', 'Cuba'],
       [2, 'In which country is Forza Horizon 3?', 'Australia', 'South Africa', 'Italy', 'Canada'],
@@ -1065,6 +1489,8 @@ export const TOPICS = {
       [3, 'In which U.S. state is the first Forza Horizon?', 'Colorado', 'California', 'Nevada', 'Florida'],
       [3, 'Which studio makes the Forza Horizon games?', 'Playground Games', 'Criterion', 'Polyphony Digital', 'Codemasters']],
     'The Machines': [
+      [4, 'Which wrestler stood on stage with Bill Gates to show the first Xbox?', 'The Rock', 'John Cena', 'Triple H', 'Steve Austin'],
+      [4, 'What was the code name of the Xbox One?', 'Durango', 'Xenon', 'Scorpio', 'Natal'],
       [1, 'Which company makes the Xbox?', 'Microsoft', 'Apple', 'Sony', 'IBM'],
       [1, 'Which color goes with Xbox?', 'Green', 'Blue', 'Red', 'Purple'],
       [2, 'What was the Xbox camera that watched you move?', 'Kinect', 'EyeToy', 'MotionBox', 'Wii Eye'],
@@ -1072,6 +1498,9 @@ export const TOPICS = {
       [3, 'Which Xbox had the "red ring of death"?', 'Xbox 360', 'The first Xbox', 'Xbox One', 'Xbox Series X'],
       [3, 'What was the nickname of the huge first Xbox controller?', 'The Duke', 'The Brick', 'The King', 'The Tank']],
     'Rare and Friends': [
+      [4, 'What is the name of the agent hero of Perfect Dark?', 'Joanna Dark', 'Cate Archer', 'Samus Aran', 'Lara Croft'],
+      [4, 'Which Rare game has an elf who changes shape?', 'Kameo', 'Grabbed by the Ghoulies', 'Jetpac', 'Perfect Dark Zero'],
+      [3, 'Which witch takes Banjo’s sister?', 'Gruntilda', 'Mumbo', 'Winifred', 'Baba Yaga'],
       [1, 'What are you in Sea of Thieves?', 'A pirate', 'A mermaid', 'A fisherman', 'A Viking'],
       [1, 'Which block-building game did Microsoft buy in 2014?', 'Minecraft', 'Roblox', 'Terraria', 'Tetris'],
       [2, 'What kind of animal is Banjo, from Banjo-Kazooie?', 'A bear', 'A bird', 'A fox', 'A dog'],
@@ -1079,6 +1508,9 @@ export const TOPICS = {
       [3, 'What is the land in the Fable games called?', 'Albion', 'Avalon', 'Tamriel', 'Thedas'],
       [3, 'Finish the title: Ori and the...', 'Blind Forest', 'Dark Woods', 'Lost Light', 'Silent Sea']],
     'Big Hits': [
+      [4, 'Which studio made Alan Wake?', 'Remedy', 'Rockstar', 'Arkane', 'Naughty Dog'],
+      [4, 'Which studio made Mass Effect?', 'BioWare', 'Obsidian', 'Bethesda', 'Lionhead'],
+      [3, 'Which city do you protect in Crackdown?', 'Pacific City', 'Steelport', 'New Bordeaux', 'Empire City'],
       [1, 'What is the monthly plan with hundreds of Xbox games called?', 'Game Pass', 'Game Club', 'Play Plus', 'Xbox Prime'],
       [1, 'Where does Starfield take place?', 'In space', 'Under the sea', 'In the Old West', 'In ancient Rome'],
       [2, 'Which maker of Call of Duty did Microsoft buy in 2023?', 'Activision Blizzard', 'Electronic Arts', 'Ubisoft', 'Capcom'],
@@ -1089,6 +1521,8 @@ export const TOPICS = {
 
   nfl: { name: 'NFL', ch: 41, cats: {
     '2010s Champions': [
+      [4, 'Who was the MVP of the 2016 Super Bowl, for Denver?', 'Von Miller', 'Peyton Manning', 'DeMarcus Ware', 'C. J. Anderson'],
+      [4, 'Who was the MVP of the February 2014 Super Bowl?', 'Malcolm Smith', 'Russell Wilson', 'Marshawn Lynch', 'Richard Sherman'],
       [1, 'Which team blew a 28 to 3 lead in the Super Bowl?', 'Atlanta Falcons', 'Carolina Panthers', 'Seattle Seahawks', 'Denver Broncos'],
       [1, 'Which team won three Super Bowls in the 2010s?', 'New England Patriots', 'Pittsburgh Steelers', 'Green Bay Packers', 'New York Giants'],
       [2, 'Which team won its first Super Bowl in February 2018?', 'Philadelphia Eagles', 'Los Angeles Rams', 'Minnesota Vikings', 'Atlanta Falcons'],
@@ -1096,6 +1530,8 @@ export const TOPICS = {
       [3, 'In which city did the lights go out during the Super Bowl in 2013?', 'New Orleans', 'Miami', 'Houston', 'Indianapolis'],
       [3, 'Which team did Peyton Manning beat in his last game?', 'Carolina Panthers', 'Seattle Seahawks', 'Arizona Cardinals', 'New York Giants']],
     '2010s Stars': [
+      [4, 'Which lineman was the best defensive player in 2012, 2014 and 2015?', 'J. J. Watt', 'Aaron Donald', 'Khalil Mack', 'Ndamukong Suh'],
+      [3, 'Which receiver was called Megatron?', 'Calvin Johnson', 'Julio Jones', 'Andre Johnson', 'Dez Bryant'],
       [1, 'Which running back was called Beast Mode?', 'Marshawn Lynch', 'Adrian Peterson', 'LeSean McCoy', 'Frank Gore'],
       [1, 'Which tight end was called Gronk?', 'Rob Gronkowski', 'Travis Kelce', 'Jimmy Graham', 'Jason Witten'],
       [2, 'Which Giants star made a famous one-handed catch in 2014?', 'Odell Beckham Jr.', 'Victor Cruz', 'Dez Bryant', 'Hakeem Nicks'],
@@ -1103,6 +1539,9 @@ export const TOPICS = {
       [3, 'Which running back ran for over 2,000 yards in 2012?', 'Adrian Peterson', 'Arian Foster', 'Chris Johnson', 'Jamaal Charles'],
       [3, 'Who threw 55 touchdown passes in the 2013 season?', 'Peyton Manning', 'Tom Brady', 'Drew Brees', 'Aaron Rodgers']],
     '2020s Champions': [
+      [4, 'Which receiver caught the winning touchdown in overtime in the 2024 Super Bowl?', 'Mecole Hardman', 'Travis Kelce', 'Rashee Rice', 'Marquez Valdes-Scantling'],
+      [4, 'Who was the MVP of the February 2025 Super Bowl?', 'Jalen Hurts', 'Saquon Barkley', 'Cooper DeJean', 'A. J. Brown'],
+      [3, 'Which team beat Kansas City in the 2021 Super Bowl?', 'Tampa Bay', 'Los Angeles Rams', 'San Francisco', 'Philadelphia'],
       [1, 'Which team did Tom Brady win a Super Bowl with after New England?', 'Tampa Bay Buccaneers', 'Miami Dolphins', 'Las Vegas Raiders', 'Dallas Cowboys'],
       [1, 'Which team won Super Bowls in 2023 and 2024?', 'Kansas City Chiefs', 'San Francisco 49ers', 'Los Angeles Rams', 'Buffalo Bills'],
       [2, 'Which team did the Rams beat in the 2022 Super Bowl?', 'Cincinnati Bengals', 'Kansas City Chiefs', 'Tennessee Titans', 'Buffalo Bills'],
@@ -1110,6 +1549,8 @@ export const TOPICS = {
       [3, 'Which team lost to Kansas City in both the 2020 and 2024 Super Bowls?', 'San Francisco 49ers', 'Philadelphia Eagles', 'Green Bay Packers', 'Tampa Bay Buccaneers'],
       [3, 'Which team won the Super Bowl in February 2026?', 'Seattle Seahawks', 'New England Patriots', 'Los Angeles Rams', 'Denver Broncos']],
     '2020s Stars': [
+      [4, 'Which rookie quarterback took Houston to the playoffs in 2023?', 'C. J. Stroud', 'Bryce Young', 'Anthony Richardson', 'Davis Mills'],
+      [4, 'Which team did Aaron Rodgers join in 2023, for four plays?', 'New York Jets', 'Denver', 'Las Vegas', 'Pittsburgh'],
       [1, 'Who is Kansas City’s star quarterback?', 'Patrick Mahomes', 'Josh Allen', 'Joe Burrow', 'Justin Herbert'],
       [1, 'Which player did Taylor Swift start cheering for in 2023?', 'Travis Kelce', 'George Kittle', 'Jason Kelce', 'Joe Burrow'],
       [2, 'Which team does quarterback Josh Allen play for?', 'Buffalo Bills', 'Baltimore Ravens', 'New York Jets', 'Cleveland Browns'],
@@ -1117,6 +1558,9 @@ export const TOPICS = {
       [3, 'Who was the most valuable player of the 2022 Super Bowl?', 'Cooper Kupp', 'Matthew Stafford', 'Aaron Donald', 'Joe Burrow'],
       [3, 'Who was the league’s most valuable player for the 2023 season?', 'Lamar Jackson', 'Patrick Mahomes', 'Dak Prescott', 'Brock Purdy']],
     'Before 2010': [
+      [4, 'Which team won the January 2000 Super Bowl by one yard?', 'St. Louis Rams', 'Tennessee Titans', 'Baltimore Ravens', 'Denver Broncos'],
+      [4, 'Which team’s defense was called the Purple People Eaters?', 'Minnesota', 'Baltimore', 'Los Angeles', 'Denver'],
+      [3, 'Which kicker missed wide right in the 1991 Super Bowl?', 'Scott Norwood', 'Adam Vinatieri', 'Gary Anderson', 'Jim O’Brien'],
       [1, 'Which team did Joe Montana win four Super Bowls with?', 'San Francisco 49ers', 'Dallas Cowboys', 'Miami Dolphins', 'Chicago Bears'],
       [1, 'Which team recorded "The Super Bowl Shuffle"?', 'Chicago Bears', 'New York Giants', 'Washington', 'Oakland Raiders'],
       [2, 'Who has the most career rushing yards?', 'Emmitt Smith', 'Walter Payton', 'Barry Sanders', 'Jim Brown'],
@@ -1124,6 +1568,9 @@ export const TOPICS = {
       [3, 'Which quarterback promised a win before the 1969 Super Bowl?', 'Joe Namath', 'Johnny Unitas', 'Bart Starr', 'Len Dawson'],
       [3, 'Who made the catch called the Immaculate Reception?', 'Franco Harris', 'Lynn Swann', 'Jerry Rice', 'Dwight Clark']],
     'Teams and Rules': [
+      [4, 'What were the Tennessee Titans called in Houston?', 'Oilers', 'Texans', 'Roughnecks', 'Gamblers'],
+      [4, 'How wide is a football field, in yards, more or less?', '53', '40', '60', '48'],
+      [3, 'Which team is owned by its fans?', 'Green Bay', 'Pittsburgh', 'Chicago', 'Cleveland'],
       [1, 'Which team has a big star on its helmet?', 'Dallas Cowboys', 'Houston Texans', 'New England Patriots', 'Tennessee Titans'],
       [1, 'Which team’s fans wave the Terrible Towel?', 'Pittsburgh Steelers', 'Cleveland Browns', 'Baltimore Ravens', 'New Orleans Saints'],
       [2, 'How many points is a safety worth?', 'Two', 'One', 'Three', 'Six'],
@@ -1134,6 +1581,8 @@ export const TOPICS = {
 
   mlb: { name: 'MLB', ch: 42, cats: {
     '2010s Champions': [
+      [4, 'Who threw the ball for the last out when the Cubs won in 2016?', 'Kris Bryant', 'Javier Báez', 'Addison Russell', 'Ben Zobrist'],
+      [4, 'Who was the MVP of the 2016 World Series?', 'Ben Zobrist', 'Kris Bryant', 'Jon Lester', 'Anthony Rizzo'],
       [1, 'Which team won the World Series in 2010, 2012 and 2014?', 'San Francisco Giants', 'St. Louis Cardinals', 'Boston Red Sox', 'Detroit Tigers'],
       [1, 'What was Houston caught stealing in its 2017 title season?', 'Signs', 'Bats', 'Uniforms', 'Tickets'],
       [2, 'Which team won the 2015 World Series?', 'Kansas City Royals', 'New York Mets', 'Toronto Blue Jays', 'Houston Astros'],
@@ -1141,6 +1590,8 @@ export const TOPICS = {
       [3, 'Which team did the Cardinals beat in the 2011 World Series?', 'Texas Rangers', 'Detroit Tigers', 'New York Yankees', 'Tampa Bay Rays'],
       [3, 'Which team did the Cubs beat in the 2016 World Series?', 'Cleveland', 'Toronto', 'Boston', 'Texas']],
     '2010s Stars': [
+      [4, 'Who threw a perfect game for Seattle in 2012?', 'Félix Hernández', 'Hisashi Iwakuma', 'James Paxton', 'Cliff Lee'],
+      [4, 'Who pitched a playoff no-hitter in 2010?', 'Roy Halladay', 'Tim Lincecum', 'Cliff Lee', 'CC Sabathia'],
       [1, 'Which Angels outfielder was the best player of the 2010s?', 'Mike Trout', 'Bryce Harper', 'Mookie Betts', 'Buster Posey'],
       [1, 'Which Yankees captain retired in 2014?', 'Derek Jeter', 'Alex Rodriguez', 'Mariano Rivera', 'Jorge Posada'],
       [2, 'Which Boston slugger was called Big Papi?', 'David Ortiz', 'Manny Ramirez', 'Dustin Pedroia', 'Mookie Betts'],
@@ -1148,6 +1599,8 @@ export const TOPICS = {
       [3, 'Which pitcher was the star of the 2014 World Series?', 'Madison Bumgarner', 'Tim Lincecum', 'Clayton Kershaw', 'Jon Lester'],
       [3, 'Who hit 52 home runs as a rookie in 2017?', 'Aaron Judge', 'Cody Bellinger', 'Pete Alonso', 'Giancarlo Stanton']],
     '2020s Champions': [
+      [4, 'Who was the MVP of the 2021 World Series?', 'Jorge Soler', 'Freddie Freeman', 'Ozzie Albies', 'Austin Riley'],
+      [4, 'Who was the MVP of the 2023 World Series?', 'Corey Seager', 'Marcus Semien', 'Adolis García', 'Nathan Eovaldi'],
       [1, 'Which team won the World Series in both 2024 and 2025?', 'Los Angeles Dodgers', 'New York Yankees', 'Houston Astros', 'Atlanta Braves'],
       [1, 'What did baseball add in 2023 to make games faster?', 'A pitch clock', 'A seven-inning limit', 'A fourth base', 'A second ball'],
       [2, 'Which team won the 2021 World Series?', 'Atlanta Braves', 'Houston Astros', 'Los Angeles Dodgers', 'Tampa Bay Rays'],
@@ -1155,6 +1608,8 @@ export const TOPICS = {
       [3, 'Which team won its first title in 2023?', 'Texas Rangers', 'Arizona Diamondbacks', 'Seattle Mariners', 'San Diego Padres'],
       [3, 'Which team lost Game 7 of the 2025 World Series?', 'Toronto Blue Jays', 'Seattle Mariners', 'New York Yankees', 'Milwaukee Brewers']],
     '2020s Stars': [
+      [4, 'Which pitcher won the National League Cy Young Award in 2024?', 'Chris Sale', 'Zack Wheeler', 'Paul Skenes', 'Blake Snell'],
+      [4, 'How many home runs did Aaron Judge hit in 2022?', '62', '61', '60', '64'],
       [1, 'Which star from Japan both pitches and hits home runs?', 'Shohei Ohtani', 'Ichiro Suzuki', 'Yu Darvish', 'Yoshinobu Yamamoto'],
       [1, 'Who hit 62 home runs in 2022?', 'Aaron Judge', 'Pete Alonso', 'Kyle Schwarber', 'Mike Trout'],
       [2, 'Which team gave Juan Soto a record deal in December 2024?', 'New York Mets', 'New York Yankees', 'San Diego Padres', 'Boston Red Sox'],
@@ -1162,6 +1617,9 @@ export const TOPICS = {
       [3, 'Who had 41 home runs and 73 stolen bases in 2023?', 'Ronald Acuña Jr.', 'Elly De La Cruz', 'Corbin Carroll', 'Trea Turner'],
       [3, 'Which catcher hit 60 home runs in 2025?', 'Cal Raleigh', 'Will Smith', 'Salvador Perez', 'Adley Rutschman']],
     'Before 2010': [
+      [4, 'Which team were the "Black Sox" of 1919?', 'Chicago White Sox', 'Boston Red Sox', 'Cincinnati Reds', 'St. Louis Browns'],
+      [3, 'Who has the most stolen bases of all time?', 'Rickey Henderson', 'Lou Brock', 'Ty Cobb', 'Tim Raines'],
+      [4, 'Who hit the "Shot Heard Round the World" in 1951?', 'Bobby Thomson', 'Willie Mays', 'Gil Hodges', 'Yogi Berra'],
       [1, 'Which team ended an 86-year wait for a title in 2004?', 'Boston Red Sox', 'Chicago Cubs', 'Chicago White Sox', 'Houston Astros'],
       [1, 'Who has hit the most career home runs?', 'Barry Bonds', 'Hank Aaron', 'Babe Ruth', 'Alex Rodriguez'],
       [2, 'Who has the most career hits?', 'Pete Rose', 'Ty Cobb', 'Derek Jeter', 'Hank Aaron'],
@@ -1169,6 +1627,8 @@ export const TOPICS = {
       [3, 'Who hit .406 in 1941?', 'Ted Williams', 'Joe DiMaggio', 'Stan Musial', 'Rogers Hornsby'],
       [3, 'Who pitched a perfect game in the 1956 World Series?', 'Don Larsen', 'Sandy Koufax', 'Whitey Ford', 'Bob Gibson']],
     'Parks and Rules': [
+      [4, 'In which city is the ballpark with the McCovey Cove?', 'San Francisco', 'San Diego', 'Oakland', 'Seattle'],
+      [4, 'Which ballpark is known for its big fountains?', 'Kauffman Stadium', 'Busch Stadium', 'Coors Field', 'Target Field'],
       [1, 'Which team plays at Wrigley Field?', 'Chicago Cubs', 'Chicago White Sox', 'Milwaukee Brewers', 'Cincinnati Reds'],
       [1, 'How many balls make a walk?', 'Four', 'Three', 'Five', 'Six'],
       [2, 'What is the tall wall in Boston’s ballpark called?', 'The Green Monster', 'The Big Wall', 'The Blue Giant', 'The Red Barn'],
@@ -1179,6 +1639,8 @@ export const TOPICS = {
 
   nhl: { name: 'NHL Hockey', ch: 43, cats: {
     '2010s Champions': [
+      [4, 'Who scored the overtime goal that won Chicago the Cup in 2010?', 'Patrick Kane', 'Jonathan Toews', 'Duncan Keith', 'Marian Hossa'],
+      [4, 'Who was the playoff MVP when St. Louis won in 2019?', 'Ryan O’Reilly', 'Jordan Binnington', 'Vladimir Tarasenko', 'Alex Pietrangelo'],
       [1, 'Which team won the Stanley Cup in 2010, 2013 and 2015?', 'Chicago Blackhawks', 'Detroit Red Wings', 'Boston Bruins', 'New York Rangers'],
       [1, 'Which team won its first Cup in 2018 with Alex Ovechkin?', 'Washington Capitals', 'Vegas Golden Knights', 'San Jose Sharks', 'Nashville Predators'],
       [2, 'Which team won two in a row in 2016 and 2017?', 'Pittsburgh Penguins', 'Chicago Blackhawks', 'Los Angeles Kings', 'Tampa Bay Lightning'],
@@ -1186,6 +1648,8 @@ export const TOPICS = {
       [3, 'Which team won the Cup in 2012 and 2014?', 'Los Angeles Kings', 'New Jersey Devils', 'New York Rangers', 'Anaheim Ducks'],
       [3, 'Which team did Boston beat in the 2011 final?', 'Vancouver Canucks', 'San Jose Sharks', 'Chicago Blackhawks', 'Calgary Flames']],
     '2010s Stars': [
+      [4, 'Which goalie had 48 wins for Washington in 2015-16?', 'Braden Holtby', 'Carey Price', 'Ben Bishop', 'Jonathan Quick'],
+      [4, 'Who won the Hart Trophy in 2017-18 with New Jersey?', 'Taylor Hall', 'Nico Hischier', 'Cory Schneider', 'Ilya Kovalchuk'],
       [1, 'Which Pittsburgh captain is called Sid the Kid?', 'Sidney Crosby', 'Evgeni Malkin', 'Kris Letang', 'Mario Lemieux'],
       [1, 'Which country is Alex Ovechkin from?', 'Russia', 'Sweden', 'Finland', 'Czechia'],
       [2, 'Who did Edmonton pick first in the 2015 draft?', 'Connor McDavid', 'Jack Eichel', 'Leon Draisaitl', 'Auston Matthews'],
@@ -1193,6 +1657,8 @@ export const TOPICS = {
       [3, 'Who scored four goals in his first NHL game in 2016?', 'Auston Matthews', 'Patrik Laine', 'Mitch Marner', 'Connor McDavid'],
       [3, 'Which goalie took Vegas to the final in its first season?', 'Marc-André Fleury', 'Carey Price', 'Braden Holtby', 'Henrik Lundqvist']],
     '2020s Champions': [
+      [4, 'Who was the playoff MVP when Florida won in 2025?', 'Sam Bennett', 'Sergei Bobrovsky', 'Brad Marchand', 'Matthew Tkachuk'],
+      [4, 'Who was the playoff MVP when Colorado won in 2022?', 'Cale Makar', 'Nathan MacKinnon', 'Mikko Rantanen', 'Gabriel Landeskog'],
       [1, 'Which team won the Cup in 2020 and 2021?', 'Tampa Bay Lightning', 'Dallas Stars', 'Montreal Canadiens', 'New York Islanders'],
       [1, 'Which team won the Cup in 2024 and 2025?', 'Florida Panthers', 'Edmonton Oilers', 'New York Rangers', 'Dallas Stars'],
       [2, 'Which team won the Cup in 2022?', 'Colorado Avalanche', 'Tampa Bay Lightning', 'Edmonton Oilers', 'Carolina Hurricanes'],
@@ -1200,6 +1666,9 @@ export const TOPICS = {
       [3, 'Which team lost the final in both 2024 and 2025?', 'Edmonton Oilers', 'Dallas Stars', 'Vegas Golden Knights', 'Carolina Hurricanes'],
       [3, 'In which city was the whole 2020 final played, without fans?', 'Edmonton', 'Toronto', 'Tampa', 'Dallas']],
     '2020s Stars': [
+      [4, 'Which defenseman had 101 points for San Jose in 2022-23?', 'Erik Karlsson', 'Brent Burns', 'Roman Josi', 'Quinn Hughes'],
+      [4, 'Who did San Jose pick first in the 2024 draft?', 'Macklin Celebrini', 'Will Smith', 'Ivan Demidov', 'Artyom Levshunov'],
+      [3, 'Whose goal record did Alex Ovechkin break in 2025?', 'Wayne Gretzky', 'Gordie Howe', 'Jaromir Jagr', 'Brett Hull'],
       [1, 'Who broke Wayne Gretzky’s goal record in 2025?', 'Alex Ovechkin', 'Sidney Crosby', 'Connor McDavid', 'Auston Matthews'],
       [1, 'Which team does Connor McDavid play for in the early 2020s?', 'Edmonton Oilers', 'Toronto Maple Leafs', 'Calgary Flames', 'Vancouver Canucks'],
       [2, 'Which position does Colorado star Cale Makar play?', 'Defense', 'Goalie', 'Center', 'Left wing'],
@@ -1207,6 +1676,9 @@ export const TOPICS = {
       [3, 'Who did Chicago pick first in the 2023 draft?', 'Connor Bedard', 'Macklin Celebrini', 'Leo Carlsson', 'Adam Fantilli'],
       [3, 'Who was the league’s most valuable player for the 2023-24 season?', 'Nathan MacKinnon', 'Nikita Kucherov', 'Connor McDavid', 'Auston Matthews']],
     'Before 2010': [
+      [4, 'Who flew through the air after his Cup-winning goal in 1970?', 'Bobby Orr', 'Phil Esposito', 'Johnny Bucyk', 'Derek Sanderson'],
+      [4, 'Which goalie was the first to wear a mask all the time?', 'Jacques Plante', 'Terry Sawchuk', 'Glenn Hall', 'Ken Dryden'],
+      [3, 'Which team won four Cups in a row from 1980 to 1983?', 'New York Islanders', 'Edmonton Oilers', 'Montreal Canadiens', 'Boston Bruins'],
       [1, 'What is the NHL’s championship trophy called?', 'The Stanley Cup', 'The Grey Cup', 'The Lombardi Trophy', 'The Ryder Cup'],
       [1, 'What number did Wayne Gretzky wear?', '99', '66', '87', '9'],
       [2, 'Which team has won the most Stanley Cups?', 'Montreal Canadiens', 'Toronto Maple Leafs', 'Detroit Red Wings', 'Boston Bruins'],
@@ -1214,6 +1686,10 @@ export const TOPICS = {
       [3, 'Which team is Gordie Howe famous for playing for?', 'Detroit Red Wings', 'Montreal Canadiens', 'Boston Bruins', 'New York Rangers'],
       [3, 'Which goalie has the most career wins?', 'Martin Brodeur', 'Patrick Roy', 'Dominik Hasek', 'Ed Belfour']],
     'Teams and Rules': [
+      [4, 'What were the Carolina Hurricanes called before they moved?', 'Hartford Whalers', 'Atlanta Thrashers', 'Quebec Nordiques', 'Cleveland Barons'],
+      [4, 'Which city did the Winnipeg Jets come from in 2011?', 'Atlanta', 'Phoenix', 'Quebec', 'Hartford'],
+      [3, 'Which trophy goes to the best goalie of the season?', 'The Vezina', 'The Norris', 'The Calder', 'The Selke'],
+      [3, 'Which trophy goes to the best rookie?', 'The Calder', 'The Norris', 'The Hart', 'The Selke'],
       [1, 'What is it called when one player scores three goals?', 'A hat trick', 'A triple play', 'A turkey', 'A three-peat'],
       [1, 'How many periods are in a hockey game?', 'Three', 'Two', 'Four', 'Five'],
       [2, 'How long is a minor penalty?', 'Two minutes', 'One minute', 'Three minutes', 'Five minutes'],
@@ -1224,6 +1700,8 @@ export const TOPICS = {
 
   f1: { name: 'Formula 1', ch: 45, cats: {
     '2010s Champions': [
+      [4, 'At which team did Vettel win his first race, in 2008?', 'Toro Rosso', 'Red Bull', 'BMW Sauber', 'Williams'],
+      [4, 'How many races in a row did Vettel win in 2013?', '9', '7', '11', '13'],
       [1, 'Who won five championships from 2014 to 2019?', 'Lewis Hamilton', 'Sebastian Vettel', 'Fernando Alonso', 'Max Verstappen'],
       [1, 'Who won four in a row from 2010 to 2013?', 'Sebastian Vettel', 'Lewis Hamilton', 'Jenson Button', 'Mark Webber'],
       [2, 'Who beat Lewis Hamilton to the 2016 title?', 'Nico Rosberg', 'Valtteri Bottas', 'Daniel Ricciardo', 'Kimi Räikkönen'],
@@ -1231,6 +1709,9 @@ export const TOPICS = {
       [3, 'Which company made the engines for Vettel’s title cars?', 'Renault', 'Honda', 'Ferrari', 'Mercedes'],
       [3, 'Which driver was second in the 2010 and 2012 seasons?', 'Fernando Alonso', 'Mark Webber', 'Jenson Button', 'Felipe Massa']],
     '2010s Stars': [
+      [4, 'Which Mexican driver had his first podium with Sauber in 2012?', 'Sergio Pérez', 'Esteban Gutiérrez', 'Pastor Maldonado', 'Pedro de la Rosa'],
+      [4, 'At which age did Max Verstappen win his first race?', '18', '17', '19', '21'],
+      [3, 'Which Australian was Vettel’s teammate at Red Bull?', 'Mark Webber', 'Daniel Ricciardo', 'Oscar Piastri', 'Alan Jones'],
       [1, 'Which country is Sebastian Vettel from?', 'Germany', 'Austria', 'Switzerland', 'Belgium'],
       [1, 'What did Daniel Ricciardo drink out of on the podium?', 'His shoe', 'His helmet', 'A trophy', 'A glove'],
       [2, 'Who won his first race at 18 years old in 2016?', 'Max Verstappen', 'Lando Norris', 'Charles Leclerc', 'Carlos Sainz'],
@@ -1238,6 +1719,8 @@ export const TOPICS = {
       [3, 'Who said "Leave me alone, I know what I’m doing"?', 'Kimi Räikkönen', 'Fernando Alonso', 'Lewis Hamilton', 'Mark Webber'],
       [3, 'Who was the surprise winner in Spain in 2012?', 'Pastor Maldonado', 'Romain Grosjean', 'Sergio Pérez', 'Nico Hülkenberg']],
     '2020s Champions': [
+      [4, 'How many races in a row did Verstappen win in 2023?', '10', '9', '8', '12'],
+      [4, 'Which Dutch race track came back to F1 in 2021?', 'Zandvoort', 'Assen', 'Spa', 'Zolder'],
       [1, 'Who won every title from 2021 to 2024?', 'Max Verstappen', 'Lewis Hamilton', 'Charles Leclerc', 'Lando Norris'],
       [1, 'Who won the 2025 championship?', 'Lando Norris', 'Oscar Piastri', 'Max Verstappen', 'George Russell'],
       [2, 'At which race was the wild 2021 title decided on the last lap?', 'Abu Dhabi', 'Monaco', 'Brazil', 'Saudi Arabia'],
@@ -1245,6 +1728,9 @@ export const TOPICS = {
       [3, 'How many races did Max Verstappen win in 2023?', '19', '13', '15', '22'],
       [3, 'Who won the only 2023 race that Red Bull did not?', 'Carlos Sainz', 'Lewis Hamilton', 'Lando Norris', 'Fernando Alonso']],
     '2020s Stars': [
+      [4, 'Who lived through a fiery crash in Bahrain in 2020?', 'Romain Grosjean', 'Kevin Magnussen', 'Lance Stroll', 'Nicholas Latifi'],
+      [4, 'Who won his first race at Monza in 2020 for AlphaTauri?', 'Pierre Gasly', 'Daniil Kvyat', 'Yuki Tsunoda', 'Esteban Ocon'],
+      [3, 'Who won in Italy in 2021 for McLaren?', 'Daniel Ricciardo', 'Lando Norris', 'Carlos Sainz', 'Oscar Piastri'],
       [1, 'Which team did Lewis Hamilton join in 2025?', 'Ferrari', 'Red Bull', 'McLaren', 'Aston Martin'],
       [1, 'Which Netflix show made F1 huge in America?', 'Drive to Survive', 'Full Throttle', 'Pole Position', 'Life in the Fast Lane'],
       [2, 'Where is Charles Leclerc from?', 'Monaco', 'France', 'Italy', 'Belgium'],
@@ -1252,6 +1738,9 @@ export const TOPICS = {
       [3, 'Which team did Fernando Alonso join in 2023?', 'Aston Martin', 'Alpine', 'Williams', 'Haas'],
       [3, 'Which teenager took Hamilton’s seat at Mercedes?', 'Kimi Antonelli', 'Oliver Bearman', 'Franco Colapinto', 'Jack Doohan']],
     'Before 2010': [
+      [4, 'Which team had a car with six wheels in 1976?', 'Tyrrell', 'Lotus', 'Brabham', 'March'],
+      [4, 'Who is the only driver to win the title after his death?', 'Jochen Rindt', 'Jim Clark', 'Gilles Villeneuve', 'Ronnie Peterson'],
+      [3, 'At which track did Ayrton Senna die?', 'Imola', 'Monza', 'Spa', 'Suzuka'],
       [1, 'How many titles did Michael Schumacher win?', 'Seven', 'Four', 'Five', 'Nine'],
       [1, 'What color are Ferrari’s famous race cars?', 'Red', 'Silver', 'Green', 'Yellow'],
       [2, 'Which country was Ayrton Senna from?', 'Brazil', 'Argentina', 'Portugal', 'Spain'],
@@ -1259,6 +1748,10 @@ export const TOPICS = {
       [3, 'Who won five titles in the 1950s?', 'Juan Manuel Fangio', 'Stirling Moss', 'Alberto Ascari', 'Jack Brabham'],
       [3, 'Who was Niki Lauda’s great rival in 1976?', 'James Hunt', 'Alain Prost', 'Nigel Mansell', 'Jackie Stewart']],
     'Tracks and Rules': [
+      [4, 'Which track has the corner called Parabolica?', 'Monza', 'Imola', 'Spa', 'Hockenheim'],
+      [4, 'Which track has the corner called 130R?', 'Suzuka', 'Spa', 'Monza', 'Sepang'],
+      [3, 'Which track has corners called Maggotts and Becketts?', 'Silverstone', 'Spa', 'Suzuka', 'Brands Hatch'],
+      [3, 'Which track has the corner called Eau Rouge?', 'Spa', 'Silverstone', 'Monaco', 'Imola'],
       [1, 'Which race runs past a casino and a harbor full of yachts?', 'Monaco', 'Silverstone', 'Monza', 'Spa'],
       [1, 'What does the black and white checkered flag mean?', 'The race is over', 'Slow down', 'Danger ahead', 'Come to the pits'],
       [2, 'Which country is the Silverstone track in?', 'England', 'Germany', 'Belgium', 'Australia'],
@@ -1269,6 +1762,9 @@ export const TOPICS = {
 
   hits: { name: 'Hit Songs 2000 to Now', ch: 28, cats: {
     '2000 to 2004': [
+      [4, 'Who sang "Teenage Dirtbag"?', 'Wheatus', 'Lit', 'Good Charlotte', 'SR-71'],
+      [4, 'Who sang "Butterfly", the rock-rap hit from 2001?', 'Crazy Town', 'Sugar Ray', 'Papa Roach', 'Lit'],
+      [3, 'Who sang "Kryptonite"?', '3 Doors Down', 'Nickelback', 'Creed', 'Staind'],
       [1, 'Who sang "Oops!... I Did It Again"?', 'Britney Spears', 'Kelis', 'Dido', 'Vanessa Carlton'],
       [1, 'Who sang "Bye Bye Bye"?', '*NSYNC', 'The Black Eyed Peas', 'Destiny’s Child', 'Backstreet Boys'],
       [1, 'Who sang "In the End"?', 'Linkin Park', 'Maroon 5', 'Jimmy Eat World', 'Train'],
@@ -1298,6 +1794,8 @@ export const TOPICS = {
       [3, 'Who sang "Wherever You Will Go"?', 'The Calling', 'Evanescence', 'Coldplay', 'Train'],
       [3, 'Who sang "Milkshake"?', 'Kelis', 'Beyoncé', 'Alicia Keys', 'Avril Lavigne']],
     '2005 to 2009': [
+      [4, 'Who sang "The Great Escape"?', 'Boys Like Girls', 'Cobra Starship', 'Cute Is What We Aim For', 'Hellogoodbye'],
+      [4, 'Who sang "Hate Me"?', 'Blue October', 'Flyleaf', 'Hinder', 'Finger Eleven'],
       [1, 'Who sang "Umbrella"?', 'Rihanna', 'Leona Lewis', 'Beyoncé', 'Lady Gaga'],
       [1, 'Who sang "Single Ladies"?', 'Beyoncé', 'Rihanna', 'Katy Perry', 'Leona Lewis'],
       [1, 'Who sang "Poker Face"?', 'Lady Gaga', 'M.I.A.', 'Leona Lewis', 'Amy Winehouse'],
@@ -1328,6 +1826,9 @@ export const TOPICS = {
       [3, 'Who sang "Chasing Cars"?', 'Snow Patrol', 'Coldplay', 'Fall Out Boy', 'Gnarls Barkley'],
       [3, 'Who sang "Fireflies"?', 'Owl City', 'Plain White T’s', 'Gnarls Barkley', 'Coldplay']],
     '2010 to 2014': [
+      [4, 'Who sang "Safe and Sound", the dance hit from 2013?', 'Capital Cities', 'MGMT', 'Foster the People', 'Fitz and the Tantrums'],
+      [4, 'Who sang "Am I Wrong"?', 'Nico & Vinz', 'Rixton', 'MKTO', 'American Authors'],
+      [3, 'Who sang "Somebody That I Used to Know" with Gotye?', 'Kimbra', 'Lorde', 'Ellie Goulding', 'Lykke Li'],
       [1, 'Who sang "Firework"?', 'Katy Perry', 'Lorde', 'Nicki Minaj', 'Taylor Swift'],
       [1, 'Who sang "Someone Like You"?', 'Adele', 'Carly Rae Jepsen', 'Meghan Trainor', 'Taylor Swift'],
       [1, 'Who sang "Just the Way You Are"?', 'Bruno Mars', 'Gotye', 'Pharrell Williams', 'Justin Bieber'],
@@ -1358,6 +1859,8 @@ export const TOPICS = {
       [3, 'Who sang "Cruise"?', 'Florida Georgia Line', 'Magic!', 'Maroon 5', 'The Lumineers'],
       [3, 'Who sang "Rude"?', 'Magic!', 'fun.', 'Bastille', 'Imagine Dragons']],
     '2015 to 2019': [
+      [4, 'Who sang "Cake by the Ocean"?', 'DNCE', 'LANY', 'AJR', 'Echosmith'],
+      [4, 'Who sang "Ex’s & Oh’s"?', 'Elle King', 'Halsey', 'ZZ Ward', 'Kacey Musgraves'],
       [1, 'Who sang "Shape of You"?', 'Ed Sheeran', 'Chris Stapleton', 'Khalid', 'Justin Timberlake'],
       [1, 'Who sang "Hello"?', 'Adele', 'Lizzo', 'Maggie Rogers', 'Beyoncé'],
       [1, 'Who sang "Old Town Road"?', 'Lil Nas X', 'Rae Sremmurd', 'Drake', 'Childish Gambino'],
@@ -1389,6 +1892,7 @@ export const TOPICS = {
       [3, 'Who sang "Tennessee Whiskey"?', 'Chris Stapleton', 'Ed Sheeran', 'Justin Bieber', 'Post Malone'],
       [3, 'Who sang "Body Like a Back Road"?', 'Sam Hunt', 'Justin Bieber', 'Lewis Capaldi', 'Post Malone']],
     'The 2020s': [
+      [4, 'Who sang "Until I Found You"?', 'Stephen Sanchez', 'Benson Boone', 'Teddy Swims', 'Noah Kahan'],
       [1, 'Who sang "Blinding Lights"?', 'The Weeknd', 'Harry Styles', 'Benson Boone', 'Rema'],
       [1, 'Who sang "Levitating"?', 'Dua Lipa', 'Taylor Swift', 'Adele', 'Lizzo'],
       [1, 'Who sang "drivers license"?', 'Olivia Rodrigo', 'Tones and I', 'Dua Lipa', 'SZA'],
@@ -1422,6 +1926,8 @@ export const TOPICS = {
       [3, 'Who sang "Water"?', 'Tyla', 'Olivia Rodrigo', 'Tones and I', 'Dua Lipa'],
       [3, 'Who sang "Ordinary"?', 'Alex Warren', 'The Weeknd', 'Teddy Swims', 'Noah Kahan']],
     'Three Hits, One Star': [
+      [4, 'Who had hits with "1901", "Lisztomania" and "Trying to Be Cool"?', 'Phoenix', 'Two Door Cinema Club', 'Cut Copy', 'Hot Chip'],
+      [4, 'Who had hits with "Float On", "Dashboard" and "Ocean Breathes Salty"?', 'Modest Mouse', 'The Shins', 'Interpol', 'Built to Spill'],
       [1, 'Who had hits with "We Found Love", "Diamonds" and "Work"?', 'Rihanna', 'Avril Lavigne', 'Lady Gaga', 'Katy Perry'],
       [1, 'Who had hits with "Roar", "Dark Horse" and "California Gurls"?', 'Katy Perry', 'Alicia Keys', 'Florence + the Machine', 'Avril Lavigne'],
       [1, 'Who had hits with "Bad Romance", "Telephone" and "Shallow"?', 'Lady Gaga', 'Rihanna', 'Pink', 'Taylor Swift'],
@@ -1450,6 +1956,9 @@ export const TOPICS = {
 
   decades: { name: 'Music by Decade', ch: 29, cats: {
     'The 60s': [
+      [4, 'Who sang "Harper Valley PTA"?', 'Jeannie C. Riley', 'Bobbie Gentry', 'Nancy Sinatra', 'Lynn Anderson'],
+      [4, 'Who sang "Crimson and Clover"?', 'Tommy James and the Shondells', 'The Turtles', 'The Box Tops', 'The Grass Roots'],
+      [3, 'Which band sang "A Whiter Shade of Pale"?', 'Procol Harum', 'The Zombies', 'The Moody Blues', 'The Animals'],
       [1, 'Which band sang "Hey Jude"?', 'The Beatles', 'The Rolling Stones', 'The Beach Boys', 'The Who'],
       [1, 'What was the name of the giant music festival of August 1969?', 'Woodstock', 'Coachella', 'Lollapalooza', 'Live Aid'],
       [2, 'Which band sang "Good Vibrations"?', 'The Beach Boys', 'The Monkees', 'The Beatles', 'The Byrds'],
@@ -1459,6 +1968,8 @@ export const TOPICS = {
       [3, 'Who set his guitar on fire at the Monterey festival?', 'Jimi Hendrix', 'Pete Townshend', 'Eric Clapton', 'Keith Richards'],
       [3, 'Who sang "Son of a Preacher Man"?', 'Dusty Springfield', 'Janis Joplin', 'Petula Clark', 'Nancy Sinatra']],
     'The 70s': [
+      [4, 'Who sang "Spirit in the Sky"?', 'Norman Greenbaum', 'Mungo Jerry', 'Edwin Starr', 'Billy Preston'],
+      [4, 'Who sang "Baker Street"?', 'Gerry Rafferty', 'Al Stewart', 'Boz Scaggs', 'Steve Winwood'],
       [1, 'Which group sang "Dancing Queen"?', 'ABBA', 'The Bee Gees', 'Blondie', 'Boney M.'],
       [1, 'Which group sang "Stayin’ Alive"?', 'The Bee Gees', 'ABBA', 'The Village People', 'Earth, Wind & Fire'],
       [1, 'Which band made "Bohemian Rhapsody"?', 'Queen', 'Led Zeppelin', 'The Who', 'Aerosmith'],
@@ -1468,6 +1979,9 @@ export const TOPICS = {
       [3, 'Who made the 1979 rap hit "Rapper’s Delight"?', 'The Sugarhill Gang', 'Kurtis Blow', 'Grandmaster Flash', 'Run-DMC'],
       [3, 'Who is the lead singer of Blondie?', 'Debbie Harry', 'Pat Benatar', 'Chrissie Hynde', 'Joan Jett']],
     'The 80s': [
+      [4, 'Who sang "Pass the Dutchie"?', 'Musical Youth', 'UB40', 'Eddy Grant', 'Big Mountain'],
+      [4, 'Who sang "Tainted Love" in 1981?', 'Soft Cell', 'Depeche Mode', 'Yazoo', 'The Human League'],
+      [3, 'Who sang "Come On Eileen"?', 'Dexys Midnight Runners', 'Madness', 'The Specials', 'Spandau Ballet'],
       [1, 'Whose 1982 album is Thriller?', 'Michael Jackson', 'Prince', 'Lionel Richie', 'Stevie Wonder'],
       [1, 'Who sang "Like a Virgin"?', 'Madonna', 'Cyndi Lauper', 'Whitney Houston', 'Paula Abdul'],
       [1, 'Who had the big hit "Girls Just Want to Have Fun"?', 'Cyndi Lauper', 'Madonna', 'Pat Benatar', 'Debbie Gibson'],
@@ -1477,6 +1991,9 @@ export const TOPICS = {
       [3, 'What was the first music video on MTV?', '"Video Killed the Radio Star"', '"Thriller"', '"Take On Me"', '"Hungry Like the Wolf"'],
       [3, 'Which country is the band a-ha from?', 'Norway', 'Sweden', 'Germany', 'Denmark']],
     'The 90s': [
+      [4, 'Who sang "How Bizarre"?', 'OMC', 'Len', 'Chumbawamba', 'Marcy Playground'],
+      [4, 'Who sang "Steal My Sunshine"?', 'Len', 'Smash Mouth', 'Sugar Ray', 'OMC'],
+      [3, 'Who sang "Bitter Sweet Symphony"?', 'The Verve', 'Oasis', 'Blur', 'Pulp'],
       [1, 'Which band made "Smells Like Teen Spirit"?', 'Nirvana', 'Pearl Jam', 'Soundgarden', 'Stone Temple Pilots'],
       [1, 'Which group sang "Wannabe"?', 'Spice Girls', 'All Saints', 'TLC', 'Destiny’s Child'],
       [1, 'Whose "I Will Always Love You" was a giant hit in 1992?', 'Whitney Houston', 'Mariah Carey', 'Celine Dion', 'Toni Braxton'],
@@ -1486,6 +2003,9 @@ export const TOPICS = {
       [3, 'Which group had a 1996 hit with "Killing Me Softly"?', 'Fugees', 'A Tribe Called Quest', 'The Roots', 'Arrested Development'],
       [3, 'Whose version of "Torn" was a hit around the world in 1997?', 'Natalie Imbruglia', 'Jewel', 'Lisa Loeb', 'Sarah McLachlan']],
     'The 2000s': [
+      [4, 'Which singer made the album Back to Bedlam?', 'James Blunt', 'Damien Rice', 'David Gray', 'James Morrison'],
+      [4, 'Which band made the album Is This It?', 'The Strokes', 'The Hives', 'The Vines', 'The Killers'],
+      [3, 'Who won best new artist at the 2000 Grammys?', 'Christina Aguilera', 'Britney Spears', 'Alicia Keys', 'Norah Jones'],
       [1, 'Who won the first season of American Idol?', 'Kelly Clarkson', 'Carrie Underwood', 'Fantasia Barrino', 'Jennifer Hudson'],
       [1, 'Which music player did Apple bring out in 2001?', 'The iPod', 'The iPhone', 'The Zune', 'The Walkman'],
       [1, 'Who took the microphone from Taylor Swift in 2009?', 'Kanye West', 'Jay-Z', '50 Cent', 'Lil Wayne'],
@@ -1495,6 +2015,8 @@ export const TOPICS = {
       [3, 'Which OutKast double album won Album of the Year in 2004?', 'Speakerboxxx/The Love Below', 'Stankonia', 'Aquemini', 'ATLiens'],
       [3, 'Which website let people swap songs for free until 2001?', 'Napster', 'MySpace', 'Pandora', 'Spotify']],
     'The 2010s': [
+      [4, 'Who made the album Channel Orange?', 'Frank Ocean', 'Miguel', 'The Weeknd', 'Anderson .Paak'],
+      [4, 'Which band won Album of the Year in 2011 with The Suburbs?', 'Arcade Fire', 'Vampire Weekend', 'The National', 'Mumford & Sons'],
       [1, 'Which Beyoncé album came out in 2016?', 'Lemonade', 'Dangerously in Love', 'Renaissance', 'B’Day'],
       [1, 'Which boy band was put together on The X Factor?', 'One Direction', 'The Wanted', 'Big Time Rush', 'Jonas Brothers'],
       [1, 'Which movie did Lady Gaga star in with Bradley Cooper?', 'A Star Is Born', 'La La Land', 'House of Gucci', 'Burlesque'],
@@ -1504,6 +2026,9 @@ export const TOPICS = {
       [3, 'How many weeks was "Old Town Road" at number one?', '19', '10', '14', '24'],
       [3, 'Whose Morning Phase won Album of the Year in 2015?', 'Beck', 'Sam Smith', 'Ed Sheeran', 'Bon Iver']],
     'The 2020s': [
+      [4, 'Which trio of singer-songwriters made "Not Strong Enough"?', 'boygenius', 'HAIM', 'Muna', 'The Staves'],
+      [4, 'Who won Album of the Year in 2022 with We Are?', 'Jon Batiste', 'H.E.R.', 'Silk Sonic', 'Doja Cat'],
+      [3, 'Who won Album of the Year in 2025 with Cowboy Carter?', 'Beyoncé', 'Taylor Swift', 'Billie Eilish', 'Chappell Roan'],
       [1, 'What was Taylor Swift’s giant tour called?', 'The Eras Tour', 'The Red Tour', 'The Swift Tour', 'The Midnight Tour'],
       [1, 'What is Olivia Rodrigo’s first album called?', 'SOUR', 'GUTS', 'BITTER', 'DRIVE'],
       [1, 'Where is Bad Bunny from?', 'Puerto Rico', 'Colombia', 'Mexico', 'Cuba'],
@@ -1516,6 +2041,9 @@ export const TOPICS = {
 
   ariana: { name: 'Ariana Grande', ch: 30, cats: {
     'Hits': [
+      [4, 'Which classic Broadway team gets most of the songwriting credit for "7 rings"?', 'Rodgers and Hammerstein', 'Lerner and Loewe', 'Kander and Ebb', 'The Gershwins'],
+      [4, 'Which number one song does she share with The Weeknd?', '"Save Your Tears"', '"Love Me Harder"', '"Off the Table"', '"Die for You"'],
+      [3, 'Which musical’s song is inside "7 rings"?', 'The Sound of Music', 'Grease', 'Mary Poppins', 'Chicago'],
       [1, 'Which song borrows its tune from "My Favorite Things"?', '"7 rings"', '"God is a woman"', '"positions"', '"Problem"'],
       [1, 'In which song does she name her exes?', '"thank u, next"', '"Into You"', '"Side to Side"', '"Break Free"'],
       [2, 'Which 2013 song with Mac Miller was her first big hit?', '"The Way"', '"Baby I"', '"Right There"', '"Problem"'],
@@ -1523,6 +2051,7 @@ export const TOPICS = {
       [3, 'Where does she work in the "positions" video?', 'The White House', 'A hospital', 'A space station', 'A school'],
       [3, 'Which album is "Into You" on?', 'Dangerous Woman', 'My Everything', 'Sweetener', 'Yours Truly']],
     'Albums': [
+      [4, 'Who is the star of the movie that gave Eternal Sunshine its name?', 'Jim Carrey', 'Tom Hanks', 'Bill Murray', 'Ben Stiller'],
       [1, 'What is her first album called?', 'Yours Truly', 'My Everything', 'Sweetener', 'Christmas & Chill'],
       [1, 'Which album did she put out in October 2020?', 'Positions', 'Sweetener', 'Dangerous Woman', 'My Everything'],
       [2, 'Which 2024 album is named after a Jim Carrey movie?', 'eternal sunshine', 'the truman show', 'the mask', 'yes man'],
@@ -1530,6 +2059,8 @@ export const TOPICS = {
       [3, 'What is her second album called?', 'My Everything', 'Dangerous Woman', 'Sweetener', 'Yours Truly'],
       [3, 'Which album won her first Grammy?', 'Sweetener', 'thank u, next', 'Dangerous Woman', 'Positions']],
     'On Screen': [
+      [4, 'In which slasher comedy show did she play Chanel No. 2?', 'Scream Queens', 'Scream', 'Glee', 'American Horror Story'],
+      [4, 'Which character did she play in Hairspray Live!?', 'Penny', 'Tracy', 'Amber', 'Velma'],
       [1, 'What is the name of her character on Victorious?', 'Cat', 'Jade', 'Trina', 'Tori'],
       [1, 'Which channel was Victorious on?', 'Nickelodeon', 'Disney Channel', 'Cartoon Network', 'MTV'],
       [2, 'What color was her hair on Victorious?', 'Red', 'Blonde', 'Pink', 'Black'],
@@ -1537,6 +2068,9 @@ export const TOPICS = {
       [3, 'Which Broadway show was she in as a teenager?', '13', 'Hairspray', 'Annie', 'Matilda'],
       [3, 'In which 2021 comet movie does she play a pop star?', 'Don’t Look Up', 'Moonfall', 'Greenland', 'Deep Impact']],
     'About Ariana': [
+      [4, 'What is the name of her pet pig?', 'Piggy Smallz', 'Hamlet', 'Miss Bacon', 'Porkchop'],
+      [4, 'What is the first name of her Nonna, who is on her songs?', 'Marjorie', 'Rosalia', 'Concetta', 'Dolores'],
+      [3, 'What is the name of her brother?', 'Frankie', 'Joey', 'Michael', 'Anthony'],
       [1, 'Which hairstyle is she famous for?', 'A high ponytail', 'A bob', 'Two braids', 'A mohawk'],
       [1, 'Which state did she grow up in?', 'Florida', 'California', 'New York', 'Texas'],
       [2, 'What are her fans called?', 'Arianators', 'Grandes', 'The Swarm', 'Ponytails'],
@@ -1544,6 +2078,9 @@ export const TOPICS = {
       [3, 'Which city was she born in?', 'Boca Raton', 'Miami', 'Orlando', 'Tampa'],
       [3, 'Which cartoon has the princess she was named after?', 'Felix the Cat', 'Aladdin', 'Popeye', 'The Smurfs']],
     'Duets': [
+      [4, 'Who is on "Love Me Harder" with her?', 'The Weeknd', 'Big Sean', 'Future', 'Zedd'],
+      [4, 'Who sings "Almost Is Never Enough" with her?', 'Nathan Sykes', 'Shawn Mendes', 'Liam Payne', 'Charlie Puth'],
+      [3, 'Who sang "The Way" with her?', 'Mac Miller', 'Big Sean', 'Childish Gambino', 'Nathan Sykes'],
       [1, 'Who sings "Rain on Me" with her?', 'Lady Gaga', 'Miley Cyrus', 'Doja Cat', 'Dua Lipa'],
       [1, 'Who is on "Bang Bang" with her and Jessie J?', 'Nicki Minaj', 'Cardi B', 'Iggy Azalea', 'Megan Thee Stallion'],
       [2, 'Who sings "Stuck with U" with her?', 'Justin Bieber', 'Shawn Mendes', 'Mac Miller', 'Big Sean'],
@@ -1551,6 +2088,9 @@ export const TOPICS = {
       [3, 'Which rapper is on "Problem"?', 'Iggy Azalea', 'Nicki Minaj', 'Cardi B', 'Missy Elliott'],
       [3, 'Which DJ made "Break Free" with her?', 'Zedd', 'Calvin Harris', 'Diplo', 'Kygo']],
     'Wicked': [
+      [4, 'On which Broadway star did she grow up as a fan, the first Glinda?', 'Kristin Chenoweth', 'Idina Menzel', 'Bernadette Peters', 'Sutton Foster'],
+      [4, 'How is her name written in the first movie’s credits?', 'Ariana Grande-Butera', 'Ari Grande', 'Ariana Butera', 'A. Grande'],
+      [3, 'For which award was she nominated for Wicked in 2025?', 'Best supporting actress Oscar', 'Best actress Oscar', 'Best song Oscar', 'A Tony'],
       [1, 'Who does she play in Wicked?', 'Glinda', 'Elphaba', 'Nessarose', 'Dorothy'],
       [1, 'Who plays Elphaba next to her?', 'Cynthia Erivo', 'Lupita Nyong’o', 'Jennifer Hudson', 'Danielle Brooks'],
       [2, 'Which color does Glinda love to wear?', 'Pink', 'Green', 'Purple', 'Red'],
@@ -1558,6 +2098,9 @@ export const TOPICS = {
       [3, 'Who directed the Wicked movies?', 'Jon M. Chu', 'Rob Marshall', 'Tom Hooper', 'Baz Luhrmann'],
       [3, 'What is the second Wicked movie called?', 'Wicked: For Good', 'Wicked: Part Green', 'Wicked: No Good Deed', 'Wicked: Homecoming']],
     'Dates': [
+      [4, 'In which month of 2019 did Thank U, Next come out?', 'February', 'April', 'June', 'October'],
+      [4, 'In which month is her birthday?', 'June', 'March', 'August', 'December'],
+      [3, 'In which year was she born?', '1993', '1990', '1995', '1997'],
       [1, 'In which year did her first album, Yours Truly, come out?', '2013', '2010', '2016', '2018'],
       [1, 'In which year did the album thank u, next come out?', '2019', '2015', '2017', '2022'],
       [2, 'In which year did Dangerous Woman come out?', '2016', '2013', '2018', '2020'],
@@ -1565,6 +2108,9 @@ export const TOPICS = {
       [3, 'In which year did My Everything come out?', '2014', '2012', '2016', '2017'],
       [3, 'In which month of 2024 did eternal sunshine come out?', 'March', 'January', 'July', 'October']],
     'Song Titles': [
+      [4, 'What is the last song on Sweetener?', '"Get Well Soon"', '"Moonlight"', '"Pete Davidson"', '"Ghostin"'],
+      [4, 'Which of these is a song on Sweetener?', '"R.E.M"', '"Moonlight"', '"Shut Up"', '"Bad Idea"'],
+      [3, 'Finish the title: "Break up with your girlfriend, ..."', '"i’m bored"', '"i’m here"', '"she’s mean"', '"call me"'],
       [1, 'Finish the title: "Side to..."', '"Side"', '"You"', '"Me"', '"Love"'],
       [1, 'Finish the title: "God is a..."', '"woman"', '"dream"', '"star"', '"secret"'],
       [2, 'Finish the title: "Santa Tell..."', '"Me"', '"Him"', '"Mama"', '"Everyone"'],
@@ -1572,12 +2118,16 @@ export const TOPICS = {
       [3, 'Finish the title: "we can’t be friends (wait for..."', '"your love)"', '"the moon)"', '"tomorrow)"', '"my call)"'],
       [3, 'Which of these is an Ariana song?', '"breathin"', '"sleepin"', '"runnin"', '"dreamin"']],
     'Songs in Movies': [
+      [4, 'For which cartoon did she record "Faith" with Stevie Wonder?', 'Sing', 'Trolls', 'Zootopia', 'The Secret Life of Pets'],
+      [4, 'With whom did she sing the 2017 "Beauty and the Beast"?', 'John Legend', 'Josh Groban', 'Peabo Bryson', 'Sam Smith'],
       [1, 'Which fairy tale movie has her duet with John Legend?', 'Beauty and the Beast', 'Cinderella', 'Aladdin', 'The Little Mermaid'],
       [2, 'Which 2019 movie has her song with Miley Cyrus and Lana Del Rey?', 'Charlie’s Angels', 'Hustlers', 'Cats', 'Ocean’s 8'],
       [2, 'Who sings "Faith" with her in the movie Sing?', 'Stevie Wonder', 'Elton John', 'Bruno Mars', 'John Legend'],
       [3, 'Who sings "Just Look Up" with her in Don’t Look Up?', 'Kid Cudi', 'The Weeknd', 'Mac Miller', 'Post Malone'],
       [3, 'In which 2016 fashion comedy does she pop up for a moment?', 'Zoolander 2', 'The Devil Wears Prada', 'Ghostbusters', 'Bridget Jones’s Baby']],
     'Fill in the Lyrics': [
+      [4, '"positions": "Switchin’ the positions for ___"', 'you', 'love', 'us', 'two'],
+      [4, '"No Tears Left to Cry": "I’m lovin’, I’m livin’, I’m pickin’ it ___"', 'up', 'out', 'now', 'slow'],
       [1, '"One taught me love, one taught me ___"', 'patience', 'dancing', 'cooking', 'silence'],
       [1, '"I want it, I ___ it"', 'got', 'lost', 'dropped', 'miss'],
       [2, '"Ain’t got no tears in my ___"', 'body', 'pocket', 'coffee', 'garden'],
@@ -1588,6 +2138,9 @@ export const TOPICS = {
 
   cudi: { name: 'Kid Cudi', ch: 31, cats: {
     'Songs': [
+      [4, 'What is the other half of the title "Day ’n’ Nite", in brackets?', 'Nightmare', 'Lonely Stoner', 'Dream On', 'Insomnia'],
+      [4, 'Which singer’s "Poker Face" is inside "Make Her Say"?', 'Lady Gaga', 'Rihanna', 'Katy Perry', 'Kesha'],
+      [3, 'Which band joins MGMT on "Pursuit of Happiness"?', 'Ratatat', 'Phoenix', 'Passion Pit', 'Justice'],
       [1, 'Finish the title: "Pursuit of..."', 'Happiness', 'Freedom', 'Money', 'Glory'],
       [1, 'Which song made Kid Cudi famous?', '"Day ’n’ Nite"', '"Erase Me"', '"Frequency"', '"Just What I Am"'],
       [2, 'Which DJ made "Memories" with Kid Cudi?', 'David Guetta', 'Calvin Harris', 'Tiësto', 'Avicii'],
@@ -1595,6 +2148,8 @@ export const TOPICS = {
       [3, 'Who raps on "Erase Me"?', 'Kanye West', 'Drake', 'Common', 'Pusha T'],
       [3, 'Whose dance remix of "Day ’n’ Nite" was a hit in Britain?', 'Crookers', 'Justice', 'Deadmau5', 'Basement Jaxx']],
     'Albums': [
+      [4, 'Which album is mostly rough guitar rock?', 'Speedin’ Bullet 2 Heaven', 'Indicud', 'Insano', 'Entergalactic'],
+      [4, 'What is the subtitle of Man on the Moon II?', 'The Legend of Mr. Rager', 'The End of Day', 'The Chosen', 'The Lonely Stoner'],
       [1, 'Where is the man in the title of his first album?', 'On the moon', 'On Mars', 'In the sea', 'On fire'],
       [1, 'How many Man on the Moon albums are there?', 'Three', 'One', 'Two', 'Five'],
       [2, 'In which year did his first album come out?', '2009', '2005', '2012', '2015'],
@@ -1602,6 +2157,8 @@ export const TOPICS = {
       [3, 'Which album came out in December 2016?', 'Passion, Pain & Demon Slayin’', 'Speedin’ Bullet 2 Heaven', 'Satellite Flight', 'Indicud'],
       [3, 'Which album did he put out in January 2024?', 'Insano', 'Entergalactic', 'Indicud', 'Satellite Flight']],
     'With Friends': [
+      [4, 'Which West Coast rapper is on "Girls"?', 'Too $hort', 'Snoop Dogg', 'E-40', 'Ice Cube'],
+      [4, 'Who raps and sings on "Surfin’" with him?', 'Pharrell Williams', 'Andre 3000', 'Travis Scott', 'Chip tha Ripper'],
       [1, 'Who is the other half of Kids See Ghosts?', 'Kanye West', 'Travis Scott', 'Pharrell Williams', 'Jay-Z'],
       [1, 'Who made "THE SCOTTS" with Kid Cudi?', 'Travis Scott', 'A$AP Rocky', 'Kanye West', 'Young Thug'],
       [2, 'Which Kanye West album did he help write in 2008?', '808s & Heartbreak', 'Graduation', 'Yeezus', 'Late Registration'],
@@ -1609,6 +2166,8 @@ export const TOPICS = {
       [3, 'Who was in the rock duo WZRD with him?', 'Dot da Genius', 'Plain Pat', 'Emile Haynie', 'Mike Dean'],
       [3, 'In which year did the album Kids See Ghosts come out?', '2018', '2014', '2016', '2020']],
     'On Screen': [
+      [4, 'In which Adam McKay movie does he play a pop star called DJ Chello?', 'Don’t Look Up', 'The Big Short', 'Vice', 'Step Brothers'],
+      [4, 'What is the name of his character in Entergalactic?', 'Jabari', 'Jamal', 'Scott', 'Dot'],
       [1, 'Where can you watch Entergalactic?', 'Netflix', 'Hulu', 'Disney+', 'HBO'],
       [1, 'What kind of show is Entergalactic?', 'Animated', 'A cooking show', 'A talk show', 'A game show'],
       [2, 'Which HBO show was he in from 2010 to 2011?', 'How to Make It in America', 'Entourage', 'Ballers', 'The Wire'],
@@ -1616,6 +2175,8 @@ export const TOPICS = {
       [3, 'Which car movie was he in, in 2014?', 'Need for Speed', 'Fast Five', 'Baby Driver', 'Drive'],
       [3, 'In which 2020 comedy does he play himself?', 'Bill & Ted Face the Music', 'Coming 2 America', 'Palm Springs', 'The Lovebirds']],
     'About Him': [
+      [4, 'What is the name of his own clothing brand?', 'Members of the Rage', 'Moon Gear', 'Dream On', 'Wicked Awesome'],
+      [4, 'What is one of his middle names?', 'Ramon', 'Anthony', 'Curtis', 'Malik'],
       [1, 'Which city is Kid Cudi from?', 'Cleveland', 'Detroit', 'Chicago', 'Pittsburgh'],
       [1, 'What is his real first name?', 'Scott', 'Shawn', 'Marshall', 'Aubrey'],
       [2, 'Which sound without words is he famous for?', 'Humming', 'Barking', 'Beatboxing', 'Yodeling'],
@@ -1623,6 +2184,9 @@ export const TOPICS = {
       [3, 'At which clothing store did he work before he was famous?', 'BAPE', 'Supreme', 'Old Navy', 'Foot Locker'],
       [3, 'In which year was he born?', '1984', '1977', '1980', '1990']],
     'Moon Man': [
+      [4, 'How many acts is the first Man on the Moon album split into?', '5', '3', '4', '7'],
+      [4, 'Who made the cover and doll look of Kids See Ghosts?', 'Takashi Murakami', 'KAWS', 'Jeff Koons', 'Banksy'],
+      [3, 'Who tells the story between the songs on the first album?', 'Common', 'Kanye West', 'Jay-Z', 'Snoop Dogg'],
       [1, 'What short nickname do he and his fans use?', 'Cudder', 'Cuddy Bear', 'K-Man', 'Scotty'],
       [1, 'What shape glows around him on the cover of his first album?', 'A moon', 'A heart', 'A star', 'A square'],
       [2, 'What is the subtitle of the first Man on the Moon?', 'The End of Day', 'The Dark Side', 'The First Step', 'The Long Night'],
@@ -1630,6 +2194,8 @@ export const TOPICS = {
       [3, 'What is the subtitle of Man on the Moon III?', 'The Chosen', 'The Return', 'The Last Trip', 'The Awakening'],
       [3, 'What is his music festival in Cleveland called?', 'Moon Man’s Landing', 'Cudfest', 'Rager Fest', 'Lake Effect']],
     'Dates': [
+      [4, 'In which year did WZRD’s album come out?', '2012', '2010', '2011', '2014'],
+      [3, 'In which year did Indicud come out?', '2013', '2011', '2014', '2016'],
       [1, 'In which year did Man on the Moon II come out?', '2010', '2006', '2014', '2018'],
       [1, 'In which year did Man on the Moon III come out?', '2020', '2012', '2015', '2023'],
       [2, 'In which year did Entergalactic come out?', '2022', '2017', '2019', '2024'],
@@ -1637,6 +2203,8 @@ export const TOPICS = {
       [3, 'In which year did Speedin’ Bullet 2 Heaven come out?', '2015', '2011', '2013', '2017'],
       [3, 'In which month of 2009 did his first album come out?', 'September', 'February', 'May', 'December']],
     'Song Titles': [
+      [4, 'Finish the title: "Trapped in My..."', '"Mind"', '"Room"', '"Head"', '"Dreams"'],
+      [4, 'Finish the title: "Cudi..."', '"Zone"', '"Time"', '"Moon"', '"World"'],
       [1, 'Finish the title: "Soundtrack 2 My..."', '"Life"', '"Dreams"', '"City"', '"Movie"'],
       [1, 'Finish the title: "Up Up &..."', '"Away"', '"Down"', '"Over"', '"Gone"'],
       [2, 'Finish the title: "Just What I..."', '"Am"', '"Need"', '"Said"', '"Want"'],
@@ -1644,11 +2212,16 @@ export const TOPICS = {
       [3, 'Finish the title: "Tequila..."', '"Shots"', '"Nights"', '"Sunrise"', '"Dreams"'],
       [3, 'Finish the title: "Solo..."', '"Dolo"', '"Polo"', '"Mission"', '"Flight"']],
     'Songs in Movies': [
+      [4, 'What is his job in Need for Speed?', 'A pilot', 'A mechanic', 'A cop', 'A radio host'],
+      [4, 'Who made that famous "Pursuit of Happiness" remix?', 'Steve Aoki', 'Skrillex', 'Diplo', 'Avicii'],
       [1, 'Which singer is on "Just Look Up" with him in Don’t Look Up?', 'Ariana Grande', 'Lady Gaga', 'Dua Lipa', 'Billie Eilish'],
       [2, 'Which wild 2012 party movie made a "Pursuit of Happiness" remix famous?', 'Project X', '21 Jump Street', 'The Hangover', 'Spring Breakers'],
       [2, 'Which rapper is on "Guns Go Bang" with him for The Harder They Fall?', 'Jay-Z', 'Nas', 'Kanye West', 'Common'],
       [3, 'What kind of movie is The Harder They Fall, with his song in it?', 'A western', 'A space movie', 'A musical', 'A ghost story']],
     'Fill in the Lyrics': [
+      [4, '"Day ’n’ nite, I toss and ___"', 'turn', 'burn', 'yearn', 'run'],
+      [4, '"I’m on the pursuit of happiness and I ___"', 'know', 'go', 'flow', 'glow'],
+      [3, '"The lonely ___ seems to free his mind at night"', 'stoner', 'dreamer', 'rider', 'soldier'],
       [1, '"Everything that shines ain’t always gonna be ___"', 'gold', 'mine', 'bright', 'new'],
       [1, '"The lonely stoner seems to free his mind at ___"', 'night', 'home', 'noon', 'work'],
       [2, '"I ___ and turn"', 'toss', 'twist', 'run', 'wake'],
@@ -1659,6 +2232,8 @@ export const TOPICS = {
 
   sopranos: { name: 'The Sopranos', ch: 6, cats: {
     'Tony': [
+      [4, 'What make of car does Tony drive at the start?', 'Chevrolet Suburban', 'Cadillac Escalade', 'Lincoln Navigator', 'Jeep Cherokee'],
+      [4, 'What is Tony’s middle name?', 'John', 'Salvatore', 'Vincent', 'Michael'],
       [1, 'What does Tony tell people his business is?', 'Waste management', 'Real estate', 'Banking', 'Shoe sales'],
       [1, 'Which animals move into Tony’s pool?', 'Ducks', 'Frogs', 'Turtles', 'Swans'],
       [2, 'What is the name of Tony’s therapist?', 'Dr. Melfi', 'Dr. Kupferberg', 'Dr. Cusamano', 'Dr. Katz'],
@@ -1666,6 +2241,8 @@ export const TOPICS = {
       [3, 'What is the name of Tony’s boat?', 'The Stugots', 'The Carmela', 'The Bada Boat', 'The Livia'],
       [3, 'What is the name of the racehorse Tony loves?', 'Pie-O-My', 'Lucky Penny', 'Jersey Boy', 'Meadowlark']],
     'The Family': [
+      [4, 'What is the first name of Tony’s father?', 'Johnny', 'Corrado', 'Anthony', 'Hugh'],
+      [4, 'What was Carmela’s last name before she married?', 'DeAngelis', 'La Cerva', 'Bonpensiero', 'Moltisanti'],
       [1, 'What is the name of Tony’s wife?', 'Carmela', 'Adriana', 'Charmaine', 'Rosalie'],
       [1, 'What is the name of Tony’s daughter?', 'Meadow', 'Heather', 'Brooke', 'Autumn'],
       [2, 'What does everyone call Tony’s son?', 'A.J.', 'T.J.', 'Junior', 'Nicky'],
@@ -1673,6 +2250,8 @@ export const TOPICS = {
       [3, 'What is the name of Tony’s sister who comes back from Seattle?', 'Janice', 'Barbara', 'Denise', 'Gabriella'],
       [3, 'What is Uncle Junior’s real first name?', 'Corrado', 'Giovanni', 'Ercole', 'Salvatore']],
     'The Crew': [
+      [4, 'What is Silvio’s last name?', 'Dante', 'Gualtieri', 'Aprile', 'Spatafore'],
+      [4, 'What is the name of Christopher’s horror movie?', 'Cleaver', 'Butcher', 'Pork Store Killer', 'Saw Man'],
       [1, 'Who is Tony’s hot-headed "nephew"?', 'Christopher', 'Furio', 'Vito', 'Benny'],
       [1, 'Which crew member has silver wings in his hair?', 'Paulie', 'Silvio', 'Bobby', 'Ralph'],
       [2, 'Who runs the Bada Bing for Tony?', 'Silvio', 'Artie', 'Hesh', 'Patsy'],
@@ -1680,6 +2259,9 @@ export const TOPICS = {
       [3, 'What is Paulie’s last name?', 'Gualtieri', 'Aprile', 'Cifaretto', 'Spatafore'],
       [3, 'What is Big Pussy’s last name?', 'Bonpensiero', 'Dante', 'Gervasi', 'Parisi']],
     'Around New Jersey': [
+      [4, 'What is the name of the pork store?', 'Satriale’s', 'Centanni’s', 'Pizzaland', 'Nuovo Vesuvio'],
+      [4, 'In which real New Jersey borough is the Soprano house?', 'North Caldwell', 'Montclair', 'Hoboken', 'Belleville'],
+      [3, 'What is the name of the strip club?', 'The Bada Bing', 'The Crazy Horse', 'The Lollipop', 'Satin Dolls'],
       [1, 'Which state is The Sopranos set in?', 'New Jersey', 'New York', 'Rhode Island', 'Illinois'],
       [1, 'What kind of place is the Bada Bing?', 'A strip club', 'A bakery', 'A bowling alley', 'A car wash'],
       [2, 'What do they sell at Satriale’s?', 'Pork and other meat', 'Flowers', 'Used cars', 'Wedding cakes'],
@@ -1687,6 +2269,8 @@ export const TOPICS = {
       [3, 'Which college does Meadow go to?', 'Columbia', 'Princeton', 'Rutgers', 'Yale'],
       [3, 'Which Italian city does Tony visit for business?', 'Naples', 'Rome', 'Venice', 'Milan']],
     'The Cast': [
+      [4, 'Who plays Meadow?', 'Jamie-Lynn Sigler', 'Drea de Matteo', 'Meadow Walker', 'Alicia Witt'],
+      [4, 'Who plays Uncle Junior?', 'Dominic Chianese', 'Tony Sirico', 'Vincent Pastore', 'Joe Pantoliano'],
       [1, 'Who plays Tony Soprano?', 'James Gandolfini', 'Joe Pantoliano', 'Ray Liotta', 'Joe Pesci'],
       [1, 'Who plays Carmela?', 'Edie Falco', 'Lorraine Bracco', 'Marisa Tomei', 'Aida Turturro'],
       [2, 'Who plays Dr. Melfi?', 'Lorraine Bracco', 'Edie Falco', 'Annabella Sciorra', 'Debi Mazar'],
@@ -1694,6 +2278,9 @@ export const TOPICS = {
       [3, 'Silvio’s actor also plays guitar in whose band?', 'Bruce Springsteen’s', 'Bon Jovi’s', 'Billy Joel’s', 'Tom Petty’s'],
       [3, 'Who plays Adriana?', 'Drea de Matteo', 'Jamie-Lynn Sigler', 'Sharon Angela', 'Kathrine Narducci']],
     'Behind the Scenes': [
+      [4, 'In which year did the last episode air?', '2007', '2005', '2006', '2009'],
+      [4, 'Which band made the theme song, "Woke Up This Morning"?', 'Alabama 3', 'Massive Attack', 'Morcheeba', 'Portishead'],
+      [3, 'Who created The Sopranos?', 'David Chase', 'Matthew Weiner', 'Terence Winter', 'Alan Ball'],
       [1, 'Which channel was The Sopranos on?', 'HBO', 'Showtime', 'FX', 'AMC'],
       [1, 'What does Tony smoke in the opening?', 'A cigar', 'A pipe', 'A cigarette', 'Nothing'],
       [2, 'What is the theme song called?', '"Woke Up This Morning"', '"Way Down in the Hole"', '"Superhero"', '"Born to Run"'],
@@ -1701,6 +2288,12 @@ export const TOPICS = {
       [3, 'Which 2021 movie shows Tony as a teenager?', 'The Many Saints of Newark', 'The Irishman', 'Jersey Boys', 'Capone'],
       [3, 'Which tunnel does Tony drive out of in the opening?', 'The Lincoln Tunnel', 'The Holland Tunnel', 'The Midtown Tunnel', 'The Battery Tunnel']],
     'Big Moments': [
+      [4, 'What is the name of the man Tony kills on Meadow’s college trip?', 'Febby Petrulio', 'Matt Bevilaqua', 'Mikey Palmice', 'Chucky Signore'],
+      [4, 'What is the name of Tony’s comatose alter ego?', 'Kevin Finnerty', 'John Soprano', 'Tom Martin', 'Vincent Kane'],
+      [4, 'What do Paulie and Christopher eat when they are lost in the snow?', 'Ketchup packets', 'Snow', 'Candy bars', 'Cold pizza'],
+      [4, 'Which restaurant is the last scene set in?', 'Holsten’s', 'Vesuvio', 'Pizzaland', 'Artie’s', 's'],
+      [4, 'In which season does Ralph Cifaretto die?', 'Season 4', 'Season 2', 'Season 3', 'Season 5', 's'],
+      [4, 'What nationality is the man lost in the Pine Barrens?', 'Russian', 'Albanian', 'Ukrainian', 'Polish', 's'],
       [1, 'Which Journey song plays in the last scene?', '"Don’t Stop Believin’"', '"Faithfully"', '"Open Arms"', '"Any Way You Want It"'],
       [1, 'How does the very last scene end?', 'It cuts to black', 'Tony waves', 'A car explodes', 'Tony is arrested', 's'],
       [2, 'Who gets lost in the snowy woods with Paulie?', 'Christopher', 'Tony', 'Silvio', 'Furio'],
@@ -1711,6 +2304,8 @@ export const TOPICS = {
 
   anarchy: { name: 'Sons of Anarchy', ch: 11, cats: {
     'The Club': [
+      [4, 'What year is the club said to have started?', '1967', '1959', '1975', '1980'],
+      [4, 'What is carved into the club’s meeting table?', 'The Reaper', 'A crow', 'A skull and wings', 'A motorcycle'],
       [1, 'Which figure is on the back of the club’s vests?', 'The Grim Reaper', 'An eagle', 'A wolf', 'A snake'],
       [1, 'What do the bikers call their leather vest?', 'A cut', 'A shell', 'A skin', 'A flag'],
       [2, 'What does the R in SAMCRO stand for?', 'Redwood', 'Riders', 'Rebels', 'Reaper'],
@@ -1718,6 +2313,9 @@ export const TOPICS = {
       [3, 'What do they call the club’s founding members?', 'The First 9', 'The Original 12', 'The Old Guard', 'The Lucky 7'],
       [3, 'Which rival club becomes an ally later on?', 'The Mayans', 'The Vipers', 'The Cobras', 'The Scorpions']],
     'Characters': [
+      [4, 'What is Happy’s last name?', 'Lowman', 'Munson', 'Telford', 'Ortiz'],
+      [4, 'What is Chibs’s real first name?', 'Filip', 'Angus', 'Fergus', 'Declan'],
+      [3, 'What is Juice’s real first name?', 'Juan Carlos', 'Julio', 'Javier', 'Jesus'],
       [1, 'Who is the hero of the show?', 'Jax Teller', 'Clay Morrow', 'Opie Winston', 'Juice Ortiz'],
       [1, 'Who is president of the club at the start?', 'Clay', 'Jax', 'Piney', 'Tig'],
       [2, 'Who is Jax’s best friend since childhood?', 'Opie', 'Juice', 'Happy', 'Bobby'],
@@ -1725,6 +2323,9 @@ export const TOPICS = {
       [3, 'What is Tig’s last name?', 'Trager', 'Munson', 'Lowman', 'Telford'],
       [3, 'Which member dresses up as Elvis for work?', 'Bobby', 'Happy', 'Opie', 'Juice']],
     'The Family': [
+      [4, 'What is the last name of Gemma’s father, Nate?', 'Madock', 'Teller', 'Morrow', 'Trager'],
+      [4, 'What is the full first name of Jax?', 'Jackson', 'Jaxon', 'Jacob', 'Jack'],
+      [3, 'What is the name of Opie’s father?', 'Piney', 'Otto', 'Lenny', 'Keith'],
       [1, 'What is the name of Jax’s mother?', 'Gemma', 'Tara', 'Wendy', 'Donna'],
       [1, 'What is the name of Jax’s first son?', 'Abel', 'Cain', 'Kenny', 'Tommy'],
       [2, 'What was the name of Jax’s father?', 'John', 'Clay', 'Thomas', 'Wayne'],
@@ -1732,6 +2333,9 @@ export const TOPICS = {
       [3, 'What is the name of Jax’s second son?', 'Thomas', 'Abel', 'John', 'Harry'],
       [3, 'What is the name of Jax’s ex-wife?', 'Wendy', 'Donna', 'Luann', 'Margaret']],
     'Around Town': [
+      [4, 'What is Tara’s last name?', 'Knowles', 'Winston', 'Stahl', 'Case'],
+      [4, 'What is the name of the Irish gang leader, Jimmy...?', 'O’Phelan', 'Conlon', 'McKeavy', 'Ashby'],
+      [3, 'What is the name of the club’s garage?', 'Teller-Morrow', 'Winston & Sons', 'Redwood Motors', 'Oswald’s'],
       [1, 'What is the name of the town?', 'Charming', 'Pleasant', 'Riverdale', 'Harmony'],
       [1, 'Which state does the show take place in?', 'California', 'Nevada', 'Texas', 'Arizona'],
       [2, 'What kind of shop does the club run?', 'A car repair shop', 'A barber shop', 'A pet shop', 'A book shop'],
@@ -1739,6 +2343,8 @@ export const TOPICS = {
       [3, 'Which federal agent hunts the club in the early seasons?', 'June Stahl', 'Lincoln Potter', 'Althea Jarry', 'Tyne Patterson'],
       [3, 'What is Nero’s last name?', 'Padilla', 'Alvarez', 'Ortiz', 'Romero']],
     'The Cast': [
+      [4, 'Which rock star plays the white power prisoner Ron Tully?', 'Marilyn Manson', 'Henry Rollins', 'Dave Navarro', 'Rob Zombie'],
+      [4, 'Who plays Chibs?', 'Tommy Flanagan', 'Kim Coates', 'Theo Rossi', 'David Labrava'],
       [1, 'Who plays Jax?', 'Charlie Hunnam', 'Tom Hardy', 'Travis Fimmel', 'Garrett Hedlund'],
       [1, 'Who plays Gemma?', 'Katey Sagal', 'Sela Ward', 'Mary McDonnell', 'Christina Applegate'],
       [2, 'Who plays Clay?', 'Ron Perlman', 'Mark Boone Junior', 'Tommy Flanagan', 'Dayton Callie'],
@@ -1746,6 +2352,9 @@ export const TOPICS = {
       [3, 'Who plays Opie?', 'Ryan Hurst', 'Kim Coates', 'Theo Rossi', 'David Labrava'],
       [3, 'Who plays Nero?', 'Jimmy Smits', 'Danny Trejo', 'Benicio del Toro', 'Emilio Rivera']],
     'Behind the Scenes': [
+      [4, 'Kurt Sutter wrote for which cop show before this?', 'The Shield', 'The Wire', 'NYPD Blue', 'Southland'],
+      [4, 'In which month and year did the show begin?', 'September 2008', 'March 2007', 'June 2010', 'January 2009'],
+      [3, 'What is the spin-off show called?', 'Mayans M.C.', 'Nomads', 'First 9', 'The Reaper'],
       [1, 'Which channel was Sons of Anarchy on?', 'FX', 'HBO', 'AMC', 'Showtime'],
       [1, 'Which brand of motorcycle do most of the Sons ride?', 'Harley-Davidson', 'Honda', 'Ducati', 'Yamaha'],
       [2, 'Which Shakespeare play is the story based on?', 'Hamlet', 'Macbeth', 'Othello', 'King Lear'],
@@ -1753,6 +2362,10 @@ export const TOPICS = {
       [3, 'Who created the show?', 'Kurt Sutter', 'Vince Gilligan', 'David Chase', 'Shawn Ryan'],
       [3, 'Which famous author plays a man who cleans up bodies?', 'Stephen King', 'George R.R. Martin', 'John Grisham', 'James Patterson']],
     'Big Moments': [
+      [4, 'What does Opie say right before his last fight?', '"I got this"', '"I forgive you"', '"I am ready"', '"Tell my kids"', 's'],
+      [4, 'In which country is Abel hidden in season 3?', 'Ireland', 'Mexico', 'Canada', 'Scotland'],
+      [4, 'Where does Opie die?', 'In prison', 'In a church', 'At home', 'On the road', 's'],
+      [4, 'What does Gemma use to kill her?', 'A carving fork', 'A gun', 'A knife', 'A pillow', 's'],
       [1, 'Who kills Tara?', 'Gemma', 'Clay', 'Juice', 'Wendy', 's'],
       [2, 'How does Jax die?', 'He rides into a truck', 'He is shot by police', 'He falls off a bridge', 'He gets sick', 's'],
       [2, 'Which friend gives up his life for Jax in prison?', 'Opie', 'Chibs', 'Tig', 'Happy', 's'],
@@ -1761,6 +2374,9 @@ export const TOPICS = {
 
   wicked: { name: 'Wicked', ch: 34, cats: {
     'The Witches': [
+      [4, 'What is the name of Elphaba’s mother?', 'Melena', 'Cordelia', 'Galatea', 'Dorothea'],
+      [4, 'What is Elphaba’s last name in the story?', 'Thropp', 'Upland', 'Tigelaar', 'Gale'],
+      [3, 'Which witch does Nessarose become?', 'The Wicked Witch of the East', 'The Good Witch', 'The Witch of the South', 'The Silver Witch'],
       [1, 'What color is Elphaba’s skin?', 'Green', 'Blue', 'Purple', 'Orange'],
       [1, 'Which color do you see Glinda in the most?', 'Pink', 'Yellow', 'Red', 'Green'],
       [2, 'What is Glinda’s name before she changes it?', 'Galinda', 'Glendora', 'Belinda', 'Gloria'],
@@ -1768,6 +2384,9 @@ export const TOPICS = {
       [3, 'Elphaba’s name comes from the initials of which writer?', 'L. Frank Baum', 'Gregory Maguire', 'Lewis Carroll', 'J. M. Barrie'],
       [3, 'What does Elphaba’s father govern?', 'Munchkinland', 'Winkie Country', 'The Emerald City', 'Shiz']],
     'Shiz University': [
+      [4, 'Which country does Fiyero come from?', 'Winkie Country', 'Gillikin Country', 'Quadling Country', 'Munchkinland'],
+      [4, 'What was Madame Morrible’s job at Shiz in the stage show?', 'Headmistress', 'Librarian', 'Cook', 'Janitor'],
+      [3, 'What is Glinda’s fancy last name?', 'Upland', 'Thropp', 'Morrible', 'Chuffrey'],
       [1, 'What is the school where Elphaba and Glinda meet?', 'Shiz University', 'Oz Academy', 'Emerald College', 'Ozdust Hall'],
       [1, 'What are Elphaba and Glinda to each other at school?', 'Roommates', 'Sisters', 'Cousins', 'Teammates'],
       [2, 'Which animal is Doctor Dillamond?', 'A goat', 'A sheep', 'A donkey', 'An owl'],
@@ -1775,6 +2394,9 @@ export const TOPICS = {
       [3, 'What subject does Doctor Dillamond teach?', 'History', 'Potions', 'Music', 'Geography'],
       [3, 'Why is Elphaba at the school on the first day?', 'To look after her sister', 'To study magic', 'To see the Wizard', 'To work in the kitchen']],
     'The Songs': [
+      [4, 'Which song does Fiyero sing when he comes to school?', '"Dancing Through Life"', '"As Long as You’re Mine"', '"Wonderful"', '"Something Bad"'],
+      [4, 'Which song opens act two on stage?', '"Thank Goodness"', '"No Good Deed"', '"Wonderful"', '"March of the Witch Hunters"'],
+      [3, 'Which song do Elphaba and Glinda sing about hating each other?', '"What Is This Feeling?"', '"Popular"', '"As Long as You’re Mine"', '"Wonderful"'],
       [1, 'Which song has Elphaba flying for the first time?', '"Defying Gravity"', '"Popular"', '"For Good"', '"One Short Day"'],
       [1, 'Which word fills the blank? "What Is This ___?"', 'Feeling', 'Magic', 'Color', 'Place'],
       [2, 'Which song is about a day out in the Emerald City?', '"One Short Day"', '"Wonderful"', '"Dancing Through Life"', '"I’m Not That Girl"'],
@@ -1782,6 +2404,9 @@ export const TOPICS = {
       [3, 'Which song is the very first one in the show?', '"No One Mourns the Wicked"', '"The Wizard and I"', '"Dear Old Shiz"', '"Thank Goodness"'],
       [3, 'Which song does the Wizard sing about wanting to be a father?', '"A Sentimental Man"', '"Wonderful"', '"Popular"', '"Something Bad"']],
     'The Movie Cast': [
+      [4, 'Who plays Elphaba’s father in the movies?', 'Andy Nyman', 'Peter Dinklage', 'Colin Michael Carmichael', 'Adam James'],
+      [4, 'Who plays Pfannee, Glinda’s friend, in the movies?', 'Bowen Yang', 'Ethan Slater', 'Ben Platt', 'Andy Nyman'],
+      [3, 'Who plays Nessarose in the movies?', 'Marissa Bode', 'Bronwyn James', 'Keala Settle', 'Rachel Zegler'],
       [1, 'Who plays Elphaba in the movies?', 'Cynthia Erivo', 'Ariana Grande', 'Idina Menzel', 'Zendaya'],
       [1, 'Who plays the Wizard in the movies?', 'Jeff Goldblum', 'Hugh Jackman', 'Steve Carell', 'Willem Dafoe'],
       [2, 'Who plays Fiyero in the movies?', 'Jonathan Bailey', 'Ethan Slater', 'Timothée Chalamet', 'Aaron Tveit'],
@@ -1789,6 +2414,9 @@ export const TOPICS = {
       [3, 'Who gives Doctor Dillamond his voice in the movies?', 'Peter Dinklage', 'Colman Domingo', 'Ian McKellen', 'Alan Cumming'],
       [3, 'Who plays Boq in the movies?', 'Ethan Slater', 'Bowen Yang', 'Ben Platt', 'Andrew Garfield']],
     'On Broadway': [
+      [4, 'In which city did the show try out before Broadway?', 'San Francisco', 'Chicago', 'Boston', 'Toronto'],
+      [4, 'Who was the first Fiyero on Broadway?', 'Norbert Leo Butz', 'Taye Diggs', 'Aaron Tveit', 'Adam Lambert'],
+      [3, 'Who was the first Wizard on Broadway?', 'Joel Grey', 'Nathan Lane', 'Ben Vereen', 'Jonathan Pryce'],
       [1, 'Who was the first Elphaba on Broadway?', 'Idina Menzel', 'Kristin Chenoweth', 'Cynthia Erivo', 'Lea Michele'],
       [1, 'Who was the first Glinda on Broadway?', 'Kristin Chenoweth', 'Idina Menzel', 'Ariana Grande', 'Bernadette Peters'],
       [2, 'In which year did Wicked open on Broadway?', '2003', '1996', '2008', '2012'],
@@ -1796,6 +2424,9 @@ export const TOPICS = {
       [3, 'Which theater is the Broadway home of Wicked?', 'The Gershwin', 'The Majestic', 'The Minskoff', 'The Shubert'],
       [3, 'Which show beat Wicked to the Tony for best musical?', 'Avenue Q', 'Hairspray', 'The Producers', 'Spamalot']],
     'Part One': [
+      [4, 'Which two Broadway stars have a surprise part in the Emerald City?', 'Idina Menzel, Kristin Chenoweth', 'Patti LuPone, Bernadette Peters', 'Audra McDonald, Sutton Foster', 'Lea Salonga, Eden Espinosa'],
+      [4, 'Who won an Oscar for the costumes?', 'Paul Tazewell', 'Ruth E. Carter', 'Colleen Atwood', 'Jenny Beavan'],
+      [3, 'Which Oscars did the first movie win?', 'Costumes and production design', 'Song and score', 'Makeup and sound', 'Editing and visual effects'],
       [1, 'In which year did the first Wicked movie come out?', '2024', '2022', '2021', '2023'],
       [1, 'Which song ends the first movie?', '"Defying Gravity"', '"For Good"', '"Popular"', '"No Good Deed"'],
       [2, 'How many Oscars did the first Wicked movie win?', '2', '0', '5', '7'],
@@ -1803,6 +2434,10 @@ export const TOPICS = {
       [3, 'What did the crew plant by the millions for Munchkinland?', 'Tulips', 'Sunflowers', 'Roses', 'Poppies'],
       [3, 'What is the dance hall where Glinda and Elphaba become friends?', 'The Ozdust Ballroom', 'The Emerald Room', 'The Poppy Club', 'The Yellow Brick']],
     'For Good': [
+      [4, 'Who gives the Cowardly Lion his voice?', 'Colman Domingo', 'Idris Elba', 'Keegan-Michael Key', 'Jeff Goldblum'],
+      [4, 'In which month of 2025 did the second movie come out?', 'November', 'December', 'July', 'September'],
+      [4, 'How does Elphaba fake her death?', 'With a trapdoor', 'With a mirror', 'With a storm', 'With poison', 's'],
+      [3, 'What new song does Elphaba sing in the second movie?', '"No Place Like Home"', '"The Girl in the Bubble"', '"For Good"', '"Thank Goodness"'],
       [1, 'In which year did Wicked: For Good come out?', '2025', '2024', '2023', '2026'],
       [1, 'Which farm girl shows up in the second half?', 'Dorothy', 'Annie', 'Heidi', 'Alice'],
       [2, 'What does Fiyero turn into?', 'The Scarecrow', 'The Tin Man', 'The Lion', 'A flying monkey', 's'],
@@ -1810,6 +2445,9 @@ export const TOPICS = {
       [3, 'What new song does Glinda sing in the second movie?', '"The Girl in the Bubble"', '"No Place Like Home"', '"Thank Goodness"', '"Over the Rainbow"'],
       [3, 'Who turns out to be Elphaba’s real father?', 'The Wizard', 'Doctor Dillamond', 'The Governor', 'Fiyero', 's']],
     'Books and Magic': [
+      [4, 'Who wrote the script of the stage show?', 'Winnie Holzman', 'Stephen Schwartz', 'Gregory Maguire', 'Joe Mantello'],
+      [4, 'What is the second book in the series called?', 'Son of a Witch', 'A Lion Among Men', 'Out of Oz', 'Mirror Mirror'],
+      [3, 'In which year did the book Wicked come out?', '1995', '1985', '2000', '1999'],
       [1, 'What does Elphaba ride through the sky?', 'A broom', 'A carpet', 'A swan', 'An umbrella'],
       [1, 'What does Glinda travel in?', 'A bubble', 'A pumpkin', 'A teacup', 'A cloud'],
       [2, 'Who wrote the book that Wicked is based on?', 'Gregory Maguire', 'L. Frank Baum', 'Neil Gaiman', 'Roald Dahl'],
@@ -1820,6 +2458,9 @@ export const TOPICS = {
 
   tvshows: { name: 'TV', ch: 2, cats: {
     'Sitcoms': [
+      [4, 'What is the name of the temp Ryan’s web start-up in The Office?', 'WUPHF', 'Sabre', 'Chirp', 'Buzzr'],
+      [4, 'What is the name of the radio station in Frasier?', 'KACL', 'WKRP', 'WNYX', 'KBBL'],
+      [3, 'What is the name of the bar in It’s Always Sunny?', 'Paddy’s Pub', 'MacLaren’s', 'Moe’s', 'The Alibi Room'],
       [1, 'What paper company do they work for in The Office?', 'Dunder Mifflin', 'Initech', 'Vandelay Industries', 'Wernham Hogg'],
       [1, 'In which city does Cheers take place?', 'Boston', 'Chicago', 'New York', 'Philadelphia'],
       [2, 'What is the name of the town in Parks and Recreation?', 'Pawnee', 'Scranton', 'Springfield', 'Eagleton'],
@@ -1827,6 +2468,10 @@ export const TOPICS = {
       [3, 'What is Jay’s last name in Modern Family?', 'Pritchett', 'Bluth', 'Barone', 'Heck'],
       [3, 'Where does the family in Schitt’s Creek end up living?', 'A motel', 'A trailer', 'A farm', 'A church']],
     'Dramas': [
+      [4, 'What is the last name of the rich family in Dynasty?', 'Carrington', 'Ewing', 'Colby', 'Channing'],
+      [4, 'What is the name of the funeral home family in Six Feet Under?', 'Fisher', 'Walker', 'Braverman', 'Pearson'],
+      [4, 'What is the real name of Don Draper?', 'Dick Whitman', 'Roger Price', 'Pete Dyckman', 'Bob Benson', 's'],
+      [3, 'What name does Walter White use as a drug boss?', 'Heisenberg', 'Oppenheimer', 'Gustavo', 'Cap’n Cook'],
       [1, 'What does Walter White teach before he breaks bad?', 'Chemistry', 'Biology', 'Math', 'History'],
       [1, 'What line of work is Don Draper in on Mad Men?', 'Advertising', 'Banking', 'Law', 'Real estate'],
       [2, 'Which hospital drama takes place in Seattle?', 'Grey’s Anatomy', 'ER', 'House', 'Scrubs'],
@@ -1834,6 +2479,9 @@ export const TOPICS = {
       [3, 'What is the name of the ranch family in Yellowstone?', 'Dutton', 'Ewing', 'Cartwright', 'Barkley'],
       [3, 'What is the family’s company called in Succession?', 'Waystar Royco', 'Pierce Global', 'Hooli', 'Massive Dynamic']],
     'Reality TV': [
+      [4, 'Who came second in the first American Idol?', 'Justin Guarini', 'Clay Aiken', 'Ruben Studdard', 'Bo Bice'],
+      [4, 'Who was the first American Bachelorette?', 'Trista Rehn', 'Meredith Phillips', 'Jen Schefft', 'DeAnna Pappas'],
+      [3, 'Who won the first season of Survivor?', 'Richard Hatch', 'Rudy Boesch', 'Kelly Wiglesworth', 'Rob Mariano'],
       [1, 'What do you get on The Bachelor if you are staying?', 'A rose', 'A ring', 'A key', 'A torch'],
       [1, 'What gets put out on Survivor when you are voted off?', 'Your torch', 'The campfire', 'A candle', 'The lantern'],
       [2, 'Who hosts Survivor?', 'Jeff Probst', 'Phil Keoghan', 'Ryan Seacrest', 'Chris Harrison'],
@@ -1841,6 +2489,9 @@ export const TOPICS = {
       [3, 'Where is the castle in the American version of The Traitors?', 'Scotland', 'Ireland', 'Wales', 'France'],
       [3, 'Which Real Housewives city came first?', 'Orange County', 'New York City', 'Atlanta', 'New Jersey']],
     'Cartoons': [
+      [4, 'What is the name of the moose in the old cartoon with Rocky?', 'Bullwinkle', 'Bruno', 'Marty', 'Morris'],
+      [3, 'What is the name of the Simpsons’ street?', 'Evergreen Terrace', 'Elm Street', 'Spooner Street', 'Maple Drive'],
+      [3, 'What is the name of Mr. Krabs’s daughter?', 'Pearl', 'Sandy', 'Coral', 'Shelly'],
       [1, 'Where does SpongeBob live?', 'In a pineapple', 'In a coconut', 'In a shipwreck', 'In a cave'],
       [1, 'What is the name of the Simpsons’ baby?', 'Maggie', 'Lisa', 'Patty', 'Selma'],
       [2, 'In which state is South Park?', 'Colorado', 'Montana', 'Utah', 'Wyoming'],
@@ -1848,6 +2499,9 @@ export const TOPICS = {
       [3, 'What does Hank Hill sell in King of the Hill?', 'Propane', 'Used cars', 'Lawn mowers', 'Insurance'],
       [3, 'What kind of animal is Bluey?', 'A blue heeler', 'A beagle', 'A border collie', 'A poodle']],
     'Game Shows': [
+      [4, 'Who hosted Password and was married to Betty White?', 'Allen Ludden', 'Bert Parks', 'Art Fleming', 'Bill Cullen'],
+      [4, 'Who was the first host of Family Feud?', 'Richard Dawson', 'Ray Combs', 'Louie Anderson', 'Wink Martindale'],
+      [3, 'Who hosted The Price Is Right for 35 years?', 'Bob Barker', 'Drew Carey', 'Monty Hall', 'Gene Rayburn'],
       [1, 'Which show gives the answer first and asks for the question?', 'Jeopardy!', 'Wheel of Fortune', 'Family Feud', 'The Price Is Right'],
       [1, 'Which show shouts "Come on down!"?', 'The Price Is Right', 'Let’s Make a Deal', 'Family Feud', 'Press Your Luck'],
       [2, 'Who turned the letters for decades on Wheel of Fortune?', 'Vanna White', 'Carol Merrill', 'Kathie Lee Gifford', 'Betty White'],
@@ -1855,6 +2509,9 @@ export const TOPICS = {
       [3, 'Who was the first host of the American Who Wants to Be a Millionaire?', 'Regis Philbin', 'Meredith Vieira', 'Alex Trebek', 'Bob Barker'],
       [3, 'Who won 74 games of Jeopardy! in a row?', 'Ken Jennings', 'James Holzhauer', 'Amy Schneider', 'Brad Rutter']],
     'Classic TV': [
+      [4, 'What was the name of the Ricardos’ neighbors on I Love Lucy?', 'The Mertzes', 'The Nortons', 'The Stephenses', 'The Petries'],
+      [4, 'What is the last name of the doctor in The Fugitive?', 'Kimble', 'Gerard', 'Casey', 'Kildare'],
+      [3, 'What is the name of the talking horse from the 1960s?', 'Mister Ed', 'Trigger', 'Silver', 'Flicka'],
       [1, 'On which show were people stuck after a three-hour tour?', 'Gilligan’s Island', 'The Love Boat', 'Lost', 'Fantasy Island'],
       [1, 'How many kids are there in The Brady Bunch?', '6', '4', '5', '8'],
       [2, 'What was the name of Lucy’s best friend on I Love Lucy?', 'Ethel', 'Trixie', 'Mabel', 'Viv'],
@@ -1862,6 +2519,9 @@ export const TOPICS = {
       [3, 'Who shot J.R. on Dallas?', 'Kristin', 'Sue Ellen', 'Cliff', 'Bobby'],
       [3, 'What is the name of the town in The Andy Griffith Show?', 'Mayberry', 'Hooterville', 'Mount Pilot', 'Walnut Grove']],
     'Streaming Hits': [
+      [4, 'In which city does The Queen’s Gambit end?', 'Moscow', 'Paris', 'New York', 'Mexico City'],
+      [3, 'What is the name of Ted Lasso’s team?', 'AFC Richmond', 'West Ham', 'Crystal Palace', 'Wimbledon'],
+      [3, 'What is the last name of Carmy in The Bear?', 'Berzatto', 'Jerimovich', 'Faraci', 'Costello'],
       [1, 'In which town does Stranger Things take place?', 'Hawkins', 'Derry', 'Riverdale', 'Sunnydale'],
       [1, 'In which country was Squid Game made?', 'South Korea', 'Japan', 'China', 'Thailand'],
       [2, 'Which sport does Ted Lasso coach in England?', 'Soccer', 'Rugby', 'Cricket', 'Tennis'],
@@ -1869,6 +2529,10 @@ export const TOPICS = {
       [3, 'In Severance, what company do they work for?', 'Lumon', 'Umbrella', 'Dharma', 'Hooli'],
       [3, 'Who plays the young queen in the first seasons of The Crown?', 'Claire Foy', 'Olivia Colman', 'Emma Corrin', 'Vanessa Kirby']],
     'Finales and Firsts': [
+      [4, 'Which show ended with a cut to black in 2007?', 'The Sopranos', 'Lost', 'The Wire', 'Deadwood'],
+      [4, 'Which show came first as a spin-off of Happy Days?', 'Laverne & Shirley', 'Mork & Mindy', 'Joanie Loves Chachi', 'Out of the Blue'],
+      [3, 'Which 1977 mini-series tells the story of Kunta Kinte?', 'Roots', 'Shogun', 'The Thorn Birds', 'North and South'],
+      [3, 'How did Newhart end?', 'It was all a dream', 'With a wedding', 'With a fire', 'Everybody moved away', 's'],
       [1, 'Which show ended with everyone in jail after a trial?', 'Seinfeld', 'Cheers', 'Frasier', 'Friends', 's'],
       [1, 'In which year did Saturday Night Live start?', '1975', '1968', '1982', '1990'],
       [2, 'Which show had the most watched final episode ever in the USA?', 'M*A*S*H', 'Friends', 'Cheers', 'Seinfeld'],
@@ -1879,6 +2543,9 @@ export const TOPICS = {
 
   satc: { name: 'Sex and the City', ch: 7, cats: {
     'The Four Friends': [
+      [4, 'Which of the four was a cheerleader and homecoming queen?', 'Charlotte', 'Carrie', 'Miranda', 'Samantha'],
+      [4, 'What is Miranda’s last name?', 'Hobbes', 'York', 'Jones', 'Archer'],
+      [3, 'What is the name of Miranda’s son?', 'Brady', 'Steve', 'Harry', 'Ethan'],
       [1, 'What is Carrie’s last name?', 'Bradshaw', 'Hobbes', 'York', 'Jones'],
       [1, 'Which of the four has red hair?', 'Miranda', 'Carrie', 'Samantha', 'Charlotte'],
       [2, 'What is Charlotte’s last name at the start?', 'York', 'Jones', 'Hobbes', 'Bradshaw'],
@@ -1886,6 +2553,9 @@ export const TOPICS = {
       [3, 'Which university did Miranda go to for law?', 'Harvard', 'Yale', 'Columbia', 'Stanford'],
       [3, 'Which college did Charlotte go to?', 'Smith', 'Vassar', 'Brown', 'Barnard']],
     'Work and Money': [
+      [4, 'What was Charlotte’s job in the first seasons?', 'Art dealer', 'Lawyer', 'Music teacher', 'Decorator'],
+      [4, 'How much did Carrie work out she had spent on shoes?', '$40,000', '$10,000', '$25,000', '$100,000'],
+      [3, 'What was the name of Samantha’s famous young actor client and boyfriend?', 'Smith Jerrod', 'Jack Berger', 'Trey MacDougal', 'Jared Smith'],
       [1, 'What is Carrie’s job?', 'Writing a column', 'Selling shoes', 'Taking photos', 'Running a gallery'],
       [1, 'What is Miranda’s job?', 'Lawyer', 'Doctor', 'Banker', 'Teacher'],
       [2, 'What is Samantha’s line of work?', 'Public relations', 'Real estate', 'Fashion design', 'Journalism'],
@@ -1893,6 +2563,9 @@ export const TOPICS = {
       [3, 'What is the name of Carrie’s newspaper?', 'The New York Star', 'The Daily Post', 'The City Paper', 'The Manhattan Times'],
       [3, 'Which magazine does Carrie start writing for in season 4?', 'Vogue', 'Elle', 'Cosmopolitan', 'Glamour']],
     'The Men': [
+      [4, 'What is the job of Carrie’s boyfriend Aidan?', 'Furniture maker', 'Painter', 'Jazz player', 'Chef'],
+      [4, 'What is the name of Aidan’s dog?', 'Pete', 'Scout', 'Max', 'Buddy'],
+      [3, 'What is the last name of Charlotte’s first husband, Trey?', 'MacDougal', 'Goldenblatt', 'McKinley', 'Preston'],
       [1, 'What does Carrie call the man she keeps going back to?', 'Mr. Big', 'Mr. Right', 'Mr. Wall Street', 'Mr. Smooth'],
       [1, 'What does Aidan make for a living?', 'Furniture', 'Movies', 'Wine', 'Jewelry'],
       [2, 'What is Steve’s job when Miranda meets him?', 'Bartender', 'Chef', 'Doorman', 'Cab driver'],
@@ -1900,6 +2573,9 @@ export const TOPICS = {
       [3, 'What is Mr. Big’s real first name?', 'John', 'James', 'Richard', 'Robert', 's'],
       [3, 'What does Aleksandr Petrovsky do?', 'He is an artist', 'He is a surgeon', 'He is a chef', 'He is a writer']],
     'Around New York': [
+      [4, 'Which hotel does Mr. Big and Carrie’s affair use first?', 'The Stanhope', 'The Plaza', 'The Carlyle', 'The Ritz'],
+      [4, 'What is the name of Charlotte’s prize dog?', 'Elizabeth Taylor', 'Audrey', 'Princess', 'Coco'],
+      [3, 'Which bakery did the show make famous for cupcakes?', 'Magnolia', 'Billy’s', 'Junior’s', 'Veniero’s'],
       [1, 'What treat do Carrie and Miranda eat outside a bakery?', 'Cupcakes', 'Bagels', 'Cannoli', 'Donuts'],
       [1, 'What sprays Carrie in the opening credits?', 'A bus going by', 'A fire hydrant', 'A street cleaner', 'A taxi'],
       [2, 'To which borough does Miranda move?', 'Brooklyn', 'Queens', 'The Bronx', 'Staten Island'],
@@ -1907,6 +2583,9 @@ export const TOPICS = {
       [3, 'What is the name of the bar Steve opens?', 'Scout', 'Central Perk', 'Paddy’s', 'MacLaren’s'],
       [3, 'On which side of Manhattan is Carrie’s apartment in the story?', 'Upper East Side', 'Upper West Side', 'SoHo', 'Chelsea']],
     'The Cast': [
+      [4, 'Who plays Stanford?', 'Willie Garson', 'Mario Cantone', 'David Eigenberg', 'Chris Noth'],
+      [4, 'Who plays Charlotte’s second husband, Harry?', 'Evan Handler', 'Mario Cantone', 'Ron Livingston', 'Kyle MacLachlan'],
+      [3, 'Who plays Steve?', 'David Eigenberg', 'Evan Handler', 'Willie Garson', 'Jason Lewis'],
       [1, 'Who plays Carrie?', 'Sarah Jessica Parker', 'Kim Cattrall', 'Kristin Davis', 'Cynthia Nixon'],
       [1, 'Who plays Samantha?', 'Kim Cattrall', 'Kristin Davis', 'Cynthia Nixon', 'Sharon Stone'],
       [2, 'Who plays Mr. Big?', 'Chris Noth', 'John Corbett', 'Ron Livingston', 'David Eigenberg'],
@@ -1914,6 +2593,9 @@ export const TOPICS = {
       [3, 'Which dancer plays Aleksandr Petrovsky?', 'Mikhail Baryshnikov', 'Rudolf Nureyev', 'Gene Kelly', 'Savion Glover'],
       [3, 'Which of the four ran for governor of New York in real life?', 'Cynthia Nixon', 'Kim Cattrall', 'Kristin Davis', 'Sarah Jessica Parker']],
     'Clothes and Shoes': [
+      [4, 'What color are the Manolo shoes of Carrie’s city hall wedding?', 'Blue', 'Silver', 'Red', 'White'],
+      [4, 'What does a mugger demand from Carrie, besides her bag?', 'Her Manolo Blahniks', 'Her necklace', 'Her coat', 'Her laptop'],
+      [3, 'Which designer made the wedding dress Carrie gets left in?', 'Vivienne Westwood', 'Vera Wang', 'Oscar de la Renta', 'Dior'],
       [1, 'What does Carrie spend most of her money on?', 'Shoes', 'Hats', 'Cars', 'Art'],
       [1, 'What does Carrie wear in the opening credits?', 'A tutu', 'A red gown', 'A yellow raincoat', 'A blue suit'],
       [2, 'Which shoe designer is Carrie’s favorite?', 'Manolo Blahnik', 'Stuart Weitzman', 'Kenneth Cole', 'Steve Madden'],
@@ -1921,6 +2603,9 @@ export const TOPICS = {
       [3, 'Who was the show’s costume designer?', 'Patricia Field', 'Edith Head', 'Vera Wang', 'Rachel Zoe'],
       [3, 'What happens to Carrie’s shoes at a friend’s party?', 'Someone takes them', 'A dog eats them', 'They get wet', 'She gives them away']],
     'Movies and the New Show': [
+      [4, 'What is the name of Carrie’s assistant in the first movie?', 'Louise', 'Grace', 'Anna', 'Chloe'],
+      [4, 'Who is the comedian and podcast host Miranda falls for?', 'Che Diaz', 'Seema Patel', 'Nya Wallace', 'Lisa Todd Wexley'],
+      [3, 'What does Mr. Big build for Carrie in the first movie?', 'A closet', 'A library', 'A garden', 'A boat'],
       [1, 'What is the follow-up show called?', 'And Just Like That...', 'Carrie On', 'Still in the City', 'The New York Years'],
       [1, 'In which year did the first movie come out?', '2008', '2001', '2005', '2012'],
       [2, 'Where do the four travel in the second movie?', 'Abu Dhabi', 'Paris', 'Cairo', 'Istanbul'],
@@ -1928,6 +2613,9 @@ export const TOPICS = {
       [3, 'Who is missing from most of the follow-up show?', 'Samantha', 'Miranda', 'Charlotte', 'Carrie'],
       [3, 'What had Mr. Big just used before he died?', 'An exercise bike', 'A swimming pool', 'A treadmill', 'A rowing machine', 's']],
     'Behind the Scenes': [
+      [4, 'Which comedian co-wrote He’s Just Not That Into You, after a line in the show?', 'Greg Behrendt', 'Ron Livingston', 'Louis C.K.', 'Mike Birbiglia'],
+      [4, 'How many episodes of the first show are there?', '94', '86', '120', '73'],
+      [3, 'Who was the main writer and boss of the show after the first seasons?', 'Michael Patrick King', 'Ryan Murphy', 'Chuck Lorre', 'Aaron Sorkin'],
       [1, 'Which channel showed Sex and the City?', 'HBO', 'NBC', 'Showtime', 'Fox'],
       [1, 'In which year did Sex and the City start?', '1998', '1994', '2001', '2004'],
       [2, 'How many seasons did the first show have?', '6', '4', '8', '10'],
@@ -1938,6 +2626,9 @@ export const TOPICS = {
 
   onlymurders: { name: 'Only Murders in the Building', ch: 15, cats: {
     'The Trio': [
+      [3, 'What is Oliver’s last name?', 'Putnam', 'Savage', 'Mora', 'Morris'],
+      [4, 'What is the name of Oliver’s son?', 'Will', 'Ben', 'Henry', 'Theo'],
+      [3, 'What was Mabel’s group of young detectives called?', 'The Hardy Boys', 'The Nancy Drews', 'The Arconia Four', 'The Goonies'],
       [1, 'What do Charles, Oliver and Mabel make together?', 'A podcast', 'A movie', 'A newspaper', 'A cookbook'],
       [1, 'What was Charles before he met the others?', 'A TV actor', 'A lawyer', 'A real detective', 'A magician'],
       [2, 'What was Oliver’s job before the podcast?', 'Theater director', 'Film critic', 'Talent agent', 'Dentist'],
@@ -1945,6 +2636,9 @@ export const TOPICS = {
       [3, 'What is Charles’s last name?', 'Savage', 'Brazzos', 'Sullivan', 'Stone'],
       [3, 'Which instrument does Charles play?', 'Concertina', 'Cello', 'Trumpet', 'Harp']],
     'The Arconia': [
+      [4, 'Whose apartment is Mabel fixing up in season 1?', 'Her aunt’s', 'Her mother’s', 'Her boss’s', 'Her cousin’s'],
+      [4, 'What is the last name of Uma, the grumpy neighbor?', 'Heller', 'Folger', 'Lin', 'Morris'],
+      [3, 'What is Howard’s last name?', 'Morris', 'Folger', 'Dimas', 'Savage'],
       [1, 'What is the name of the building?', 'The Arconia', 'The Dakota', 'The Ansonia', 'The Belvedere'],
       [1, 'In which city is the building?', 'New York', 'Chicago', 'Boston', 'San Francisco'],
       [2, 'What does Howard love most?', 'Cats', 'Trains', 'Opera', 'Plants'],
@@ -1952,6 +2646,9 @@ export const TOPICS = {
       [3, 'Which real building do they film as the outside?', 'The Belnord', 'The Dakota', 'The Plaza', 'The Chelsea'],
       [3, 'What is hidden in the walls of the Arconia?', 'Secret passages', 'Gold bars', 'A recording studio', 'A wine cellar']],
     'Who Plays Who?': [
+      [4, 'Who plays Theo Dimas?', 'James Caverly', 'Aaron Dominguez', 'Ryan Broussard', 'Jeremy Shamos'],
+      [4, 'Who plays Uma?', 'Jackie Hoffman', 'Jayne Houdyshell', 'Vanessa Aspillaga', 'Linda Emond'],
+      [3, 'Who plays Bunny?', 'Jayne Houdyshell', 'Jackie Hoffman', 'Shirley MacLaine', 'Andrea Martin'],
       [1, 'Who plays Charles?', 'Steve Martin', 'Martin Short', 'Chevy Chase', 'Bill Murray'],
       [1, 'Who plays Mabel?', 'Selena Gomez', 'Jenna Ortega', 'Demi Lovato', 'Ariana Grande'],
       [2, 'Who plays Oliver?', 'Martin Short', 'Steve Martin', 'Billy Crystal', 'Nathan Lane'],
@@ -1959,6 +2656,8 @@ export const TOPICS = {
       [3, 'Who plays Jan?', 'Amy Ryan', 'Laura Linney', 'Tina Fey', 'Jane Lynch'],
       [3, 'Who plays Howard?', 'Michael Cyril Creighton', 'Jackie Hoffman', 'Nathan Lane', 'James Caverly']],
     'Guest Stars': [
+      [4, 'Who plays Sazz?', 'Jane Lynch', 'Tina Fey', 'Molly Shannon', 'Kathryn Hahn'],
+      [3, 'Who plays Teddy Dimas, the deli king?', 'Nathan Lane', 'Alfred Molina', 'Tony Shalhoub', 'Stanley Tucci'],
       [1, 'Which superstar plays the actress Loretta?', 'Meryl Streep', 'Glenn Close', 'Helen Mirren', 'Diane Keaton'],
       [1, 'Which Ant-Man actor plays Ben Glenroy?', 'Paul Rudd', 'Michael Douglas', 'Michael Peña', 'Chris Evans'],
       [2, 'Which rock singer lives in the building in season 1?', 'Sting', 'Bono', 'Elton John', 'Phil Collins'],
@@ -1966,6 +2665,9 @@ export const TOPICS = {
       [3, 'Which comedian takes over the penthouse in season 2?', 'Amy Schumer', 'Sarah Silverman', 'Ali Wong', 'Tig Notaro'],
       [3, 'Who plays Charles in the movie version in season 4?', 'Eugene Levy', 'Zach Galifianakis', 'John Goodman', 'Ted Danson']],
     'Podcast and Showbiz': [
+      [4, 'What is the name of the Hollywood studio boss played by Molly Shannon?', 'Bev Melon', 'Cinda Canning', 'Donna DeMeo', 'Joy Payne'],
+      [4, 'What was the name of the play before it became a musical?', 'Death Rattle', 'The Last Breath', 'Dead Calm', 'A Cry in the Night'],
+      [3, 'What was Oliver’s most famous flop?', 'Splash! The Musical', 'Jaws on Ice', 'Cats 2', 'Titanic Live'],
       [1, 'What was the name of Charles’s old police show?', 'Brazzos', 'Kojak', 'Columbo', 'Matlock'],
       [1, 'What kind of show does Oliver put on in season 3?', 'A Broadway musical', 'An ice show', 'An opera', 'A circus'],
       [2, 'Who is Sazz Pataki?', 'Charles’s stunt double', 'Mabel’s aunt', 'Oliver’s agent', 'A police captain'],
@@ -1973,6 +2675,8 @@ export const TOPICS = {
       [3, 'What is Cinda’s hit podcast about Oklahoma called?', 'All Is Not OK in Oklahoma', 'Sooner or Later', 'Oh, Oklahoma', 'Gone in Tulsa'],
       [3, 'What does the tongue twister in the musical ask about?', 'The Pickwick Triplets', 'The Butler’s Boots', 'The Baker’s Dozen', 'The Nanny’s Niece']],
     'Food, Pets and Habits': [
+      [4, 'What food does Teddy Dimas, the podcast’s sponsor, sell?', 'Chicken wraps', 'Pizza', 'Bagels', 'Ice cream'],
+      [3, 'What is the name of Howard’s beloved cat that died?', 'Evelyn', 'Winnie', 'Mittens', 'Judy'],
       [1, 'What does Oliver like to eat most of all?', 'Dips', 'Pancakes', 'Hot dogs', 'Salad'],
       [1, 'What kind of pet is Mrs. Gambolini?', 'A parrot', 'A cat', 'A poodle', 'A turtle'],
       [2, 'What is the name of Oliver’s dog?', 'Winnie', 'Bella', 'Duke', 'Biscuit'],
@@ -1980,6 +2684,9 @@ export const TOPICS = {
       [3, 'What is the strange drink that turns up in season 2?', 'Gut Milk', 'Liver Juice', 'Bone Brew', 'Belly Water'],
       [3, 'What does Mabel like to do with yarn?', 'Knit', 'Crochet rugs', 'Weave baskets', 'Make puppets']],
     'The Victims': [
+      [4, 'What is the name of the girl who fell from the roof years before?', 'Zoe Cassidy', 'Jan Bellows', 'Poppy White', 'Lucy Savage'],
+      [4, 'What did Ben Glenroy eat on opening night before he first collapsed?', 'A cookie', 'A sandwich', 'A pear', 'Shrimp', 's'],
+      [3, 'Who is the first suspect known for his tie-dye hoodie?', 'Oscar', 'Theo', 'Howard', 'Marv', 's'],
       [1, 'Who is found dead in season 1?', 'Tim Kono', 'Ben Glenroy', 'Bunny Folger', 'Lester', 's'],
       [1, 'Who dies on opening night?', 'Ben Glenroy', 'Tim Kono', 'Sazz Pataki', 'Bunny Folger', 's'],
       [2, 'Who is found dead in Mabel’s apartment?', 'Bunny Folger', 'Cinda Canning', 'Jan', 'Ursula', 's'],
@@ -1987,6 +2694,11 @@ export const TOPICS = {
       [3, 'Where is Lester found?', 'In the fountain', 'In the elevator', 'On the roof', 'In the basement', 's'],
       [3, 'Who is found dead at the very end of season 5?', 'Cinda Canning', 'Howard', 'Detective Williams', 'Uma', 's']],
     'The Killers': [
+      [4, 'Who was with Zoe when she fell from the roof?', 'Theo Dimas', 'Tim Kono', 'Oscar', 'Howard', 's'],
+      [4, 'What is the job of the person who pushed Ben down the elevator shaft?', 'Producer', 'Actor', 'Doorman', 'Director', 's'],
+      [4, 'Who do the three accuse first on their podcast, before they know better?', 'Sting', 'Teddy Dimas', 'Jan', 'Bunny'],
+      [3, 'What did Jan use to get rid of people?', 'Poison', 'A bow', 'A rope', 'A statue', 's'],
+      [3, 'What is Poppy’s real name?', 'Becky Butler', 'Rose Cooper', 'Alice Banks', 'Kreps', 's'],
       [1, 'Who did it in season 1?', 'Jan', 'Sting', 'Teddy', 'Howard', 's'],
       [1, 'What does Jan play in the orchestra?', 'Bassoon', 'Violin', 'Flute', 'Drums'],
       [2, 'Who did it in season 2?', 'Poppy', 'Cinda', 'Alice', 'Nina', 's'],
@@ -1994,6 +2706,9 @@ export const TOPICS = {
       [3, 'Who did it in season 4?', 'The writer, Marshall', 'The Brothers Sisters', 'Bev Melon', 'Vince Fish', 's'],
       [3, 'What is the job of the killer in season 5?', 'Mayor', 'Judge', 'Priest', 'Chef', 's']],
     'Behind the Scenes': [
+      [4, 'Who made the show together with Steve Martin?', 'John Hoffman', 'Dan Fogelman', 'Mike Schur', 'Tina Fey'],
+      [4, 'Which Hairspray songwriter helped write the songs in season 3?', 'Marc Shaiman', 'Alan Menken', 'Randy Newman', 'Elton John'],
+      [3, 'On which side of Manhattan is the real building they film?', 'Upper West Side', 'Upper East Side', 'Chelsea', 'Harlem'],
       [1, 'Where can you stream the show in the USA?', 'Hulu', 'Netflix', 'Peacock', 'Max'],
       [1, 'In which year did Only Murders start?', '2021', '2018', '2023', '2016'],
       [2, 'Which city does the trio visit in season 6?', 'London', 'Paris', 'Rome', 'Dublin'],
@@ -2004,6 +2719,10 @@ export const TOPICS = {
 
   hobbit: { name: 'The Hobbit', ch: 24, cats: {
     'Bilbo': [
+      [3, 'What is the name of Bilbo’s home?', 'Bag End', 'Brandy Hall', 'Crickhollow', 'Buckland'],
+      [4, 'What is the name of Bilbo’s father?', 'Bungo', 'Drogo', 'Hamfast', 'Balbo'],
+      [3, 'What is the title of Bilbo’s own book?', 'There and Back Again', 'The Red Dragon', 'A Long Walk', 'My Journey East'],
+      [3, 'What does Bilbo forget at home on the first morning?', 'His handkerchief', 'His pipe', 'His map', 'His walking stick'],
       [1, 'What is Bilbo’s last name?', 'Baggins', 'Took', 'Gamgee', 'Brandybuck'],
       [1, 'What do hobbits almost never wear?', 'Shoes', 'Hats', 'Coats', 'Belts'],
       [2, 'What job do the dwarves hire Bilbo for?', 'Burglar', 'Cook', 'Scribe', 'Guide'],
@@ -2011,6 +2730,9 @@ export const TOPICS = {
       [3, 'Who was Bilbo’s mother?', 'Belladonna Took', 'Lobelia Sackville', 'Primula Brandybuck', 'Rosie Cotton'],
       [3, 'What is happening at Bilbo’s home when he comes back?', 'His things are being sold', 'A surprise party', 'A wedding', 'A fire']],
     'The Dwarves': [
+      [4, 'Who was the first dwarf to knock on Bilbo’s door?', 'Dwalin', 'Balin', 'Thorin', 'Kili'],
+      [4, 'What color is Dwalin’s beard in the book?', 'Blue', 'Red', 'Yellow', 'White'],
+      [3, 'Who was Thorin’s grandfather?', 'Thror', 'Thrain', 'Durin', 'Dain'],
       [1, 'How many dwarves go on the journey?', '13', '7', '9', '12'],
       [1, 'Who is the leader of the dwarves?', 'Thorin', 'Balin', 'Gloin', 'Bombur'],
       [2, 'Which dwarf is the heaviest?', 'Bombur', 'Ori', 'Kili', 'Dwalin'],
@@ -2018,6 +2740,10 @@ export const TOPICS = {
       [3, 'Which dwarf is the father of Gimli?', 'Gloin', 'Balin', 'Dwalin', 'Thorin'],
       [3, 'What is Thorin also called?', 'Oakenshield', 'Ironfoot', 'Stonehelm', 'Goldbeard']],
     'Smaug': [
+      [4, 'What is Lake-town also called in the book?', 'Esgaroth', 'Erebor', 'Dorwinion', 'Gondolin'],
+      [4, 'What does Bilbo steal from Smaug on his first visit?', 'A cup', 'A crown', 'A sword', 'A ring'],
+      [3, 'What does Bilbo call himself when he talks to Smaug?', 'Barrel-rider', 'Ring-thief', 'Dwarf-friend', 'Cave-walker'],
+      [3, 'What does Bard shoot at the dragon?', 'The Black Arrow', 'The Red Arrow', 'The King’s Dart', 'The Long Bolt', 's'],
       [1, 'What is Smaug?', 'A dragon', 'A troll', 'A giant spider', 'A wizard'],
       [1, 'What does Smaug sleep on?', 'A pile of treasure', 'A bed of ice', 'A nest of bones', 'A cloud'],
       [2, 'Who kills Smaug?', 'Bard', 'Bilbo', 'Thorin', 'Gandalf', 's'],
@@ -2025,6 +2751,9 @@ export const TOPICS = {
       [3, 'What tells the archer where Smaug’s weak spot is?', 'A thrush', 'A raven', 'A mouse', 'A squirrel'],
       [3, 'Where is the gap in Smaug’s armor?', 'On his left chest', 'On his tail', 'Behind his ear', 'Under his wing']],
     'Places': [
+      [4, 'Which river carries the dwarves’ barrels to Lake-town?', 'The Forest River', 'The Anduin', 'The Bruinen', 'The Isen'],
+      [4, 'What is the dark fortress in Mirkwood called?', 'Dol Guldur', 'Barad-dûr', 'Minas Morgul', 'Carn Dûm'],
+      [3, 'Which ruined town lies at the foot of the mountain?', 'Dale', 'Bree', 'Esgaroth', 'Osgiliath'],
       [1, 'What is the name of Smaug’s mountain?', 'The Lonely Mountain', 'Mount Doom', 'The Misty Mountain', 'Weathertop'],
       [1, 'Which wizard goes on the journey?', 'Gandalf', 'Saruman', 'Merlin', 'Dumbledore'],
       [2, 'Which dark forest do they have to cross?', 'Mirkwood', 'Fangorn', 'Lothlorien', 'The Old Forest'],
@@ -2032,6 +2761,10 @@ export const TOPICS = {
       [3, 'What is the dwarf name for the Lonely Mountain?', 'Erebor', 'Moria', 'Minas Tirith', 'Orthanc'],
       [3, 'Who is the lord of Rivendell?', 'Elrond', 'Thranduil', 'Celeborn', 'Legolas']],
     'Creatures': [
+      [4, 'Which goblin leads the army at the Battle of Five Armies in the book?', 'Bolg', 'Golfimbul', 'Grishnákh', 'Uglúk'],
+      [3, 'What is the name of the man who can turn into a bear?', 'Beorn', 'Radagast', 'Bard', 'Bolg'],
+      [4, 'What is the name of the raven chief who talks to Thorin?', 'Roäc', 'Carc', 'Gwaihir', 'Landroval'],
+      [3, 'What are the names of the three trolls: Tom, Bert and...?', 'William', 'Walter', 'Wilfred', 'Warren'],
       [1, 'What do the three trolls turn into at sunrise?', 'Stone', 'Dust', 'Trees', 'Smoke'],
       [1, 'What attacks the dwarves in Mirkwood?', 'Giant spiders', 'Wolves', 'Bats', 'Snakes'],
       [2, 'Into what animal can Beorn change?', 'A bear', 'A wolf', 'An eagle', 'A horse'],
@@ -2039,6 +2772,9 @@ export const TOPICS = {
       [3, 'Which one of these is a troll in the book?', 'Bert', 'Bolg', 'Burzum', 'Bruno'],
       [3, 'What are the evil wolves called?', 'Wargs', 'Wights', 'Balrogs', 'Nazgûl']],
     'Riddles and Rings': [
+      [4, '"It cannot be seen, cannot be felt." What is it?', 'Dark', 'Air', 'Time', 'Wind'],
+      [4, '"Alive without breath, as cold as death." What is it?', 'A fish', 'Ice', 'A snake', 'The moon'],
+      [3, '"Voiceless it cries, wingless flutters." What is it?', 'Wind', 'A ghost', 'Fire', 'A shadow'],
       [1, 'Who plays the riddle game with Bilbo?', 'Gollum', 'Smaug', 'Gandalf', 'Elrond'],
       [1, 'What does the ring do when Bilbo puts it on?', 'Makes him invisible', 'Makes him fly', 'Makes him grow', 'Turns him to gold'],
       [2, 'What is Bilbo’s last question to Gollum?', 'What is in his pocket?', 'What is his name?', 'Where is the exit?', 'What time is it?'],
@@ -2046,6 +2782,9 @@ export const TOPICS = {
       [3, '"This thing all things devours." What is it?', 'Time', 'Fire', 'The sea', 'Hunger'],
       [3, '"A box without hinges, key or lid." What is it?', 'An egg', 'A nut', 'A grave', 'A book']],
     'Swords and Treasure': [
+      [4, 'What is the coat of mail Thorin gives Bilbo made of?', 'Mithril', 'Gold', 'Iron', 'Dragon scale'],
+      [4, 'What do the goblins call Gandalf’s sword?', 'Beater', 'Biter', 'Breaker', 'Burner'],
+      [3, 'What is the name of Thorin’s sword?', 'Orcrist', 'Glamdring', 'Sting', 'Narsil'],
       [1, 'What is the name of Bilbo’s small sword?', 'Sting', 'Needle', 'Excalibur', 'Thorn'],
       [1, 'What does Bilbo’s sword do when goblins are near?', 'It glows blue', 'It sings', 'It gets hot', 'It shakes'],
       [2, 'What is the jewel Thorin wants most?', 'The Arkenstone', 'The Silmaril', 'The Evenstar', 'The Palantir'],
@@ -2053,6 +2792,8 @@ export const TOPICS = {
       [3, 'What is the name of Gandalf’s sword?', 'Glamdring', 'Orcrist', 'Andúril', 'Herugrim'],
       [3, 'Where did they find the famous swords?', 'In the trolls’ cave', 'In Rivendell', 'In a river', 'In Bag End']],
     'Movies and the Book': [
+      [4, 'Who plays Thorin?', 'Richard Armitage', 'Luke Evans', 'Lee Pace', 'Aidan Turner'],
+      [3, 'Who directed the three Hobbit movies?', 'Peter Jackson', 'Guillermo del Toro', 'Sam Raimi', 'Andrew Adamson'],
       [1, 'Who wrote The Hobbit?', 'J. R. R. Tolkien', 'C. S. Lewis', 'T. H. White', 'Terry Pratchett'],
       [1, 'Who plays young Bilbo in the movies?', 'Martin Freeman', 'Elijah Wood', 'Sean Astin', 'James McAvoy'],
       [2, 'In which year did the book come out?', '1937', '1925', '1954', '1961'],
@@ -2063,6 +2804,9 @@ export const TOPICS = {
 
   science: { name: 'Science', ch: 52, cats: {
     'The Human Body': [
+      [4, 'What is the longest muscle in the body?', 'The sartorius', 'The biceps', 'The deltoid', 'The soleus'],
+      [4, 'What small flap keeps food out of your windpipe?', 'The epiglottis', 'The uvula', 'The larynx', 'The tonsil'],
+      [3, 'How many bones does an adult have?', '206', '186', '232', '254'],
       [1, 'Which organ pumps your blood?', 'The heart', 'The liver', 'The lungs', 'The kidneys'],
       [1, 'What do your lungs take out of the air?', 'Oxygen', 'Helium', 'Nitrogen', 'Hydrogen'],
       [2, 'What is the largest organ of the body?', 'The skin', 'The liver', 'The brain', 'The stomach'],
@@ -2070,6 +2814,9 @@ export const TOPICS = {
       [3, 'Where in the body is the smallest bone?', 'In the ear', 'In the nose', 'In the little toe', 'In the wrist'],
       [3, 'Which organ makes insulin?', 'The pancreas', 'The liver', 'The spleen', 'The kidneys']],
     'Space': [
+      [4, 'Which was the first dwarf planet found, in 1801?', 'Ceres', 'Eris', 'Pluto', 'Makemake'],
+      [4, 'Which is the largest moon in our solar system?', 'Ganymede', 'Titan', 'Callisto', 'Europa'],
+      [3, 'Which planet spins on its side?', 'Uranus', 'Neptune', 'Saturn', 'Venus'],
       [1, 'Which planet is the biggest?', 'Jupiter', 'Saturn', 'Neptune', 'Earth'],
       [1, 'Which planet is called the Red Planet?', 'Mars', 'Venus', 'Mercury', 'Jupiter'],
       [2, 'Which planet is closest to the sun?', 'Mercury', 'Venus', 'Mars', 'Earth'],
@@ -2077,6 +2824,9 @@ export const TOPICS = {
       [3, 'Which planet is the hottest?', 'Venus', 'Mercury', 'Mars', 'Jupiter'],
       [3, 'What is the nearest big galaxy to ours called?', 'Andromeda', 'Orion', 'The Whirlpool', 'Cassiopeia']],
     'Chemistry': [
+      [4, 'What is the most common metal in the Earth’s crust?', 'Aluminum', 'Iron', 'Copper', 'Calcium'],
+      [4, 'Which element has the symbol W?', 'Tungsten', 'Zirconium', 'Vanadium', 'Xenon'],
+      [3, 'What is the chemical symbol for iron?', 'Fe', 'Ir', 'In', 'Io'],
       [1, 'What is H2O?', 'Water', 'Salt', 'Sugar', 'Air'],
       [1, 'Which gas makes balloons float?', 'Helium', 'Oxygen', 'Neon', 'Chlorine'],
       [2, 'What is the chemical symbol for gold?', 'Au', 'Ag', 'Go', 'Gd'],
@@ -2084,6 +2834,10 @@ export const TOPICS = {
       [3, 'Which metal is liquid at room temperature?', 'Mercury', 'Tin', 'Lead', 'Silver'],
       [3, 'What is the first element in the periodic table?', 'Hydrogen', 'Helium', 'Oxygen', 'Carbon']],
     'Weather and Earth': [
+      [4, 'Which effect makes big storms spin?', 'Coriolis', 'Doppler', 'Venturi', 'Casimir'],
+      [4, 'What is the line between the Earth’s crust and mantle called?', 'The Moho', 'The Kuiper', 'The Karman', 'The Benioff'],
+      [3, 'What was the one big continent of long ago called?', 'Pangaea', 'Atlantis', 'Laurentia', 'Eurasia'],
+      [3, 'What is the thin, feathery kind of high cloud called?', 'Cirrus', 'Cumulus', 'Stratus', 'Nimbus'],
       [1, 'What do we call a scientist who studies weather?', 'A meteorologist', 'An astronomer', 'A geologist', 'A botanist'],
       [1, 'What is hot melted rock called when it comes out of a volcano?', 'Lava', 'Magma', 'Ash', 'Granite'],
       [2, 'What do we call the layer of gas that blocks most UV light?', 'The ozone layer', 'The crust', 'The jet stream', 'The core'],
@@ -2091,6 +2845,9 @@ export const TOPICS = {
       [3, 'Which gas makes up most of the air?', 'Nitrogen', 'Oxygen', 'Carbon dioxide', 'Argon'],
       [3, 'What is the hardest natural material on Earth?', 'Diamond', 'Steel', 'Quartz', 'Granite']],
     'Famous Scientists': [
+      [4, 'Who found penicillin by accident in 1928?', 'Alexander Fleming', 'Louis Pasteur', 'Robert Koch', 'Edward Jenner'],
+      [4, 'Who took the X-ray picture that helped find the shape of DNA?', 'Rosalind Franklin', 'Marie Curie', 'Lise Meitner', 'Barbara McClintock'],
+      [3, 'Who put the elements into the periodic table?', 'Dmitri Mendeleev', 'Antoine Lavoisier', 'John Dalton', 'Robert Boyle'],
       [1, 'Who came up with E = mc²?', 'Albert Einstein', 'Isaac Newton', 'Thomas Edison', 'Charles Darwin'],
       [1, 'Which scientist is linked to a falling apple?', 'Isaac Newton', 'Galileo', 'Nikola Tesla', 'Louis Pasteur'],
       [2, 'Who won Nobel Prizes in both physics and chemistry?', 'Marie Curie', 'Albert Einstein', 'Niels Bohr', 'Rosalind Franklin'],
@@ -2098,6 +2855,9 @@ export const TOPICS = {
       [3, 'Who wrote A Brief History of Time?', 'Stephen Hawking', 'Carl Sagan', 'Neil deGrasse Tyson', 'Brian Greene'],
       [3, 'Which scientist lived with chimpanzees in Tanzania?', 'Jane Goodall', 'Dian Fossey', 'Rachel Carson', 'Mary Leakey']],
     'Plants': [
+      [4, 'What is the study of fungi called?', 'Mycology', 'Botany', 'Phycology', 'Ecology'],
+      [4, 'What part of a flower makes the pollen?', 'The stamen', 'The sepal', 'The pistil', 'The ovary'],
+      [3, 'Which tube in a plant carries water up from the roots?', 'Xylem', 'Phloem', 'Stamen', 'Pistil'],
       [1, 'What do plants take in from the air to make food?', 'Carbon dioxide', 'Oxygen', 'Helium', 'Smoke'],
       [1, 'What is the green stuff in leaves called?', 'Chlorophyll', 'Chlorine', 'Collagen', 'Keratin'],
       [2, 'What is the process plants use to turn light into food?', 'Photosynthesis', 'Evaporation', 'Digestion', 'Fermentation'],
@@ -2105,6 +2865,10 @@ export const TOPICS = {
       [3, 'Which is the fastest-growing plant?', 'Bamboo', 'Ivy', 'Sunflower', 'Corn'],
       [3, 'What is the tallest kind of tree?', 'Coast redwood', 'Giant sequoia', 'Douglas fir', 'Oak']],
     'Gadgets and Energy': [
+      [4, 'What is the unit of electrical resistance?', 'Ohm', 'Volt', 'Ampere', 'Farad'],
+      [3, 'Which scale measures how hard minerals are?', 'Mohs', 'Richter', 'Kelvin', 'Beaufort'],
+      [4, 'Who sent the first wireless signal across the Atlantic?', 'Guglielmo Marconi', 'Nikola Tesla', 'Alexander Bell', 'Heinrich Hertz'],
+      [3, 'What do you call a tool that measures air pressure?', 'A barometer', 'A hygrometer', 'An anemometer', 'An altimeter'],
       [1, 'What do solar panels turn into electricity?', 'Sunlight', 'Wind', 'Rain', 'Heat from the ground'],
       [1, 'What tool do you use to look at tiny things?', 'A microscope', 'A telescope', 'A periscope', 'A compass'],
       [2, 'What does a thermometer measure?', 'Temperature', 'Pressure', 'Weight', 'Speed'],
@@ -2112,6 +2876,11 @@ export const TOPICS = {
       [3, 'What unit do we use to measure electrical power?', 'Watt', 'Newton', 'Hertz', 'Pascal'],
       [3, 'What does DNA stand for?', 'Deoxyribonucleic acid', 'Dinitrogen acid', 'Dynamic neural agent', 'Dual nucleus atom']],
     'True Oddities': [
+      [4, 'What color is an octopus’s blood?', 'Blue', 'Red', 'Green', 'Clear'],
+      [4, 'Which metal melts in your hand?', 'Gallium', 'Tin', 'Zinc', 'Lead'],
+      [3, 'What is the fear of heights called?', 'Acrophobia', 'Agoraphobia', 'Arachnophobia', 'Aerophobia'],
+      [3, 'What does a light-year measure?', 'Distance', 'Time', 'Brightness', 'Speed'],
+      [3, 'At what temperature are Fahrenheit and Celsius the same?', '-40', '0', '-100', '32'],
       [1, 'Which travels faster?', 'Light', 'Sound', 'A bullet', 'A jet plane'],
       [1, 'At what temperature does water freeze?', '32°F', '0°F', '50°F', '100°F'],
       [2, 'On which planet is a day longer than a year?', 'Venus', 'Mars', 'Saturn', 'Uranus'],
@@ -2122,6 +2891,11 @@ export const TOPICS = {
 
   animals: { name: 'Animals', ch: 56, cats: {
     'Dogs': [
+      [4, 'Which big dog is named after a monastery pass in the Alps?', 'Saint Bernard', 'Leonberger', 'Newfoundland', 'Great Pyrenees'],
+      [4, 'What was the name of the first dog to circle the Earth?', 'Laika', 'Belka', 'Strelka', 'Balto'],
+      [3, 'Which breed is also called the African lion dog?', 'Rhodesian Ridgeback', 'Basenji', 'Boerboel', 'Saluki'],
+      [3, 'Which country does the Shiba Inu come from?', 'Japan', 'China', 'Korea', 'Mongolia'],
+      [3, 'Which breed is the tallest?', 'Irish Wolfhound', 'Saint Bernard', 'Rottweiler', 'Akita'],
       [1, 'Which breed has black spots on white fur?', 'Dalmatian', 'Boxer', 'Beagle', 'Greyhound'],
       [1, 'What is a baby dog called?', 'A puppy', 'A kitten', 'A cub', 'A kid'],
       [2, 'Which is the smallest dog breed?', 'Chihuahua', 'Pug', 'Dachshund', 'Yorkshire Terrier'],
@@ -2129,6 +2903,9 @@ export const TOPICS = {
       [3, 'Which dog breed is known for a blue-black tongue?', 'Chow Chow', 'Akita', 'Boxer', 'Saint Bernard'],
       [3, 'Which breed is called the dog that does not bark?', 'Basenji', 'Beagle', 'Terrier', 'Schnauzer']],
     'Cats, Big and Small': [
+      [4, 'Which house cat breed comes from an island and has no tail?', 'Manx', 'Sphynx', 'Ragdoll', 'Birman'],
+      [4, 'Which cat’s spots are rings with dots inside?', 'Jaguar', 'Leopard', 'Cheetah', 'Serval'],
+      [3, 'Which wild cat has long black tufts on its ears?', 'Lynx', 'Ocelot', 'Jaguar', 'Cougar'],
       [1, 'Which big cat has stripes?', 'Tiger', 'Lion', 'Leopard', 'Cheetah'],
       [1, 'What is a group of lions called?', 'A pride', 'A pack', 'A herd', 'A school'],
       [2, 'Which is the biggest cat in the world?', 'Tiger', 'Lion', 'Jaguar', 'Cougar'],
@@ -2136,6 +2913,9 @@ export const TOPICS = {
       [3, 'Which big cat cannot roar?', 'Cheetah', 'Lion', 'Tiger', 'Leopard'],
       [3, 'What is another name for a cougar?', 'Puma', 'Lynx', 'Ocelot', 'Bobcat']],
     'Under the Sea': [
+      [4, 'What kind of animal is a sea cucumber related to?', 'The starfish', 'The jellyfish', 'The crab', 'The snail'],
+      [4, 'Which sea animal can live the longest, over 200 years?', 'The Greenland shark', 'The sea turtle', 'The dolphin', 'The tuna'],
+      [3, 'What is a group of whales called?', 'A pod', 'A herd', 'A fleet', 'A bale'],
       [1, 'How many arms does an octopus have?', '8', '6', '10', '12'],
       [1, 'What is the largest animal that has ever lived?', 'The blue whale', 'The elephant', 'The great white shark', 'T. rex'],
       [2, 'Which fish gives birth through the father?', 'The seahorse', 'The salmon', 'The clownfish', 'The eel'],
@@ -2143,6 +2923,9 @@ export const TOPICS = {
       [3, 'What is the biggest fish in the sea?', 'The whale shark', 'The great white shark', 'The marlin', 'The manta ray'],
       [3, 'Which animal has a long tusk that is really a tooth?', 'The narwhal', 'The swordfish', 'The sea lion', 'The beluga']],
     'Birds': [
+      [4, 'What is a group of ravens called?', 'An unkindness', 'A parliament', 'A gaggle', 'A charm'],
+      [4, 'Which bird has the widest wings of all?', 'The wandering albatross', 'The Andean condor', 'The bald eagle', 'The pelican'],
+      [3, 'Which bird flies from the Arctic to Antarctica every year?', 'The Arctic tern', 'The albatross', 'The snow goose', 'The swift'],
       [1, 'Which bird is the largest in the world?', 'The ostrich', 'The emu', 'The condor', 'The pelican'],
       [1, 'Which bird can copy what people say?', 'A parrot', 'A duck', 'A penguin', 'A turkey'],
       [2, 'Which bird can fly backward?', 'The hummingbird', 'The owl', 'The swallow', 'The crow'],
@@ -2150,6 +2933,9 @@ export const TOPICS = {
       [3, 'Which bird is the fastest when it dives?', 'The peregrine falcon', 'The bald eagle', 'The swift', 'The osprey'],
       [3, 'What is a group of crows called?', 'A murder', 'A choir', 'A gang', 'A court']],
     'Bugs and Creepy Things': [
+      [4, 'What is the study of spiders called?', 'Arachnology', 'Entomology', 'Acarology', 'Herpetology'],
+      [4, 'What do you call an animal like a crab or a lobster?', 'A crustacean', 'An arachnid', 'A mollusk', 'An annelid'],
+      [3, 'What do you call a scientist who studies insects?', 'An entomologist', 'An etymologist', 'An ornithologist', 'A herpetologist'],
       [1, 'How many legs does a spider have?', '8', '6', '10', '12'],
       [1, 'What does a caterpillar turn into?', 'A butterfly', 'A beetle', 'A worm', 'A spider'],
       [2, 'Which insect lights up at night?', 'A firefly', 'A moth', 'A cricket', 'A ladybug'],
@@ -2157,6 +2943,10 @@ export const TOPICS = {
       [3, 'How many legs do insects have?', '6', '8', '4', '10'],
       [3, 'Which animal kills the most people each year?', 'The mosquito', 'The shark', 'The snake', 'The lion']],
     'Baby Names and Groups': [
+      [4, 'What is a baby eel called?', 'An elver', 'A fry', 'A spat', 'A smolt'],
+      [4, 'What is a group of rhinos called?', 'A crash', 'A charge', 'A tower', 'A bloat'],
+      [3, 'What is a baby platypus often called?', 'A puggle', 'A joey', 'A billet', 'A poult'],
+      [3, 'What is a group of flamingos called?', 'A flamboyance', 'A parade', 'A blush', 'A carnival'],
       [1, 'What is a baby cow called?', 'A calf', 'A foal', 'A lamb', 'A kid'],
       [1, 'What is a baby kangaroo called?', 'A joey', 'A pup', 'A cub', 'A hopper'],
       [2, 'What is a baby goat called?', 'A kid', 'A lamb', 'A calf', 'A fawn'],
@@ -2164,6 +2954,10 @@ export const TOPICS = {
       [3, 'What is a group of owls called?', 'A parliament', 'A senate', 'A hoot', 'A council'],
       [3, 'What is a baby swan called?', 'A cygnet', 'A gosling', 'A chick', 'A swanling']],
     'Around the World': [
+      [4, 'On which islands do marine iguanas live?', 'The Galápagos', 'The Canaries', 'The Azores', 'The Seychelles'],
+      [4, 'What is the wild horse of Mongolia called?', 'Przewalski’s horse', 'The mustang', 'The brumby', 'The tarpan'],
+      [3, 'What kind of animal is a Tasmanian devil?', 'A marsupial', 'A rodent', 'A dog', 'A weasel'],
+      [3, 'Which bear lives in the mountains of South America?', 'The spectacled bear', 'The sloth bear', 'The sun bear', 'The brown bear'],
       [1, 'In which country do wild koalas live?', 'Australia', 'South Africa', 'Brazil', 'India'],
       [1, 'What do giant pandas eat almost all day?', 'Bamboo', 'Fish', 'Ants', 'Bananas'],
       [2, 'Where do wild penguins live?', 'Mostly in the south', 'At the North Pole', 'In Canada', 'In Russia'],
@@ -2171,6 +2965,9 @@ export const TOPICS = {
       [3, 'Which American animal plays dead when it is scared?', 'The opossum', 'The raccoon', 'The skunk', 'The armadillo'],
       [3, 'Where do Komodo dragons come from?', 'Indonesia', 'Mexico', 'Egypt', 'Peru']],
     'Record Breakers': [
+      [4, 'Which animal sleeps the least, about two hours a day?', 'The wild elephant', 'The bat', 'The koala', 'The lion'],
+      [4, 'Which is the shortest mammal in the world?', 'The bumblebee bat', 'The harvest mouse', 'The pygmy marmoset', 'The sugar glider'],
+      [3, 'Which animal has the strongest bite measured of all living animals?', 'The saltwater crocodile', 'The lion', 'The hippo', 'The hyena'],
       [1, 'What is the fastest land animal?', 'The cheetah', 'The lion', 'The horse', 'The ostrich'],
       [1, 'What is the tallest animal?', 'The giraffe', 'The elephant', 'The camel', 'The moose'],
       [2, 'Which is the only mammal that can truly fly?', 'The bat', 'The flying squirrel', 'The sugar glider', 'The platypus'],
@@ -2181,6 +2978,10 @@ export const TOPICS = {
 
   food: { name: 'Food', ch: 60, cats: {
     'Fast Food': [
+      [4, 'In which state did Wendy’s start?', 'Ohio', 'Indiana', 'Michigan', 'Georgia'],
+      [4, 'What was Subway first called?', 'Pete’s Super Submarines', 'Sub City', 'Hero House', 'Fred’s Footlongs'],
+      [3, 'What was the first name of the man behind KFC, Colonel Sanders?', 'Harland', 'Howard', 'Herbert', 'Harrison'],
+      [3, 'In which city did Burger King start?', 'Jacksonville, Florida', 'Dallas, Texas', 'Columbus, Ohio', 'Akron, Ohio'],
       [1, 'What is usually on a BLT, besides bread?', 'Bacon, lettuce, tomato', 'Beef, lemon, tuna', 'Brie, leek, turkey', 'Beans, lettuce, tofu'],
       [1, 'Which burger chain sells the Big Mac?', 'McDonald’s', 'Burger King', 'Wendy’s', 'In-N-Out'],
       [2, 'Which chain is known for square burgers?', 'Wendy’s', 'Burger King', 'Sonic', 'Five Guys'],
@@ -2188,6 +2989,10 @@ export const TOPICS = {
       [3, 'In which state did McDonald’s begin?', 'California', 'Illinois', 'Ohio', 'Texas'],
       [3, 'How many herbs and spices are in KFC’s famous recipe?', '11', '7', '15', '23']],
     'Around the World': [
+      [4, 'Which country does the soup pho come from?', 'Vietnam', 'Thailand', 'Korea', 'Laos'],
+      [3, 'Which country is the home of the dish poutine?', 'Canada', 'France', 'Belgium', 'Switzerland'],
+      [4, 'What is the main thing in a Japanese miso soup’s stock, dashi?', 'Dried fish and seaweed', 'Chicken bones', 'Beef', 'Mushrooms and wine'],
+      [3, 'Which country does paella come from?', 'Spain', 'Portugal', 'Mexico', 'Italy'],
       [1, 'Which country does sushi come from?', 'Japan', 'China', 'Thailand', 'Korea'],
       [1, 'Which country does pizza come from?', 'Italy', 'France', 'Spain', 'Greece'],
       [2, 'What is kimchi mostly made of?', 'Cabbage', 'Rice', 'Fish', 'Potatoes'],
@@ -2195,6 +3000,9 @@ export const TOPICS = {
       [3, 'In which city was the croissant’s ancestor baked?', 'Vienna', 'Brussels', 'Rome', 'Geneva'],
       [3, 'What is the meat in a classic Greek moussaka?', 'Lamb', 'Pork', 'Chicken', 'Duck']],
     'Sweets': [
+      [4, 'Which dessert is named after a Russian ballerina?', 'Pavlova', 'Charlotte', 'Blini', 'Madeleine'],
+      [4, 'Which Austrian chocolate cake has apricot jam?', 'Sachertorte', 'Linzer torte', 'Strudel', 'Black Forest cake'],
+      [3, 'What Italian dessert’s name means "pick me up"?', 'Tiramisu', 'Panna cotta', 'Gelato', 'Cannoli'],
       [1, 'What are the two outside parts of an Oreo?', 'Cookies', 'Crackers', 'Wafers', 'Brownies'],
       [1, 'What is chocolate made from?', 'Cocoa beans', 'Coffee beans', 'Vanilla pods', 'Figs'],
       [2, 'What gives red velvet cake its flavor, besides the red?', 'Cocoa', 'Cherry', 'Beet', 'Cinnamon'],
@@ -2202,6 +3010,8 @@ export const TOPICS = {
       [3, 'What is a French macaron made with instead of flour?', 'Ground almonds', 'Oats', 'Cornstarch', 'Rice'],
       [3, 'Which spice is the most expensive by weight?', 'Saffron', 'Vanilla', 'Cardamom', 'Cinnamon']],
     'Drinks': [
+      [4, 'Which soda once had real lithium in it?', '7Up', 'Pepsi', 'Sprite', 'Dr Pepper'],
+      [3, 'What is the main liquor in a Negroni?', 'Gin', 'Vodka', 'Rum', 'Bourbon'],
       [1, 'What is the main fruit in lemonade?', 'Lemon', 'Lime', 'Orange', 'Grapefruit'],
       [1, 'What kind of beans do you need for espresso?', 'Coffee beans', 'Cocoa beans', 'Soybeans', 'Black beans'],
       [2, 'What is the main liquor in a margarita?', 'Tequila', 'Rum', 'Vodka', 'Gin'],
@@ -2209,6 +3019,9 @@ export const TOPICS = {
       [3, 'Which state is Coca-Cola from?', 'Georgia', 'Texas', 'New York', 'Tennessee'],
       [3, 'What is the bubbly wine from northern Italy called?', 'Prosecco', 'Cava', 'Champagne', 'Sake']],
     'Fruits and Vegetables': [
+      [4, 'Which fruit is a mix of a tangerine and a grapefruit or pomelo?', 'Tangelo', 'Kumquat', 'Yuzu', 'Clementine'],
+      [4, 'What kind of plant food is a caper?', 'A flower bud', 'A berry', 'A seed', 'A root'],
+      [3, 'Which fruit smells so strong that hotels in Asia forbid it?', 'Durian', 'Jackfruit', 'Lychee', 'Mangosteen'],
       [1, 'Which fruit keeps the doctor away, people say?', 'An apple', 'A banana', 'A pear', 'An orange'],
       [1, 'What are pickles made from?', 'Cucumbers', 'Zucchini', 'Peppers', 'Green beans'],
       [2, 'What is the main ingredient in guacamole?', 'Avocado', 'Peas', 'Lime', 'Cucumber'],
@@ -2216,6 +3029,9 @@ export const TOPICS = {
       [3, 'Which fruit has its seeds on the outside?', 'Strawberry', 'Kiwi', 'Raspberry', 'Blueberry'],
       [3, 'What is another name for an eggplant in England?', 'Aubergine', 'Courgette', 'Rocket', 'Swede']],
     'In the Kitchen': [
+      [4, 'What does it mean to cook something sous vide?', 'In a bag in warm water', 'Over coals', 'In salt', 'In hot oil'],
+      [4, 'Which of these is one of the five French mother sauces?', 'Hollandaise', 'Pesto', 'Aioli', 'Chimichurri'],
+      [3, 'What is a mix of butter and flour used to thicken sauces?', 'A roux', 'A reduction', 'A glaze', 'A brine'],
       [1, 'What makes bread dough rise?', 'Yeast', 'Salt', 'Butter', 'Sugar'],
       [1, 'What does a whisk do?', 'It mixes in air', 'It slices', 'It peels', 'It grates'],
       [2, 'What are noodles cooked "al dente" like?', 'Firm to the bite', 'Very soft', 'Crispy', 'Cold'],
@@ -2223,6 +3039,9 @@ export const TOPICS = {
       [3, 'How many teaspoons are in a tablespoon?', '3', '2', '4', '5'],
       [3, 'What does it mean to julienne a carrot?', 'Cut it into thin sticks', 'Boil it', 'Grate it', 'Roast it whole']],
     'American Plates': [
+      [4, 'Which city puts salami in its Cuban sandwich?', 'Tampa', 'Miami', 'Key West', 'Orlando'],
+      [4, 'Which state is known for burgoo stew and the Hot Brown?', 'Kentucky', 'Tennessee', 'Alabama', 'Missouri'],
+      [3, 'Which city is the home of the toasted ravioli?', 'St. Louis', 'Chicago', 'Boston', 'Kansas City'],
       [1, 'Which city is known for deep-dish pizza?', 'Chicago', 'New York', 'Denver', 'Seattle'],
       [1, 'Which city gave us the cheesesteak?', 'Philadelphia', 'Boston', 'Baltimore', 'Cleveland'],
       [2, 'Which city are spicy buffalo wings from?', 'Buffalo, New York', 'Buffalo, Texas', 'Chicago', 'Nashville'],
@@ -2230,6 +3049,9 @@ export const TOPICS = {
       [3, 'Which state grows the most potatoes?', 'Idaho', 'Maine', 'Kansas', 'Iowa'],
       [3, 'What is the round sandwich from New Orleans with olive salad?', 'Muffuletta', 'Po’ boy', 'Reuben', 'Cuban']],
     'Cooking Stars': [
+      [4, 'Which chef runs the restaurant The French Laundry?', 'Thomas Keller', 'Wolfgang Puck', 'Bobby Flay', 'Daniel Boulud'],
+      [4, 'What was the name of Julia Child’s first TV show?', 'The French Chef', 'Mastering the Art', 'Bon Appétit', 'Cooking with Julia'],
+      [3, 'Who wrote the book Kitchen Confidential?', 'Anthony Bourdain', 'Mario Batali', 'Thomas Keller', 'Jacques Pépin'],
       [1, 'Which chef is famous for shouting on Hell’s Kitchen?', 'Gordon Ramsay', 'Bobby Flay', 'Emeril Lagasse', 'Wolfgang Puck'],
       [1, 'Who drives around to Diners, Drive-Ins and Dives?', 'Guy Fieri', 'Alton Brown', 'Anthony Bourdain', 'Mario Batali'],
       [2, 'Which TV chef shouts "Bam!"?', 'Emeril Lagasse', 'Guy Fieri', 'Gordon Ramsay', 'Bobby Flay'],
@@ -2240,6 +3062,9 @@ export const TOPICS = {
 
   popculture: { name: 'Pop Culture', ch: 70, cats: {
     'Famous People': [
+      [4, 'What is Bono’s real first name?', 'Paul', 'David', 'Gordon', 'Adam'],
+      [4, 'What is Nicolas Cage’s real last name?', 'Coppola', 'Scorsese', 'Capra', 'Caruso'],
+      [3, 'What is Lady Gaga’s real first name?', 'Stefani', 'Angelina', 'Joanne', 'Natali'],
       [1, 'Who is known as "The Rock"?', 'Dwayne Johnson', 'Vin Diesel', 'John Cena', 'Dave Bautista'],
       [1, 'What is Oprah’s last name?', 'Winfrey', 'Walters', 'Whitfield', 'Williams'],
       [2, 'Who was married to Brad Pitt before Angelina Jolie?', 'Jennifer Aniston', 'Gwyneth Paltrow', 'Cameron Diaz', 'Winona Ryder'],
@@ -2247,6 +3072,8 @@ export const TOPICS = {
       [3, 'What is the Duchess of Sussex’s first name, as most people know it?', 'Meghan', 'Kate', 'Eugenie', 'Beatrice'],
       [3, 'Who started the makeup line Fenty Beauty?', 'Rihanna', 'Kylie Jenner', 'Selena Gomez', 'Lady Gaga']],
     'On the Internet': [
+      [4, 'What color was "the dress" in real life, in 2015?', 'Blue and black', 'White and gold', 'Red and green', 'Gray and pink'],
+      [3, 'Which "fest" in the Bahamas went terribly wrong in 2017?', 'Fyre Festival', 'Ultra Fest', 'Ember Fest', 'Sun Fest'],
       [1, 'What do you do when you "ghost" somebody?', 'Stop answering', 'Scare them', 'Follow them', 'Copy them'],
       [1, 'What does LOL stand for?', 'Laughing out loud', 'Lots of luck', 'Living on love', 'Look over lunch'],
       [2, 'Which color-changing item split the internet in 2015?', 'A dress', 'A cat', 'A car', 'A couch'],
@@ -2254,6 +3081,9 @@ export const TOPICS = {
       [3, 'What was Twitter renamed in 2023?', 'X', 'Y', 'Birdie', 'Threads'],
       [3, 'Which song do you get when you are Rickrolled?', '"Never Gonna Give You Up"', '"Take On Me"', '"Africa"', '"Jump"']],
     'Fashion': [
+      [4, 'Who designed the famous wrap dress in the 1970s?', 'Diane von Furstenberg', 'Donna Karan', 'Vera Wang', 'Betsey Johnson'],
+      [4, 'Who designed Princess Kate’s wedding dress, for Alexander McQueen?', 'Sarah Burton', 'Stella McCartney', 'Vivienne Westwood', 'Jenny Packham'],
+      [3, 'Which designer is known for red soles?', 'Christian Louboutin', 'Jimmy Choo', 'Manolo Blahnik', 'Alexander Wang'],
       [1, 'What is the name of the plastic shoes full of holes?', 'Crocs', 'Clogs', 'Uggs', 'Vans'],
       [1, 'Which brand has three stripes?', 'Adidas', 'Nike', 'Puma', 'Reebok'],
       [2, 'In which month is the Met Gala held?', 'May', 'January', 'September', 'October'],
@@ -2261,6 +3091,9 @@ export const TOPICS = {
       [3, 'Who ran American Vogue from 1988 to 2025?', 'Anna Wintour', 'Tina Brown', 'Grace Coddington', 'Diana Vreeland'],
       [3, 'Which fashion house has two crossed letters C?', 'Chanel', 'Cartier', 'Celine', 'Coach']],
     'Award Shows': [
+      [4, 'Which movie was named best picture by mistake in 2017?', 'La La Land', 'Moonlight', 'Arrival', 'Lion'],
+      [4, 'Who was the youngest person to win an Oscar for acting?', 'Tatum O’Neal', 'Anna Paquin', 'Shirley Temple', 'Jodie Foster'],
+      [3, 'At which show did a naked man run behind David Niven in 1974?', 'The Oscars', 'The Emmys', 'The Grammys', 'The Tonys'],
       [1, 'Which award is for movies?', 'The Oscar', 'The Grammy', 'The Tony', 'The Emmy'],
       [1, 'Which award is for Broadway shows?', 'The Tony', 'The Oscar', 'The Grammy', 'The Emmy'],
       [2, 'Which award looks like a small gold gramophone?', 'The Grammy', 'The Emmy', 'The Oscar', 'The Tony'],
@@ -2268,6 +3101,9 @@ export const TOPICS = {
       [3, 'What does the G in EGOT stand for?', 'Grammy', 'Golden Globe', 'Gotham', 'Gershwin'],
       [3, 'Who slapped Chris Rock at the 2022 Oscars?', 'Will Smith', 'Jamie Foxx', 'Denzel Washington', 'Kevin Hart']],
     'The 2020s': [
+      [4, 'Which chess player did Magnus Carlsen suggest was cheating in 2022?', 'Hans Niemann', 'Hikaru Nakamura', 'Ding Liren', 'Levy Rozman'],
+      [4, 'What was the name of the ship stuck in the Suez Canal in 2021?', 'Ever Given', 'Ever Ready', 'Maersk Star', 'Sea Giant'],
+      [3, 'Which puzzle game with five letters was sold to The New York Times?', 'Wordle', 'Connections', 'Heardle', 'Quordle'],
       [1, 'Which pink movie came out on the same day as Oppenheimer?', 'Barbie', 'Mean Girls', 'Wonka', 'Trolls'],
       [1, 'Which singer had the Eras Tour?', 'Taylor Swift', 'Beyoncé', 'Adele', 'Olivia Rodrigo'],
       [2, 'Which documentary about a zoo owner was huge in early 2020?', 'Tiger King', 'Cheer', 'Blackfish', 'The Last Dance'],
@@ -2275,6 +3111,10 @@ export const TOPICS = {
       [3, 'Who was the 2026 Super Bowl halftime star?', 'Bad Bunny', 'Kendrick Lamar', 'Usher', 'The Weeknd'],
       [3, 'Which word did Charli XCX make the mood of summer 2024?', 'Brat', 'Demure', 'Slay', 'Rizz']],
     'Toys and Crazes': [
+      [4, 'Which company was the first to sell Cabbage Patch Kids in big numbers?', 'Coleco', 'Mattel', 'Hasbro', 'Kenner'],
+      [4, 'What toy was first made as wallpaper cleaner?', 'Play-Doh', 'Silly Putty', 'Slime', 'Shrinky Dinks'],
+      [3, 'Who made the first Beanie Babies?', 'Ty Warner', 'Ron Popeil', 'Xavier Roberts', 'Milton Levine'],
+      [3, 'Which dance had everyone in a line in the mid 90s?', 'The Macarena', 'The Hustle', 'The Twist', 'The Dougie'],
       [1, 'What fuzzy toy from 1998 spoke its own language?', 'Furby', 'Tickle Me Elmo', 'Teddy Ruxpin', 'Beanie Baby'],
       [1, 'What craze had people spinning a small toy between two fingers?', 'Fidget spinners', 'Pogs', 'Yo-yos', 'Silly Bandz'],
       [2, 'Which small toy monster with big teeth was a craze in 2025?', 'Labubu', 'Gizmo', 'Squishmallow', 'Furby'],
@@ -2282,6 +3122,10 @@ export const TOPICS = {
       [3, 'What was the "pet" that people bought in a box in 1975?', 'A rock', 'A brick', 'A potato', 'A shell'],
       [3, 'Which phone game had people walking around in parks in 2016?', 'Pokémon GO', 'Candy Crush', 'Angry Birds', 'Flappy Bird']],
     'Famous Couples': [
+      [3, 'What were Ben Affleck and Jennifer Lopez called together?', 'Bennifer', 'Jenben', 'Afflopez', 'Benlo'],
+      [3, 'On which TV show was Meghan Markle before her royal wedding?', 'Suits', 'Scandal', 'Castle', 'White Collar'],
+      [4, 'Which actress married Frank Sinatra when she was 21?', 'Mia Farrow', 'Ava Gardner', 'Diane Keaton', 'Lauren Bacall'],
+      [3, 'Who was Kim Kardashian married to for 72 days?', 'Kris Humphries', 'Reggie Bush', 'Ray J', 'Lamar Odom'],
       [1, 'Who is Beyoncé’s husband?', 'Jay-Z', 'Kanye West', 'Nas', 'Usher'],
       [1, 'Which football player is with Taylor Swift?', 'Travis Kelce', 'Patrick Mahomes', 'Josh Allen', 'Tom Brady'],
       [2, 'What nickname did fans give Brad Pitt and Angelina Jolie?', 'Brangelina', 'Jolitt', 'Angebrad', 'Pittolie'],
@@ -2289,6 +3133,10 @@ export const TOPICS = {
       [3, 'Which actor is Blake Lively married to?', 'Ryan Reynolds', 'Ryan Gosling', 'Chris Evans', 'Jake Gyllenhaal'],
       [3, 'Who is David Beckham’s wife, once in a girl group?', 'Victoria', 'Geri', 'Mel B', 'Emma']],
     'Slogans and Mascots': [
+      [4, 'Which battery brand had a pink bunny first?', 'Duracell', 'Energizer', 'Rayovac', 'Eveready'],
+      [3, 'Which company’s slogan was "Think Different"?', 'Apple', 'IBM', 'Sony', 'Intel'],
+      [4, 'What is the name of the Pringles man?', 'Julius', 'Jasper', 'Horatio', 'Percy'],
+      [3, 'What is the name of the Michelin Man, really?', 'Bibendum', 'Michel', 'Pneu', 'Bertrand'],
       [1, 'Which store’s sign is a red bullseye?', 'Target', 'Walmart', 'Kmart', 'Kohl’s'],
       [1, 'Which brand says "Just Do It"?', 'Nike', 'Adidas', 'Gatorade', 'Under Armour'],
       [2, 'What kind of animal is the GEICO mascot?', 'A gecko', 'A duck', 'A tiger', 'An owl'],
