@@ -36,6 +36,11 @@ No trivia, just you and your phone as the controller. Each one works by itself o
 - **Ping Pong:** your finger is the paddle. Flick to smash. First to five.
 - **Hockey Like It's 1994:** left thumb skates, right thumb shoots and moves the goalie.
 
+## Build your own show
+Pick any games in any order, up to ten, and the same one twice if you like. Every game is worth a trophy, and the most trophies wins. "Mini Game Night" picks five mini games for you.
+
+The **Rivalry Board** remembers who won what: shows, every game, and some silly titles. It is kept on your phones and your TV, never online, and it goes by name, so use the same name each time.
+
 ## Friends in another house
 They open the same link on their own TV, press "Join another TV" and type your four letters. Their TV shows your show, and their phones join with the same letters.
 
