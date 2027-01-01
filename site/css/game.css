@@ -24,8 +24,10 @@
 .cases{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(3,1fr);gap:16px}.cases div{border:7px solid var(--ink);border-radius:14px;background:repeating-linear-gradient(#0000 0 5px,#1d183026 5px 8px),#6b3fb0;color:var(--y);display:grid;place-content:center;text-align:center;font:400 78px/1 Bangers;box-shadow:5px 6px 0 var(--ink)}.cases small{font:400 28px/1 Bangers;color:#fff}.cases .c0{background:var(--c0);color:#fff}.cases .c1{background:var(--c1);color:#fff}.cases .open{background:#14102e;box-shadow:none}.cases .last{background:var(--paper);color:var(--ink);font-size:66px}
 .emo{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif}.card.emo{display:grid;place-items:center;font-size:190px;line-height:1}.card.emo.shut{background:#6b3fb0;color:var(--y);font:400 170px/1 Bangers}.gs{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 #over .veil{position:absolute;inset:0;background:#14102ecc;display:grid;place-content:center;text-align:center;gap:20px}#over button{pointer-events:auto;font:400 60px/1 Bangers;padding:26px 50px;background:var(--y);border:7px solid var(--ink);box-shadow:8px 8px 0 var(--ink);border-radius:14px;cursor:pointer;justify-self:center}
+/* the bomb shakes */
+.wob{animation:wob .5s infinite alternate ease-in-out}@keyframes wob{from{transform:rotate(-5deg)}to{transform:rotate(5deg) scale(1.05)}}
 /* only on an Xbox: no moving parts and no blurred shadows, they each need a sheet of graphics memory */
-.xbox .pop,.xbox .slam{animation:none}.xbox [style*=drop-shadow]{filter:none!important}.xbox #bar{transition:none}.xbox #fx{width:1600px;height:900px}
+.xbox .pop,.xbox .slam,.xbox .wob{animation:none}.xbox [style*=drop-shadow]{filter:none!important}.xbox #bar{transition:none}.xbox #fx{width:1600px;height:900px}
 #fault{position:fixed;left:0;top:0;right:0;z-index:99;background:#a31d15;color:#fff;font:600 24px/1.3 sans-serif;padding:10px 16px}
 /* phone */
 .phone{display:flex;flex-direction:column;height:100dvh;background:var(--p) radial-gradient(circle,#ffffff1c 0 27%,#0000 30%) 0 0/16px 16px;font-size:20px;overscroll-behavior:none;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:manipulation}.phone.me0{--p:#1b6fe0}.phone.me1{--p:#d8402f}
@@ -46,4 +48,4 @@
 #pad{background:#fff;border:4px solid var(--ink);border-radius:10px;touch-action:none;display:block;margin:0 auto}.pens{display:flex;gap:7px;justify-content:center;flex-wrap:wrap}.pens button{width:44px;height:44px;border-radius:50%;border:4px solid var(--ink);padding:0;display:grid;place-items:center}.pens .on{outline:4px solid #fff}.pens .wide{width:auto;border-radius:10px;padding:0 12px;font:400 19px/1 Bangers;background:var(--paper)}
 #note{position:fixed;left:12px;right:12px;bottom:12px;background:var(--y);border:4px solid var(--ink);border-radius:12px;padding:12px 16px;font-size:20px;display:none;z-index:9}#note.on{display:block}.menu{position:fixed;inset:0;background:#14102ee6;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:28px;z-index:8}
 :focus-visible{outline:4px solid #fff;outline-offset:2px}@media(max-height:560px){.phone main{gap:7px}.bt.a{min-height:44px;font-size:20px}}
-@media(prefers-reduced-motion:reduce){.pop,.slam{animation:none}}
+@media(prefers-reduced-motion:reduce){.pop,.slam,.wob{animation:none}}

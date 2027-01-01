@@ -4,6 +4,7 @@ import { LINES, TALK } from './lines.js';
 import { CARDS } from './cards.js';
 import { Bonus, BONUS } from './bonus.js';
 import { Jax, DRAWINGS } from './jax.js';
+import { More } from './more.js';
 // what you can play: the whole show, or one game by itself
 export const GAMES = { show: 'The full show', board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', ...BONUS };
 export const VALUES = [200, 400, 800], ROUND = 330000, DEATH = 300000;
@@ -27,7 +28,7 @@ export class Show {
     S.say = { who, mood, id: (S.say?.id || 0) + 1, text: t.replace(/\{(\w)\}/g, (_, k) => k === 'a' ? this.name(o.a) : k === 'b' ? this.name(o.b ?? (typeof o.a === 'string' ? '' : 1 - o.a)) : o[k]).replace(/^"?[a-z]/, c => c.toUpperCase()) }; }
   go(phase, ms, more = {}) { const S = this.S; Object.assign(S, more); S.phase = phase; S.n++; S.len = ms; S.until = ms ? this.now + ms : 0; this.plan(); this.onChange(S); }
   changed() { this.onChange(this.S); }
-  tick(now) { const S = this.S; this.now = now; if (this.held) return; if (this.bot) { this.botTick(); this.jaxDraws(); } if (S.until && now >= S.until) this.end(); }
+  tick(now) { const S = this.S; this.now = now; if (this.held) return; if (this.bot) { this.botTick(); this.jaxDraws(); } this.fuse(); if (S.until && now >= S.until) this.end(); }
   // ---- stop and go on
   get held() { return !!(this.S.paused || this.S.away.length); }
   hold(change) { const was = this.held; change(); if (!was && this.held) this.heldAt = this.now; if (was && !this.held) { const d = this.now - this.heldAt; if (this.S.until) this.S.until += d; if (this.S.clock) this.S.clock += d; if (this.S.botAt) this.S.botAt += d; } this.changed(); }
@@ -45,7 +46,7 @@ export class Show {
     if (m.k === 'music') { S.music = (S.music + 2) % 3; return this.changed(); }
     if (m.k === 'end') { if (S.phase === 'lobby') return; return this.again(); }
     if (this.held) return;
-    if (m.k === 'skip') { if (['open', 'boardIntro', 'doodleIntro', 'deathIntro', 'gallery', 'offerIntro', 'plotIntro'].includes(S.phase)) { P.skip = S.n; if (this.humans.every(h => S.folks[h].skip === S.n)) this.end(); else this.changed(); } return; }
+    if (m.k === 'skip') { if (['open', 'gallery'].includes(S.phase) || S.phase.endsWith('Intro')) { P.skip = S.n; if (this.humans.every(h => S.folks[h].skip === S.n)) this.end(); else this.changed(); } return; }
     const f = this['on_' + S.phase]; if (!f) return; this.by = i; this.at = S.play === 'team' ? i : this.side(i); f.call(this, this.side(i), m); }
   on_lobby(i, m) { const T = this.S; if (m.k === 'mode' && ['versus', 'team'].includes(m.m)) { T.mode = m.m; this.onEvent('click'); return this.changed(); } if (m.k === 'level' && [0, 1, 2].includes(m.l)) { T.level = m.l; this.onEvent('click'); return this.changed(); }
     if (m.k === 'start' && this.humans.length) { const new_ = o => ({ score: 0, pie: [], streak: 0, ...o }), H = this.humans; T.folks.forEach(p => { if (p) Object.assign(p, new_({ done: false })); }); T.play = H.length === 1 ? 'solo' : T.mode; if (this.bot) { const f = T.folks[H[0]]; T.players = [new_(T.play === 'solo' ? { name: f.name, look: f.look } : { name: 'Team Human' }), new_({ name: 'Jax', bot: true })]; } this.S.lines = []; const game = Object.hasOwn(GAMES, m.game) ? m.game : 'show'; this.S.game = game; this.S.bonus = null; if (game === 'emoji') return this.opening(); if (game === 'show') { this.line('setup'); return this.go('setup', 0); } this.line('guide'); this.go('guide', 0); } }
@@ -120,7 +121,7 @@ export class Show {
   toDeath() { const S = this.S, [a, b] = S.players; S.players.forEach((p, i) => { p.max = 2 + (p.score > S.players[1 - i].score ? 1 : 0) + (p.pie.length === 6 ? 1 : 0); p.lives = p.max; }); void a; void b; S.dn = 0; this.line('death'); this.go('deathIntro', 12000); }
   end_deathIntro() { this.S.clock = this.now + DEATH; this.toQuestion(); }
   // the next question that has not come up tonight, from the channels and categories that were picked
-  nextQ() { const S = this.S, here = S.asked ||= [], get = f => S.topics.flatMap(q => f(q).flatMap(c => this.list(q.t, c))), free = L => L.filter(q => !here.includes(q) && !S.shown.includes(q)), all = q => Object.keys(TOPICS[q.t].cats), ids = get(all), mine = free(get(q => q.cats?.length ? q.cats : all(q))), pool = mine.length ? mine : free(ids), q = this.ask(this.fresh(pool.length ? pool : ids)); here.push(q.id); this.use(q.id); return q; }
+  nextQ(only) { const S = this.S, here = S.asked ||= [], get = f => S.topics.flatMap(q => f(q).flatMap(c => this.list(q.t, c))), free = L => L.filter(q => !here.includes(q) && !S.shown.includes(q)), all = q => Object.keys(TOPICS[q.t].cats), ids = get(all), mine = free(get(q => q.cats?.length ? q.cats : all(q))), pool = mine.length ? mine : free(ids), some = only ? pool.filter(id => { const [t, c, k] = id.split('/'); return only(TOPICS[t].cats[c][k], id); }) : [], q = this.ask(this.fresh(some.length ? some : pool.length ? pool : ids)); here.push(q.id); this.use(q.id); return q; }
   toQuestion() { const S = this.S; if (this.now >= S.clock) return this.toClosest(); const q = this.nextQ(); S.dn++; S.tans = [null, null]; S.split = false; S.players.forEach(p => { p.ans = null; }); this.quiet(); this.go('deathRead', readTime(q.q), { q: { ...q, opts: this.shuffle(q.opts) }, result: null }); }
   end_deathRead() { this.onEvent('light'); this.go('deathAnswer', Math.max(5, 16 - this.S.dn) * 1000); }
   on_deathAnswer(i, m) { const S = this.S, P = S.players; if (m.k === 'answer' && P[i].ans === null && S.q.opts[m.o]) { if (this.bot && i === 0) { const o = this.agree(m.o); if (o === null) return; P[0].ans = o; } else P[i].ans = m.o; this.onEvent('lock'); if (P.every(p => p.ans !== null) || this.bot && i === 0 && S.phase === 'offerAnswer') this.end(); else this.changed(); } }
@@ -140,7 +141,7 @@ export class Show {
   // ---- what one phone may see. Never the right answer, and never the other player's secret
   // who: which phone. i: its side. In a team the two phones share a side, and at tells them apart
   view(who) { const S = this.S, i = this.side(who), at = S.play === 'team' ? who : i, me = S.folks[who], mate = S.folks[1 - who], p = S.players[i], o = S.players[1 - i], v = { key: S.phase + S.n, name: me.name, look: me.look, me: i, score: p.score, team: S.play, music: S.music, other: this.bot ? mate?.name : o?.name, held: S.paused ? 'pause' : S.away.length ? S.folks[S.away[0]].name : null, left: S.until ? S.until - (this.held ? this.heldAt : this.now) : 0, len: S.len, screen: 'watch', text: 'Look at the TV' };
-    const D = S.doodle, q = S.q, extra = this.bonusView(i, v, who, mate); if (extra) return extra;
+    const D = S.doodle, q = S.q, extra = this.bonusView(i, v, who, mate) || this.moreView(i, v, who, mate); if (extra) return extra;
     switch (S.phase) {
       case 'lobby': return { ...v, key: 'lobby', screen: 'lobby', ready: S.folks.every(Boolean), mode: S.mode, level: S.level };
       case 'setup': return { ...v, key: 'setup', screen: 'setup', left: 0, plots: this.plotsLeft() };
@@ -163,5 +164,5 @@ export class Show {
   teamAnswer(v, who, mate) { const S = this.S, q = S.q, L = { ...v, q: q.q, cat: q.cat, opts: q.opts }; return S.split ? { ...L, key: v.key + 'split' + S.tans, screen: 'agree', mine: S.tans[who], theirs: S.tans[1 - who], other: mate?.name } : { ...L, screen: 'answer', off: [], mine: S.tans[who], wait: S.tans[who] !== null && mate ? mate.name : '' }; }
 }
 
-for (const part of [Bonus, Jax]) Object.defineProperties(Show.prototype, Object.getOwnPropertyDescriptors(part));
+for (const part of [Bonus, Jax, More]) Object.defineProperties(Show.prototype, Object.getOwnPropertyDescriptors(part));
 Object.assign(Show.prototype, { readTime, judgeGuess });
