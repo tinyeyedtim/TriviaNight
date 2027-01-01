@@ -7,7 +7,7 @@ const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem('t
 let link = 'waiting', wires = new Map, stageOn = '', lastTick = 0, shownAt = 0;
 let code = sessionStorage.getItem('tbn-code') || newCode(); sessionStorage.setItem('tbn-code', code);
 const now = () => performance.now();
-const show = new Show({ used: store.get('used', []), numbers: store.get('nums', []), said: store.get('said', {}), onChange: S => { { const t = show.save(); sessionStorage.setItem('tbn-show', t); if (XBOX) Xbox.keep(t, code); } if (['winner', 'doodleIntro', 'gallery', 'plotReveal', 'offerIntro', 'deathIntro', 'bombBoom', 'bombIntro'].includes(S.phase)) { store.set('used', [...show.used]); store.set('nums', S.nums); store.set('said', show.said); } draw(); tell(); }, onEvent: (e, k) => { if (e === 'ink') return inked(); Sound.play(e, k); } });
+const show = new Show({ used: store.get('used', []), numbers: store.get('nums', []), said: store.get('said', {}), onChange: S => { { const t = show.save(); sessionStorage.setItem('tbn-show', t); if (XBOX) Xbox.keep(t, code); } if (['winner', 'doodleIntro', 'gallery', 'plotReveal', 'offerIntro', 'deathIntro', 'bombBoom', 'bombIntro', 'orderShow', 'higherRound'].includes(S.phase)) { store.set('used', [...show.used]); store.set('nums', S.nums); store.set('said', show.said); } draw(); tell(); }, onEvent: (e, k) => { if (e === 'ink') return inked(); Sound.play(e, k); } });
 function tell() { for (const [w, i] of wires) if (show.S.folks[i]) w.send({ k: 'view', v: show.view(i) }); }
 
 /* ---------- putting pieces on the screen: only what changed is made again ---------- */

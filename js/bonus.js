@@ -1,7 +1,7 @@
 // The bonus rounds: Jax's Offer and Emoji Plot. Added to the Show in game.js. Nothing here draws.
 import { PUZZLES } from './puzzles.js';
 export const CASES = [1, 5, 10, 25, 50, 75, 100, 150, 200, 300, 400, 500, 750, 1000, 1250, 1500, 2000, 2500];
-export const PLOT = [500, 400, 300, 200, 100], BONUS = { offer: "Jax's Offer", emoji: 'Emoji Plot', bomb: 'Slime Bomb' };
+export const PLOT = [500, 400, 300, 200, 100], BONUS = { offer: "Jax's Offer", emoji: 'Emoji Plot', bomb: 'Slime Bomb', order: 'Put It in Order', higher: 'Higher or Lower' };
 const S_name = (s, k) => s.S.play === 'team' ? s.S.folks[k].name : s.S.players[0].name;
 const plotId = p => 'plot/' + p.names[0];
 // the letters that help at the very end: the first one of every word, and a line for each of the others
