@@ -33,7 +33,7 @@ export const Spin = {
   end_spinSolve() { this.spinMiss('late'); },
   solved_(i) { const P = this.S.spin; P.won = i; P.show = P.got.slice(); P.got = az(P.text); this.S.clock = 0; if (i !== null) { P.sum[i] += SOLVE; this.score(i, SOLVE); this.onEvent('cash'); this.line('spinwon', { a: i }); } else { this.onEvent('wrong'); this.line('spinnone'); } this.go('spinEnd', 9500); },
   // time is up: the letters come by themselves, and the first one to type it wins
-  toRace() { const P = this.S.spin, H = this.shuffle(this.hidden()); this.S.clock = 0; P.race = true; P.wedge = null; P.order = H; P.lock = [0, 0, 0]; P.guess = ''; this.quiet(); this.onEvent('light'); this.go('spinRace', 3500 + H.length * FLIP + 6000); },
+  toRace() { const P = this.S.spin, H = this.shuffle(this.hidden()); this.S.clock = 0; P.race = true; P.wedge = null; P.order = H; P.lock = [0, 0, 0, 0]; P.guess = ''; this.quiet(); this.onEvent('light'); this.go('spinRace', 3500 + H.length * FLIP + 6000); },
   flips() { const S = this.S, P = S.spin; if (S.phase !== 'spinRace') return; const n = Math.floor((this.now - (S.until - S.len) - 3500) / FLIP) + 1; if (P.order.length && n > 0 && P.start !== S.n) { P.start = S.n; P.flip = 0; } if (P.start === S.n && P.flip < n && P.order.length > 1) { P.flip++; P.got.push(P.order.shift()); this.onEvent('letter', 1); this.changed(); } },
   on_spinRace(i, m) { const P = this.S.spin, me = this.by ?? 2; if (m.k !== 'guess' || this.now < P.lock[me]) return; const t = String(m.t ?? '').slice(0, 50); if (!t.trim()) return; if (this.judgeGuess(t, P.text.toLowerCase()) === 2) return this.solved_(i); P.lock[me] = this.now + 1500; P.guess = t; P.bad = i; this.onEvent('wrong', i); this.changed(); },
   end_spinRace() { this.solved_(null); },

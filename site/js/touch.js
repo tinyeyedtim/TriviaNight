@@ -1,0 +1,6 @@
+// A finger on a picture, and sending often but not too often. For the phone pages of the mini games.
+export const sharp = (c, w, h) => { const r = Math.min(3, devicePixelRatio || 1); c.style.width = w + 'px'; c.style.height = h + 'px'; c.width = Math.round(w * r); c.height = Math.round(h * r); const x = c.getContext('2d'); x.scale(r, r); return x; };
+// where it is, from 0 to 1. Every picture follows one finger, so two thumbs can use two pictures at once
+export const finger = (c, go, up) => { let on = null; const at = e => { const b = c.getBoundingClientRect(); return [(e.clientX - b.left - c.clientLeft) / c.clientWidth, (e.clientY - b.top - c.clientTop) / c.clientHeight]; }; c.onpointerdown = e => { if (on !== null) return; e.preventDefault(); on = e.pointerId; try { c.setPointerCapture(on); } catch { } go(...at(e), 'down'); }; c.onpointermove = e => { if (e.pointerId === on) go(...at(e), 'move'); }; c.onpointerup = c.onpointercancel = e => { if (e.pointerId !== on) return; on = null; up?.(...at(e)); }; };
+// send while a finger moves, and always the last place. null: forget what was waiting
+export const often = (send, ms) => { let t = 0, next = null; const go = () => { t = 0; if (next) { const m = next; next = null; send(m); t = setTimeout(go, ms); } }; return m => { next = m; if (m && !t) go(); }; };

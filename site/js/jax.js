@@ -3,15 +3,21 @@ import { PUZZLES } from './puzzles.js';
 export const LEVELS = ['Easy', 'Normal', 'Hard'];
 const KNOWS = [[.52, .28, .1, .05], [.74, .48, .26, .16], [.92, .74, .52, .38]], BUZZ = [[3200, 6500], [1900, 4800], [900, 3000]], PLOTS = [.3, .5, .72], MARK = [50, 38, 26];
 // everybody has channels they are good at
-const GOOD = ['disney', 'nintendo', 'hits', 'movies', 'food', 'animals'], BAD = ['history', 'geography', 'f1', 'scandal', 'science', 'satc'];
+const GOOD = ['disney', 'nintendo', 'hits', 'movies', 'food', 'animals'], BAD = ['history', 'geography', 'f1', 'scandal', 'science', 'satc'], JUDGE = ['history', 'geography', 'science', 'scandal', 'f1', 'thrones', 'rings', 'hobbit', 'sopranos'];
 export const Jax = {
-  get bot() { return this.S.play !== 'versus'; },
+  get bot() { return this.S.play === 'team' || this.S.play === 'solo'; },
+  // two people on one side, each with a phone: against the dogs, or against two others
+  get crew() { return this.S.play === 'team' || this.S.play === 'teams'; },
+  crewOf(s) { return this.humans.filter(h => this.side(h) === s); },
+  mateOf(h) { const S = this.S; if (S.play !== 'teams') return S.folks[1 - h]; const k = this.crewOf(this.side(h)).find(j => j !== h); return k === undefined ? undefined : S.folks[k]; },
+  // three or four people: nobody plays three against one
+  get fair() { const n = [0, 1].map(t => this.S.folks.filter(p => p?.team === t).length); return this.humans.length < 3 || n.every(k => k === 1 || k === 2); },
   get humans() { return this.S.folks.map((p, i) => p ? i : -1).filter(i => i >= 0); },
-  side(i) { return this.bot ? 0 : i; },
-  artist(i) { return this.S.play === 'team' ? this.S.folks[i] : this.S.players[i]; },
+  side(i) { return this.bot ? 0 : this.S.play === 'teams' ? this.S.folks[i].team : i; },
+  artist(i) { return this.crew ? this.S.folks[i] : this.S.players[i]; },
   mark() { return MARK[this.S.level]; },
   between([a, b]) { return a + this.rand() * (b - a); },
-  knows(q, extra = 0) { const p = KNOWS[this.S.level][q.level - 1] + (GOOD.includes(q.topic) ? .1 : BAD.includes(q.topic) ? -.18 : 0) + extra; return this.rand() < p; },
+  knows(q, extra = 0) { const p = KNOWS[this.S.level][q.level - 1] + (GOOD.includes(q.topic) || this.S.duo && JUDGE.includes(q.topic) ? .1 : BAD.includes(q.topic) ? -.18 : 0) + extra; return this.rand() < p; },
   // called at the start of every phase: does Jax do something, and when
   plan() { const S = this.S; S.botAt = 0; S.botDo = null; if (!this.bot) return; const at = (ms, m) => { S.botAt = this.now + ms; S.botDo = m; }, q = S.q, L = S.level, pickOne = (know, off = []) => { const all = q.opts.map((_, k) => k).filter(k => !off.includes(k)), r = q.opts.indexOf(q.right); return know ? r : this.one(all); };
     switch (S.phase) {

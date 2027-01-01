@@ -8,6 +8,6 @@ export const Xbox = {
   // the show is also kept outside the tab, for 20 minutes
   keep(show, code) { try { localStorage.setItem(KEEP, JSON.stringify({ at: Date.now(), code, show })); } catch { } },
   back() { try { const k = JSON.parse(localStorage.getItem(KEEP)); if (k && Date.now() - k.at < 1200000 && !sessionStorage.getItem('tbn-show') && JSON.parse(k.show).phase !== 'lobby') { sessionStorage.setItem('tbn-show', k.show); sessionStorage.setItem('tbn-code', k.code); } } catch { } },
-  start() { document.body.classList.add('xbox'); this.back(); /* the B button means "page back": stay here */ history.pushState(1, ''); addEventListener('popstate', () => history.pushState(1, '')); },
+  start(follows) { document.body.classList.add('xbox'); if (!follows) this.back(); /* the B button means "page back": stay here */ history.pushState(1, ''); addEventListener('popstate', () => history.pushState(1, '')); },
   // at most 12 times a second, however fast the pen sends
   calm(f) { let t = 0; return () => { t ||= setTimeout(() => { t = 0; f(); }, 80); }; } };
