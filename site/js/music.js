@@ -1,9 +1,9 @@
 // The music: which song belongs to which part of the show, and how loud. The songs and their makers are in credits.html.
 // One song plays at a time, straight from its file, so it takes hardly any memory (that matters on an Xbox).
 import { Sound } from './sound.js';
-const SONGS = { lobby: ['mopeds'], setup: ['flashy'], guide: ['flashy'], open: ['super-sonic', 'game-day'], board: ['milkshake', 'stylin', 'this-that'], doodle: ['touch-of-funk'], gallery: ['touch-of-funk'], offer: ['mastermath'], plot: ['kaleidoscope'], bomb: ['game-day'], death: ['rap-beat'], closest: ['rap-beat'], winner: ['dance-dance'] };
+const SONGS = { lobby: ['mopeds'], setup: ['flashy'], guide: ['flashy'], open: ['super-sonic', 'game-day'], board: ['milkshake', 'stylin', 'this-that'], doodle: ['touch-of-funk'], gallery: ['touch-of-funk'], offer: ['mastermath'], plot: ['kaleidoscope'], bomb: ['game-day'], order: ['stylin'], higher: ['milkshake'], death: ['rap-beat'], closest: ['rap-beat'], winner: ['dance-dance'] };
 // while somebody reads or thinks the music steps back
-const SOFT = ['boardRead', 'boardBuzz', 'boardAnswer', 'offerRead', 'offerAnswer', 'offerCall', 'deathRead', 'deathAnswer', 'closest', 'plotShow', 'bombHold'], FULL = ['lobby', 'open', 'winner', 'gallery'];
+const SOFT = ['boardRead', 'boardBuzz', 'boardAnswer', 'offerRead', 'offerAnswer', 'offerCall', 'deathRead', 'deathAnswer', 'closest', 'plotShow', 'bombHold', 'orderPlay', 'higherAsk'], FULL = ['lobby', 'open', 'winner', 'gallery'];
 export const MUSIC = ['off', 'quiet', 'on'];
 let el = null, song = '', list = null, turn = Math.floor(Math.random() * 6), goal = 0, fade = 0, last = '', old = [];
 const level = (phase, how) => (SOFT.includes(phase) ? .13 : FULL.includes(phase) ? .42 : .28) * (how === 1 ? .45 : 1);

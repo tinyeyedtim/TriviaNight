@@ -7,6 +7,8 @@ import { Jax, DRAWINGS } from './jax.js';
 import { More } from './more.js';
 // what you can play: the whole show, or one game by itself
 export const GAMES = { show: 'The full show', board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', ...BONUS };
+// these do not use channels, so by themselves they start right away
+export const NO_CHANNELS = ['emoji', 'order', 'higher', 'map'];
 export const VALUES = [200, 400, 800], ROUND = 330000, DEATH = 300000;
 const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\b(a|an|the|some|my|its|it s|is it)\b/g, ' ').replace(/\s+/g, ' ').trim();
 export function apart(a, b) { const d = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { let p = d[0]; d[0] = i; for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, p + (a[i - 1] === b[j - 1] ? 0 : 1)); p = t; } } return d[b.length]; }
@@ -49,7 +51,7 @@ export class Show {
     if (m.k === 'skip') { if (['open', 'gallery'].includes(S.phase) || S.phase.endsWith('Intro')) { P.skip = S.n; if (this.humans.every(h => S.folks[h].skip === S.n)) this.end(); else this.changed(); } return; }
     const f = this['on_' + S.phase]; if (!f) return; this.by = i; this.at = S.play === 'team' ? i : this.side(i); f.call(this, this.side(i), m); }
   on_lobby(i, m) { const T = this.S; if (m.k === 'mode' && ['versus', 'team'].includes(m.m)) { T.mode = m.m; this.onEvent('click'); return this.changed(); } if (m.k === 'level' && [0, 1, 2].includes(m.l)) { T.level = m.l; this.onEvent('click'); return this.changed(); }
-    if (m.k === 'start' && this.humans.length) { const new_ = o => ({ score: 0, pie: [], streak: 0, ...o }), H = this.humans; T.folks.forEach(p => { if (p) Object.assign(p, new_({ done: false })); }); T.play = H.length === 1 ? 'solo' : T.mode; if (this.bot) { const f = T.folks[H[0]]; T.players = [new_(T.play === 'solo' ? { name: f.name, look: f.look } : { name: 'Team Human' }), new_({ name: 'Jax', bot: true })]; } this.S.lines = []; const game = Object.hasOwn(GAMES, m.game) ? m.game : 'show'; this.S.game = game; this.S.bonus = null; if (game === 'emoji') return this.opening(); if (game === 'show') { this.line('setup'); return this.go('setup', 0); } this.line('guide'); this.go('guide', 0); } }
+    if (m.k === 'start' && this.humans.length) { const new_ = o => ({ score: 0, pie: [], streak: 0, ...o }), H = this.humans; T.folks.forEach(p => { if (p) Object.assign(p, new_({ done: false })); }); T.play = H.length === 1 ? 'solo' : T.mode; if (this.bot) { const f = T.folks[H[0]]; T.players = [new_(T.play === 'solo' ? { name: f.name, look: f.look } : { name: 'Team Human' }), new_({ name: 'Jax', bot: true })]; } this.S.lines = []; const game = Object.hasOwn(GAMES, m.game) ? m.game : 'show'; this.S.game = game; this.S.bonus = null; if (NO_CHANNELS.includes(game)) return this.opening(); if (game === 'show') { this.line('setup'); return this.go('setup', 0); } this.line('guide'); this.go('guide', 0); } }
   // the full show only: one more round before Sudden Death, or not
   on_setup(i, m) { if (m.k !== 'bonus' || !(m.b === null || m.b === 'any' || Object.hasOwn(BONUS, m.b))) return; this.S.bonus = m.b; this.onEvent('click'); this.line('guide'); this.go('guide', 0); }
   on_guide(i, m) { const S = this.S, P = this.humans.map(h => S.folks[h]), me = S.folks[this.by];
