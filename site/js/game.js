@@ -16,7 +16,7 @@ const BANKER = ['offer', 'bigcase', 'smallcase', 'call', 'deal', 'nodeal', 'kept
 export const readTime = q => 1100 + q.length * 38;
 
 export class Show {
-  constructor({ rand = Math.random, used = [], numbers = [], said = {}, onChange = () => { }, onEvent = () => { } } = {}) { this.rand = rand; this.used = new Set(used); this.onChange = onChange; this.onEvent = onEvent; this.now = 0; this.said = said; /* folks: the people with a phone. players: the two sides. Against each other they are the same thing */ const folks = [null, null]; this.S = { n: 0, phase: 'lobby', until: 0, len: 0, folks, players: folks, mode: 'versus', play: 'versus', level: 1, topics: [], spoilers: true, nums: numbers.slice(), away: [] }; this.line('lobby'); }
+  constructor({ rand = Math.random, used = [], numbers = [], said = {}, onChange = () => { }, onEvent = () => { } } = {}) { this.rand = rand; this.used = new Set(used); this.onChange = onChange; this.onEvent = onEvent; this.now = 0; this.said = said; /* folks: the people with a phone. players: the two sides. Against each other they are the same thing */ const folks = [null, null]; this.S = { n: 0, phase: 'lobby', until: 0, len: 0, folks, players: folks, mode: 'versus', play: 'versus', level: 1, music: 2, topics: [], spoilers: true, nums: numbers.slice(), away: [] }; this.line('lobby'); }
   shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(this.rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
   one(a) { return a[Math.floor(this.rand() * a.length)]; }
   name(i) { return typeof i === 'string' ? i : this.S.players[i]?.name ?? ''; }
@@ -32,7 +32,7 @@ export class Show {
   get held() { return !!(this.S.paused || this.S.away.length); }
   hold(change) { const was = this.held; change(); if (!was && this.held) this.heldAt = this.now; if (was && !this.held) { const d = this.now - this.heldAt; if (this.S.until) this.S.until += d; if (this.S.clock) this.S.clock += d; if (this.S.botAt) this.S.botAt += d; } this.changed(); }
   save() { const S = this.S, at = this.held ? this.heldAt : this.now; return JSON.stringify({ ...S, away: [], left: S.until ? S.until - at : 0, clockLeft: S.clock ? S.clock - at : 0, botLeft: S.botAt ? Math.max(1, S.botAt - at) : 0 }); }
-  load(t, now) { this.now = now; const S = JSON.parse(t); S.until = S.left ? now + Math.max(S.left, 2500) : 0; S.clock = S.clockLeft ? now + S.clockLeft : 0; S.botAt = S.botLeft ? now + S.botLeft : 0; delete S.botLeft; S.folks ||= S.players; S.play ||= 'versus'; if (S.play === 'versus') S.players = S.folks; S.paused = false; S.away = []; delete S.left; delete S.clockLeft; this.S = S; this.changed(); }
+  load(t, now) { this.now = now; const S = JSON.parse(t); S.until = S.left ? now + Math.max(S.left, 2500) : 0; S.clock = S.clockLeft ? now + S.clockLeft : 0; S.botAt = S.botLeft ? now + S.botLeft : 0; delete S.botLeft; S.folks ||= S.players; S.play ||= 'versus'; S.music ??= 2; if (S.play === 'versus') S.players = S.folks; S.paused = false; S.away = []; delete S.left; delete S.clockLeft; this.S = S; this.changed(); }
   // ---- people
   join(id, name, look) { const P = this.S.folks; let i = P.findIndex(p => p?.id === id); if (i < 0) { i = P.indexOf(null); if (i < 0 || this.S.phase !== 'lobby') return -1; P[i] = { id, score: 0, pie: [], streak: 0 }; } name = String(name || '').trim().slice(0, 12) || 'Player ' + (i + 1); if (name === P[1 - i]?.name) name = name.slice(0, 10) + ' 2'; Object.assign(P[i], { name, look: look || P[i].look || {} }); if (this.S.play === 'solo') Object.assign(this.S.players[0], { name: P[i].name, look: P[i].look }); if (this.S.away.includes(i)) this.hold(() => { this.S.away = this.S.away.filter(k => k !== i); }); this.changed(); return i; }
   left(i) { if (!this.S.folks[i]) return; if (this.S.phase === 'lobby') { this.S.folks[i] = null; this.changed(); } else if (!this.S.away.includes(i)) this.hold(() => this.S.away.push(i)); }
@@ -42,6 +42,7 @@ export class Show {
   // ---- everything a phone can do. i: which player
   act(i, m) { const S = this.S, P = S.folks[i]; if (!P || !m) return;
     if (m.k === 'pause') return this.hold(() => { S.paused = !S.paused; });
+    if (m.k === 'music') { S.music = (S.music + 2) % 3; return this.changed(); }
     if (m.k === 'end') { if (S.phase === 'lobby') return; return this.again(); }
     if (this.held) return;
     if (m.k === 'skip') { if (['open', 'boardIntro', 'doodleIntro', 'deathIntro', 'gallery', 'offerIntro', 'plotIntro'].includes(S.phase)) { P.skip = S.n; if (this.humans.every(h => S.folks[h].skip === S.n)) this.end(); else this.changed(); } return; }
@@ -134,11 +135,11 @@ export class Show {
   slime(i) { this.line('slimed', { a: i }); this.S.clock = 0; this.S.loser = i; this.onEvent('slime'); this.go('slime', 7500); }
   end_slime() { this.line('winner', { a: 1 - this.S.loser }); this.onEvent('win'); this.go('winner', 0); }
   on_winner(i, m) { if (m.k === 'again') this.again(); }
-  again() { const S = this.S, folks = S.folks.map((p, i) => p && !S.away.includes(i) ? { id: p.id, name: p.name, look: p.look, score: 0, pie: [], streak: 0 } : null); this.S = { n: S.n, phase: 'lobby', until: 0, len: 0, folks, players: folks, mode: S.mode, play: 'versus', level: S.level, topics: S.topics, spoilers: S.spoilers, nums: S.nums, away: [], say: S.say }; this.line('lobby'); this.go('lobby', 0); }
+  again() { const S = this.S, folks = S.folks.map((p, i) => p && !S.away.includes(i) ? { id: p.id, name: p.name, look: p.look, score: 0, pie: [], streak: 0 } : null); this.S = { n: S.n, phase: 'lobby', until: 0, len: 0, folks, players: folks, mode: S.mode, play: 'versus', level: S.level, music: S.music, topics: S.topics, spoilers: S.spoilers, nums: S.nums, away: [], say: S.say }; this.line('lobby'); this.go('lobby', 0); }
 
   // ---- what one phone may see. Never the right answer, and never the other player's secret
   // who: which phone. i: its side. In a team the two phones share a side, and at tells them apart
-  view(who) { const S = this.S, i = this.side(who), at = S.play === 'team' ? who : i, me = S.folks[who], mate = S.folks[1 - who], p = S.players[i], o = S.players[1 - i], v = { key: S.phase + S.n, name: me.name, look: me.look, me: i, score: p.score, team: S.play, other: this.bot ? mate?.name : o?.name, held: S.paused ? 'pause' : S.away.length ? S.folks[S.away[0]].name : null, left: S.until ? S.until - (this.held ? this.heldAt : this.now) : 0, len: S.len, screen: 'watch', text: 'Look at the TV' };
+  view(who) { const S = this.S, i = this.side(who), at = S.play === 'team' ? who : i, me = S.folks[who], mate = S.folks[1 - who], p = S.players[i], o = S.players[1 - i], v = { key: S.phase + S.n, name: me.name, look: me.look, me: i, score: p.score, team: S.play, music: S.music, other: this.bot ? mate?.name : o?.name, held: S.paused ? 'pause' : S.away.length ? S.folks[S.away[0]].name : null, left: S.until ? S.until - (this.held ? this.heldAt : this.now) : 0, len: S.len, screen: 'watch', text: 'Look at the TV' };
     const D = S.doodle, q = S.q, extra = this.bonusView(i, v, who, mate); if (extra) return extra;
     switch (S.phase) {
       case 'lobby': return { ...v, key: 'lobby', screen: 'lobby', ready: S.folks.every(Boolean), mode: S.mode, level: S.level };
