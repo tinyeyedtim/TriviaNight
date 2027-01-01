@@ -32,7 +32,7 @@ export class Show {
     S.say = { who, mood, id: (S.say?.id || 0) + 1, text: t.replace(/\{(\w)\}/g, (_, k) => k === 'a' ? this.name(o.a) : k === 'b' ? this.name(o.b ?? (typeof o.a === 'string' ? '' : 1 - o.a)) : o[k]).replace(/^"?[a-z]/, c => c.toUpperCase()) }; }
   go(phase, ms, more = {}) { const S = this.S; Object.assign(S, more); S.phase = phase; S.n++; S.len = ms; S.until = ms ? this.now + ms : 0; this.plan(); this.onChange(S); }
   changed() { this.onChange(this.S); }
-  tick(now) { const S = this.S; this.now = now; if (this.held) return; if (this.bot) { this.botTick(); this.jaxDraws(); } this.fuse(); if (S.until && now >= S.until) this.end(); }
+  tick(now) { const S = this.S; this.now = now; if (this.held) return; if (this.bot) { this.botTick(); this.jaxDraws(); } this.fuse(); this.hintTick(); if (S.until && now >= S.until) this.end(); }
   // ---- stop and go on
   get held() { return !!(this.S.paused || this.S.away.length); }
   hold(change) { const was = this.held; change(); if (!was && this.held) this.heldAt = this.now; if (was && !this.held) { const d = this.now - this.heldAt; if (this.S.until) this.S.until += d; if (this.S.clock) this.S.clock += d; if (this.S.botAt) this.S.botAt += d; } this.changed(); }
