@@ -1,8 +1,8 @@
 // The phone screens of the newer games. phone.js hands over its tools in k.
-import { SHAPES, STATES, stateAt } from './where.js';
+import { SHAPES, STATES, stateAt } from './where.js'; import { mini } from './mini-phone.js';
 export const more = k => { const { $, ui, esc, btn, wire, buzz, send } = k; let picked = [];
   let look = null; const maskOf = m => `<div style="display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;margin-top:6px">${m.split(' ').map(w => `<span style="display:inline-flex;gap:3px">${[...w].map(c => /[A-Z_]/.test(c) ? `<b style="width:21px;height:28px;border-radius:4px;display:grid;place-items:center;font-size:20px;background:${c === '_' ? '#6b3fb0' : '#ffd12b'}">${c === '_' ? '' : c}</b>` : `<b>${esc(c)}</b>`).join('')}</span>`).join('')}</div>`;
-  return {
+  return { ...mini(k),
     // The Big Spin: a question with a way out, one big button, the letters, and a line to type the phrase
     spinask(f) { const V = k.V; if (!f) return; buzz(40); ui.innerHTML = `<div class="card" style="font-size:22px"><div style="font-size:16px;color:#6b3fb0">${esc(V.cat)}</div>${esc(V.q)}</div>${V.opts.map((t, i) => `<button class="bt a o${i}" data-o="${i}"><b>${'ABCD'[i]}</b>${esc(t)}</button>`).join('')}${btn('I can solve the phrase', { k: 'solve' }, 'mid go')}`; wire(); let sent = false; ui.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { if (sent) return; sent = true; buzz(20); b.classList.add('on'); ui.querySelectorAll('[data-o]').forEach(e => { if (e !== b) e.disabled = true; }); send({ k: 'answer', o: +b.dataset.o }); }); },
     spinner(f) { if (!f) return; buzz(60); ui.innerHTML = `<button class="bt go" style="flex:1;max-height:420px;font-size:84px;display:grid;place-items:center;text-align:center" id="sp">Spin!</button>`; $('#sp').onclick = () => { buzz(80); $('#sp').disabled = true; send({ k: 'spin' }); }; },
