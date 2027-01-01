@@ -1,9 +1,9 @@
 // The bonus rounds: Jax's Offer and Emoji Plot. Added to the Show in game.js. Nothing here draws.
 import { PUZZLES } from './puzzles.js';
 export const CASES = [1, 5, 10, 25, 50, 75, 100, 150, 200, 300, 400, 500, 750, 1000, 1250, 1500, 2000, 2500];
-export const PLOT = [500, 400, 300, 200, 100], BONUS = { offer: "Jax's Offer", emoji: 'Emoji Plot', bomb: 'Slime Bomb', order: 'Put It in Order', higher: 'Higher or Lower', map: 'Where the Heck Are We?' };
+export const PLOT = [500, 400, 300, 200, 100], BONUS = { offer: "Jax's Offer", emoji: 'Emoji Plot', bomb: 'Slime Bomb', order: 'Put It in Order', higher: 'Higher or Lower', map: 'Where the Heck Are We?', spin: 'The Big Spin' };
 // about how long each one takes. A surprise counts as four
-export const MINUTES = { offer: 6, emoji: 3, bomb: 3, order: 4, higher: 3, map: 4 }, minutes = L => L.reduce((s, b) => s + (MINUTES[b] || 4), 0);
+export const MINUTES = { offer: 6, emoji: 3, bomb: 3, order: 4, higher: 3, map: 4, spin: 6 }, minutes = L => L.reduce((s, b) => s + (MINUTES[b] || 4), 0);
 const S_name = (s, k) => s.S.play === 'team' ? s.S.folks[k].name : s.S.players[0].name;
 const plotId = p => 'plot/' + p.names[0];
 // the letters that help at the very end: the first one of every word, and a line for each of the others
@@ -11,7 +11,8 @@ export const clue = t => t.split(' ').map(w => { let first = true; return [...w]
 export const Bonus = {
   // ---- choosing one. "Surprise us" never gives the same one twice in a row, and leaves out Emoji Plot when the new puzzles are gone
   plotsLeft() { return PUZZLES.filter(p => !this.used.has(plotId(p))).length; },
-  bonusPick(off = []) { const last = this.said._bonus, L = Object.keys(BONUS).filter(k => !off.includes(k)).filter((k, _, A) => A.length === 1 || k !== 'emoji' || this.plotsLeft() >= 5), M = L.filter(k => k !== last); return this.one(M.length ? M : L); },
+  // The Big Spin stays special: a surprise is not often that one
+  bonusPick(off = []) { const last = this.said._bonus, rare = this.rand() < .6, L = Object.keys(BONUS).filter(k => !off.includes(k)).filter((k, _, A) => A.length === 1 || k !== 'emoji' || this.plotsLeft() >= 5), M0 = L.filter(k => k !== last), M1 = M0.filter(k => k !== 'spin' || !rare), M = M1.length ? M1 : M0; return this.one(M.length ? M : L); },
   toBonus(k) { this.said._bonus = k; this.S.clock = 0; k === 'emoji' ? this.toPlot() : k === 'offer' ? this.toOffer() : this['to_' + k](); },
   afterBonus() { this.S.game === 'show' ? this.nextBonus() : this.finish(); },
   nextBonus() { const S = this.S, b = this.bonuses[S.bonusAt || 0]; S.bonusAt = (S.bonusAt || 0) + 1; b ? this.toBonus(b) : this.toDeath(); },

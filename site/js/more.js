@@ -1,10 +1,10 @@
 // More games, added to the Show in game.js. Nothing here draws. Every game has: to_name, its phases, what a phone may see, and what Jax does.
-import { LISTS, far } from './lists.js'; import { Where } from './where.js';
+import { LISTS, far } from './lists.js'; import { Where } from './where.js'; import { Spin } from './spin.js';
 export const PUT = 100, ALL = 250, ROWS = 5, HIGH = 50, ROUNDWIN = 300, MISSES = 2;
 export const BOMBS = 3, BOOM = 500, PASS = 50;
 const SLOW = [[3600, 7600], [2500, 5600], [1700, 3700]];
 export const More = {
-  ...Where,
+  ...Where, ...Spin,
   // ---- Slime Bomb: answer right and it goes to the other side. Nobody knows how long the fuse is. The clock of the show is the fuse
   to_bomb() { const a = this.behind(); this.S.bomb = { k: 0, first: [a, 1 - a, this.one([0, 1])], hold: null, by: null, got: [0, 0], passes: 0 }; this.line('bomb'); this.go('bombIntro', 12000); },
   end_bombIntro() { this.nextBomb(); },
@@ -60,7 +60,7 @@ export const More = {
       case 'higherAsk': { const Q = H.list[H.r], l = LISTS[Q.l], t = S.play === 'team' ? S.tans : null, w = { ...v, screen: 'higher', q: l.q, up: l.up, down: l.down, a: l.items[Q.row[H.at]][0], b: l.items[Q.row[H.at + 1]][0], mine: this.bot ? S.tans[who] : H.ans[i] === null ? null : +H.ans[i] }; if (t && S.split) return { ...w, key: v.key + 'split' + t, theirs: t[1 - who], other: mate.name }; return { ...w, wait: w.mine !== null && mate && S.play === 'team' ? mate.name : '' }; }
       case 'higherShow': return { ...v, text: H.ok[i] ? `Right! ${HIGH} points` : H.miss[i] >= MISSES ? 'Wrong. That was your last one' : 'Wrong. One more and the round is gone', good: H.ok[i] };
       case 'higherRound': return { ...v, text: H.won === i ? `You take the round! ${ROUNDWIN} points` : `${o.name} takes the round`, good: H.won === i };
-      default: return this.whereView(i, v, who, mate); } },
+      default: return this.whereView(i, v, who, mate) || this.spinView(i, v, who, mate); } },
 
   // ---- what Jax does. at: after how long, and what
   morePlan(at, pick) { const S = this.S, B = S.bomb; switch (S.phase) {
@@ -68,5 +68,5 @@ export const More = {
     // he knows more or less where things go, and sometimes two of them change places
     case 'orderPlay': { const p = this.solved(), slips = [2.6, 1.5, .6][S.level]; for (let k = 0; k < 5; k++) if (this.rand() < slips / 5) { const a = Math.floor(this.rand() * 4); [p[a], p[a + 1]] = [p[a + 1], p[a]]; } at(this.between([12000, 26000]), { k: 'order', p }); break; }
     case 'higherAsk': { const up = this.isUp(); at(this.between([2200, 6500]), { k: 'hl', up: this.rand() < [.64, .76, .88][S.level] ? up : !up }); break; }
-    default: this.whereJax(at); } },
+    default: this.whereJax(at); this.spinJax(at, pick); } },
 };
