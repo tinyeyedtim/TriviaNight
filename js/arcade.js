@@ -3,7 +3,7 @@
 import { HOLES, TOP, putt, plan, launch, slide, sheetOut, count, bestThrow, run, HOG, HOUSE } from './greens.js';
 export const GREENS = 3, MOST = 6, STROKES = [0, 600, 400, 300, 200, 150, 100], ENDS = 2, STONES = 3, ROCK = 250, WIN = 500, AIR = { goal: 200, to: 3, W: 600, H: 280, puck: 27, mal: 46, mouth: 108 }, PONG = { point: 100, to: 5, reach: .3, end: 1.12 }, HOCKEY = { goal: 300, to: 3, W: 620, H: 280, line: 520, mouth: 64, corner: 130, crease: 490 };
 // phases where the picture never stands still
-export const FAST = ['golfAim', 'golfRoll', 'curlAim', 'curlSlide', 'curlCount', 'airDrop', 'airPlay', 'airGoal', 'pongServe', 'pongPlay', 'pongPoint', 'hockeyFace', 'hockeyPlay', 'hockeyGoal'];
+export const FAST = ['golfAim', 'golfRoll', 'curlAim', 'curlSlide', 'curlCount', 'airDrop', 'airPlay', 'airGoal', 'pongServe', 'pongPlay', 'pongPoint', 'hockeyFace', 'hockeyPlay', 'hockeyGoal', 'bowlAim', 'bowlRoll', 'bowlShow', 'towerPick', 'towerPull', 'towerPut', 'towerDrop', 'towerFall', 'zoomLook', 'zoomShow'];
 const cap = (v, a, b) => Math.max(a, Math.min(b, v)), num = (v, a, b, d = 0) => Number.isFinite(v) ? cap(v, a, b) : d, r0 = Math.round;
 export const Arcade = {
   since() { const S = this.S; return S.until ? Math.max(0, (this.held ? this.heldAt : this.now) - (S.until - S.len)) / 1000 : 0; },
@@ -16,7 +16,7 @@ export const Arcade = {
   won(i, kind, next) { const S = this.S; S.clock = 0; if (i !== null) { this.score(i, WIN); this.line(kind, { a: i }); this.onEvent('cash'); } else { this.quiet(); this.onEvent('nobody'); } this.go(next, 8000); },
 
   // ---- mini golf: three holes, one putt each in turn
-  to_golf() { this.S.golf = { list: this.unseen(GREENS, 'golf/', HOLES), k: -1, first: this.behind() }; this.line('golf'); this.go('golfIntro', 14000); },
+  to_golf() { this.S.golf = { list: this.unseen(this.few(GREENS, 1), 'golf/', HOLES), k: -1, first: this.behind() }; this.line('golf'); this.go('golfIntro', 14000); },
   end_golfIntro() { this.nextGreen(); },
   nextGreen() { const G = this.S.golf; if (++G.k >= G.list.length) return this.afterBonus(); const H = HOLES[G.list[G.k]]; Object.assign(G, { at: [H.tee.slice(), H.tee.slice()], n: [0, 0], in: [false, false], who: (G.first + G.k) % 2, t0: 0, roll: null, got: [0, 0] }); this.quiet(); this.toAim(); },
   toAim() { const G = this.S.golf; G.aim = { a: 0, p: 0 }; G.roll = null; this.go('golfAim', 30000); },
@@ -32,7 +32,7 @@ export const Arcade = {
   // ---- curling: two ends, three stones each
   to_curl() { this.S.curl = { end: -1, first: 1 - this.behind(), total: [0, 0] }; this.line('curl'); this.go('curlIntro', 14000); },
   end_curlIntro() { this.nextEnd(); },
-  nextEnd() { const C = this.S.curl; if (++C.end >= ENDS) return this.afterBonus(); Object.assign(C, { k: 0, L: [], who: C.first, rub: 0, res: null }); this.quiet(); this.toThrow(); },
+  nextEnd() { const C = this.S.curl; if (++C.end >= this.few(ENDS, 1)) return this.afterBonus(); Object.assign(C, { k: 0, L: [], who: C.first, rub: 0, res: null }); this.quiet(); this.toThrow(); },
   toThrow() { const C = this.S.curl; C.who = (C.first + C.k) % 2; C.aim = { a: 0, p: 0, w: 1 }; C.rub = 0; this.go('curlAim', 30000); },
   thrower() { const C = this.S.curl; return this.turnOf(C.who, (C.k >> 1) + C.end); },
   on_curlAim(i, m) { const C = this.S.curl; if (i !== C.who || !(this.bot && i) && this.by !== this.thrower() || m.k !== 'aim' && m.k !== 'hit') return; C.aim = { a: num(m.a, -.3, .3), p: num(m.p, 0, 1), w: [-1, 0, 1].includes(m.w) ? m.w : C.aim.w }; if (m.k === 'hit') this.throw_(); },
@@ -40,7 +40,7 @@ export const Arcade = {
   throw_() { const C = this.S.curl, { a, p, w } = C.aim; C.L.forEach(s => { s.live = false; }); C.L.push({ ...launch(a, p, w), i: C.who, live: true }); C.rub = 0; C.want = null; C.look = 0; this.extra = 0; this.onEvent('slide'); this.go('curlSlide', 20000); },
   on_curlSlide(i, m) { const C = this.S.curl; if (i === C.who && m.k === 'rub' && !(this.bot && i)) C.rub = Math.min(1, C.rub + num(m.v, 0, .5)); },
   step_curlSlide(dt) { const C = this.S.curl, s = C.L.find(q => q.live); if (this.bot && C.who === 1 && s) { C.look -= dt; if (C.look <= 0) { C.look = .3; const end = run([{ ...s }])[0]; C.rub = this.S.level && C.aim.p < .6 && (!end || end.x < HOUSE - 3) ? [0, .5, .85][this.S.level] : 0; } } else C.rub = Math.max(0, C.rub - dt * 1.6); const b = slide(C.L, dt, C.rub); if (b > 1) this.onEvent('clack', Math.min(1, b / 9)); for (let k = C.L.length; k--;) if (sheetOut(C.L[k])) C.L.splice(k, 1); if (!C.L.some(q => q.vx || q.vy)) this.end(); },
-  end_curlSlide() { const C = this.S.curl, had = C.L.length; C.L.forEach(s => { s.vx = s.vy = 0; s.live = false; }); C.L = C.L.filter(s => s.x > HOG); if (C.L.length < had) this.onEvent('nobody'); C.rub = 0; if (++C.k < STONES * 2) return this.toThrow(); const r = C.res = count(C.L); if (r.i !== null) { this.score(r.i, r.n * ROCK); C.total[r.i] += r.n; C.first = r.i; this.line('curlend', { a: r.i, n: r.n }); this.onEvent('right'); } else { this.quiet(); this.onEvent('nobody'); } this.go('curlCount', 7500); },
+  end_curlSlide() { const C = this.S.curl, had = C.L.length; C.L.forEach(s => { s.vx = s.vy = 0; s.live = false; }); C.L = C.L.filter(s => s.x > HOG); if (C.L.length < had) this.onEvent('nobody'); C.rub = 0; if (++C.k < this.few(STONES, 2) * 2) return this.toThrow(); const r = C.res = count(C.L); if (r.i !== null) { this.score(r.i, r.n * ROCK); C.total[r.i] += r.n; C.first = r.i; this.line('curlend', { a: r.i, n: r.n }); this.onEvent('right'); } else { this.quiet(); this.onEvent('nobody'); } this.go('curlCount', 7500); },
   end_curlCount() { this.nextEnd(); },
 
   // ---- air hockey: first to three
@@ -59,7 +59,7 @@ export const Arcade = {
     if (Math.abs(p.x) > W) { if (Math.abs(p.y) < AIR.mouth - 8) { if (Math.abs(p.x) > AIR.W + AIR.puck) return this.airGoal(p.x > 0 ? 0 : 1); } else { p.x = Math.sign(p.x) * W; if (p.vx * p.x > 0) { p.vx *= -.9; if (Math.abs(p.vx) > 120) this.onEvent('knock'); } } }
     // nobody can sit on the puck, and it never gets stuck in the middle
     const h = p.x > 0 ? 1 : -1; A.stay = h === A.h ? A.stay + dt : 0; A.h = h; if (A.stay > 8) { A.stay = 0; A.p = { x: h * -170, y: 0, vx: 0, vy: 0 }; this.onEvent('nobody'); } if (Math.abs(p.x) < 40 && sp < 40) p.vx += h * 60 * dt; },
-  airGoal(i) { const A = this.S.air; A.g[i]++; A.last = 1 - i; this.score(i, AIR.goal); this.onEvent('horn'); if (A.g[i] >= AIR.to) return this.won(i, 'airwon', 'airEnd'); this.line('airgoal', { a: i }); this.go('airGoal', 2600); },
+  airGoal(i) { const A = this.S.air; A.g[i]++; A.last = 1 - i; this.score(i, AIR.goal); this.onEvent('horn'); if (A.g[i] >= this.few(AIR.to, 1)) return this.won(i, 'airwon', 'airEnd'); this.line('airgoal', { a: i }); this.go('airGoal', 2600); },
   end_airGoal() { this.airDrop(); }, end_airEnd() { this.afterBonus(); },
 
   // ---- ping pong: first to five. x is along the table, y across, z up
@@ -80,9 +80,9 @@ export const Arcade = {
     for (let k = 0; k < 30; k++) { T = Math.abs(xl - x0) / v; vz = G * T / 2 - z0 / T; const tn = Math.abs(x0) / v; if (z0 + vz * tn - G * tn * tn / 2 > .17) break; v *= .95; } const s = -cap(vy, -5, 5) * .16; Object.assign(b, { z: z0, vx: d * v, vz, s, vy: (yl - b.y) / T, down: 0 }); P.rally++; P.turn[i]++; P.to = 1 - i; P.smash = sw > .6; this.onEvent(P.smash ? 'smash' : 'pong'); if (this.bot && P.to === 1) { const T2 = (PONG.end - Math.abs(xl)) / v, e = [.5, .28, .19][L] * (.5 + P.rally * .05 + sw * .5) * (this.rand() + this.rand() - 1); P.guess = yl + b.vy * T2 + s * .5 * T2 * T2 * 6 + e * 1.5; } },
   step_pongPlay(dt) { const P = this.S.pong, b = P.b; this.pads(dt); const was = b.x; b.x += b.vx * dt; b.y += b.vy * dt; b.vz -= 3.4 * dt; b.z += b.vz * dt; if (b.down) b.vy += b.s * 6 * dt; if (b.z < 0 && Math.abs(b.x) < 1.02 && !b.down && b.vz < 0) { if (Math.abs(b.y) > 1.02) return this.pongPoint(P.to, 'out'); b.z = 0; b.vz *= -.86; b.down = 1; this.onEvent('tap'); }
     const e = PONG.end * (b.vx > 0 ? 1 : -1); if ((was - e) * (b.x - e) <= 0 && was !== b.x) { const i = b.vx > 0 ? 1 : 0, q = this.hand(i); if (!b.down) return this.pongPoint(i, 'out'); if (Math.abs(q.y - b.y) <= this.reach() + .05) this.stroke(i); else return this.pongPoint(1 - i, 'miss'); } },
-  pongPoint(i, why) { const P = this.S.pong; P.g[i]++; P.over = { i, why, rally: P.rally }; this.score(i, PONG.point); this.onEvent('right', i); if (P.g[i] >= PONG.to) { this.go('pongPoint', 1500); P.last = i; return; } if (P.rally > 9) this.line('ponglong', { n: P.rally }); this.go('pongPoint', 2000); },
+  pongPoint(i, why) { const P = this.S.pong; P.g[i]++; P.over = { i, why, rally: P.rally }; this.score(i, PONG.point); this.onEvent('right', i); if (P.g[i] >= this.few(PONG.to, 3)) { this.go('pongPoint', 1500); P.last = i; return; } if (P.rally > 9) this.line('ponglong', { n: P.rally }); this.go('pongPoint', 2000); },
   step_pongPoint(dt) { const P = this.S.pong, b = P.b; this.pads(dt); b.x += b.vx * dt; b.y += b.vy * dt; b.vz -= 3.4 * dt; b.z += b.vz * dt; if (b.z < -.55) { b.z = -.55; b.vz *= -.6; } },
-  end_pongPoint() { const P = this.S.pong, i = P.g.findIndex(n => n >= PONG.to); if (i >= 0) return this.won(i, 'pongwon', 'pongEnd'); this.pongServe(); }, end_pongEnd() { this.afterBonus(); },
+  end_pongPoint() { const P = this.S.pong, i = P.g.findIndex(n => n >= this.few(PONG.to, 3)); if (i >= 0) return this.won(i, 'pongwon', 'pongEnd'); this.pongServe(); }, end_pongEnd() { this.afterBonus(); },
 
   // ---- hockey: two skaters and a goalie each. Alone it is first to three, as a bonus round the next goal wins
   to_hockey() { this.S.hockey = { g: [0, 0], to: this.S.game === 'hockey' ? HOCKEY.to : 1, s: [], gl: [0, 1].map(() => ({ y: 0, ty: 0, hand: 0 })), p: { x: 0, y: 0, vx: 0, vy: 0 }, own: null, ctl: [0, 0], gold: false }; this.lineUp(); this.line('hockey'); this.go('hockeyIntro', 15000); },
@@ -122,7 +122,7 @@ export const Arcade = {
   end_hockeyGoal() { const K = this.S.hockey; if (K.g[K.by] >= K.to) return this.won(K.by, 'hockeywon', 'hockeyEnd'); this.face(); }, end_hockeyEnd() { this.afterBonus(); },
 
   // everything that moves, as plain numbers: for the picture, and for another TV
-  snap() { const S = this.S, p = S.phase; if (p.startsWith('golf')) return [S.golf.aim?.a || 0, S.golf.aim?.p || 0]; if (p.startsWith('curl')) return [S.curl.aim?.a || 0, S.curl.aim?.p || 0, S.curl.aim?.w || 0, S.curl.rub || 0, ...S.curl.L.flatMap(s => [s.i, s.x, s.y])]; if (p.startsWith('air')) return [S.air.p.x, S.air.p.y, ...S.air.m.flatMap(m => [m.x, m.y])]; if (p.startsWith('pong')) { const b = S.pong.b; return [b.x, b.y, b.z, ...S.pong.pad.map(q => q.y)]; } const K = S.hockey; return [K.p.x, K.p.y, K.gl[0].y, K.gl[1].y, ...K.s.flatMap(s => [s.x, s.y, s.fx, s.fy])]; },
+  snap() { const S = this.S, p = S.phase; if (p.startsWith('bowl')) return this.bowlSnap(); if (p.startsWith('tower')) return this.towerSnap(); if (p.startsWith('zoom') || p.startsWith('street')) return []; if (p.startsWith('golf')) return [S.golf.aim?.a || 0, S.golf.aim?.p || 0]; if (p.startsWith('curl')) return [S.curl.aim?.a || 0, S.curl.aim?.p || 0, S.curl.aim?.w || 0, S.curl.rub || 0, ...S.curl.L.flatMap(s => [s.i, s.x, s.y])]; if (p.startsWith('air')) return [S.air.p.x, S.air.p.y, ...S.air.m.flatMap(m => [m.x, m.y])]; if (p.startsWith('pong')) { const b = S.pong.b; return [b.x, b.y, b.z, ...S.pong.pad.map(q => q.y)]; } const K = S.hockey; return [K.p.x, K.p.y, K.gl[0].y, K.gl[1].y, ...K.s.flatMap(s => [s.x, s.y, s.fx, s.fy])]; },
 
   // ---- what a phone may see
   arcadeView(i, v, who) { const S = this.S, p = S.phase, o = S.players[1 - i], watch = (text, good) => ({ ...v, text, good }), intro = text => ({ ...v, screen: 'skip', did: S.folks[who].skip === S.n, text }), G = S.golf, C = S.curl, A = S.air, P = S.pong, K = S.hockey, end = (g, pts) => watch(g[i] === g[1 - i] ? 'A draw' : g[i] > g[1 - i] ? `You win ${g[i]} to ${g[1 - i]}! ${g[i] * pts + WIN} points` : `${o.name} wins ${g[1 - i]} to ${g[i]}`, g[i] > g[1 - i]);

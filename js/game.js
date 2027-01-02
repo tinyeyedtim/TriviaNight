@@ -7,7 +7,7 @@ import { Jax, DRAWINGS } from './jax.js';
 import { More } from './more.js';
 import { Own } from './own.js';
 // what you can play: the whole show, or one game by itself
-export const GAMES = { show: 'The full show', own: 'Your own show', board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', ...BONUS };
+export const GAMES = { show: 'The full show', own: 'Your own show', board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', street: 'Black Dog Board Game', ...BONUS };
 // these do not use channels, so by themselves they start right away
 export const NO_CHANNELS = ['emoji', 'order', 'higher', 'map', ...MINIS];
 // channels about one story or one star have a much harder Board. The broad ones (sports, movies, history) keep the normal one
@@ -33,7 +33,7 @@ export class Show {
     S.say = { who, mood, id: (S.say?.id || 0) + 1, text: t.replace(/\{(\w)\}/g, (_, k) => k === 'a' ? this.name(o.a) : k === 'b' ? this.name(o.b ?? (typeof o.a === 'string' ? '' : 1 - o.a)) : o[k]).replace(/^"?[a-z]/, c => c.toUpperCase()) }; }
   go(phase, ms, more = {}) { const S = this.S; Object.assign(S, more); S.phase = phase; S.n++; S.len = ms; S.until = ms ? this.now + ms : 0; this.plan(); this.onChange(S); }
   changed() { this.onChange(this.S); }
-  tick(now) { const S = this.S; this.now = now; if (this.held) return; if (S.race && S.phase === 'boardBuzz' && now >= S.race.at) this.buzzIn(); if (this.bot) { this.botTick(); this.jaxDraws(); } this.fast(); this.fuse(); this.hintTick(); this.flips(); if (S.until && now >= S.until) this.end(); }
+  tick(now) { const S = this.S; this.now = now; if (this.held) return; if (S.race && S.phase === 'boardBuzz' && now >= S.race.at) this.buzzIn(); if (this.bot) { this.botTick(); this.jaxDraws(); } this.fast(); this.fuse(); this.hintTick(); this.flips(); this.huntTick(); this.boneTick(); if (S.until && now >= S.until) this.end(); }
   // ---- stop and go on
   get held() { return !!(this.S.paused || this.S.away.length); }
   hold(change) { const was = this.held; change(); if (!was && this.held) this.heldAt = this.now; if (was && !this.held) { const d = this.now - this.heldAt; if (this.S.until) this.S.until += d; if (this.S.clock) this.S.clock += d; if (this.S.botAt) this.S.botAt += d; } this.changed(); }
@@ -92,7 +92,7 @@ export class Show {
   // ---- 1. The Board
   end() { const f = this['end_' + this.S.phase]; if (f) f.call(this); }
   end_open() { this.S.own ? this.startOwn() : this.startGame(); }
-  startGame() { const g = this.S.game; if (g === 'show') this.closeRound('board'); if (g === 'doodle') return this.toDoodle(); if (g === 'death') return this.toDeath(); if (Object.hasOwn(BONUS, g)) return this.toBonus(g); this.line('board'); this.go('boardIntro', 11000); }
+  startGame() { const g = this.S.game; if (g === 'show') this.closeRound('board'); if (g === 'doodle') return this.toDoodle(); if (g === 'death') return this.toDeath(); if (g === 'street') return this.to_street(); if (Object.hasOwn(BONUS, g)) return this.toBonus(g); this.line('board'); this.go('boardIntro', 11000); }
   end_boardIntro() { this.S.clock = this.now + ROUND; this.S.turn = this.behind(); this.toPick(); }
   toPick() { const S = this.S; if (!S.board.some(c => c.cells.some(Boolean)) || this.now >= S.clock) return S.game === 'board' ? this.finish() : this.toDoodle(); this.quiet(); this.go('boardPick', 15000, { q: null, who: null, result: null }); }
   on_boardPick(i, m) { if (m.k === 'pick' && i === this.S.turn && this.S.board[m.c]?.cells[m.r]) this.pick(m.c, m.r); }
@@ -156,7 +156,7 @@ export class Show {
 
   // ---- what one phone may see. Never the right answer, and never the other player's secret
   // who: which phone. i: its side. In a team the two phones share a side, and at tells them apart
-  view(who) { const S = this.S, i = this.side(who), at = this.crew ? who : i, me = S.folks[who], mate = this.mateOf(who), p = S.players[i], o = S.players[1 - i], v = { key: S.phase + S.n, name: me.name, look: me.look, me: i, score: p.score, team: S.play, music: S.music, other: this.bot ? mate?.name : S.play === 'teams' ? 'the others' : o?.name, held: S.paused ? 'pause' : S.away.length ? S.folks[S.away[0]].name : null, left: S.until ? S.until - (this.held ? this.heldAt : this.now) : 0, len: S.len, screen: 'watch', text: 'Look at the TV' };
+  view(who) { const S = this.S, i = this.side(who), at = this.crew ? who : i, me = S.folks[who], mate = this.mateOf(who), p = S.players[i], o = S.players[1 - i], v = { key: S.phase + S.n, name: me.name, look: me.look, me: i, score: p.score, money: S.game === 'street' && !S.sub && !!S.street, team: S.play, music: S.music, other: this.bot ? mate?.name : S.play === 'teams' ? 'the others' : o?.name, held: S.paused ? 'pause' : S.away.length ? S.folks[S.away[0]].name : null, left: S.until ? S.until - (this.held ? this.heldAt : this.now) : 0, len: S.len, screen: 'watch', text: 'Look at the TV' };
     const D = S.doodle, q = S.q, extra = this.ownView(i, v, who) || this.bonusView(i, v, who, mate) || this.moreView(i, v, who, mate); if (extra) return extra;
     switch (S.phase) {
       case 'lobby': return { ...v, key: 'lobby', screen: 'lobby', peek: !!S.peek, n: this.humans.length, fair: this.fair, crews: [0, 1].map(t => S.folks.filter(p => p?.team === t).map(p => p.name)), team_: me.team, duo: S.duo, ready: this.humans.length > 1, mode: S.mode, level: S.level };

@@ -1,14 +1,14 @@
 // More games, added to the Show in game.js. Nothing here draws. Every game has: to_name, its phases, what a phone may see, and what Jax does.
-import { LISTS, far } from './lists.js'; import { Where } from './where.js'; import { Spin } from './spin.js'; import { Minis } from './minis.js'; import { Arcade } from './arcade.js';
+import { LISTS, far } from './lists.js'; import { Where } from './where.js'; import { Spin } from './spin.js'; import { Minis } from './minis.js'; import { Arcade } from './arcade.js'; import { UhOh } from './uhoh.js'; import { Dice } from './dice.js'; import { Hunt } from './hunt.js'; import { Partner } from './partner.js'; import { Alley } from './alley.js'; import { Tower } from './tower.js'; import { Zoom } from './zoom.js'; import { Bone } from './bone.js'; import { Street } from './street.js';
 export const PUT = 100, ALL = 250, ROWS = 5, HIGH = 50, ROUNDWIN = 300, MISSES = 2;
 export const BOMBS = 3, BOOM = 500, PASS = 50;
 const SLOW = [[3600, 7600], [2500, 5600], [1700, 3700]];
 export const More = {
-  ...Where, ...Spin, ...Minis, ...Arcade,
+  ...Where, ...Spin, ...Minis, ...Arcade, ...UhOh, ...Dice, ...Hunt, ...Partner, ...Alley, ...Tower, ...Zoom, ...Bone, ...Street,
   // ---- Slime Bomb: answer right and it goes to the other side. Nobody knows how long the fuse is. The clock of the show is the fuse
   to_bomb() { const a = this.behind(); this.S.bomb = { k: 0, first: [a, 1 - a, this.one([0, 1])], hold: null, by: null, got: [0, 0], passes: 0 }; this.line('bomb'); this.go('bombIntro', 12000); },
   end_bombIntro() { this.nextBomb(); },
-  nextBomb() { const S = this.S, B = S.bomb; if (B.k >= BOMBS) { S.clock = 0; return this.afterBonus(); } B.hold = null; B.passes = 0; this.quiet(); S.clock = this.now + this.between([30000, 56000]); this.toHold(B.first[B.k++]); },
+  nextBomb() { const S = this.S, B = S.bomb; if (B.k >= this.few(BOMBS, 1)) { S.clock = 0; return this.afterBonus(); } B.hold = null; B.passes = 0; this.quiet(); S.clock = this.now + this.between([30000, 56000]); this.toHold(B.first[B.k++]); },
   // in a team the bomb goes to the two people in turns
   toHold(i, same) { const B = this.S.bomb, H = this.humans; if (!same) { B.hold = i; if (this.bot && i === 0) B.by = H.find(h => h !== B.by) ?? H[0]; } const q = this.nextQ((q, id) => q[0] < 3 && q[1].length < 76); this.go('bombHold', 0, { q: { ...q, opts: this.shuffle(q.opts) } }); },
   on_bombHold(i, m) { const S = this.S, B = S.bomb; if (m.k !== 'answer' || i !== B.hold || !S.q.opts[m.o] || this.bot && i === 0 && this.by !== B.by) return; if (S.q.opts[m.o] === S.q.right) { this.score(i, PASS); B.passes++; this.onEvent('pass', 1 - i); return this.toHold(1 - i); } this.onEvent('wrong', i); this.go('bombStuck', 2200); },
@@ -23,7 +23,7 @@ export const More = {
   draw(k, size) { const l = LISTS[k], out = []; for (const i of this.shuffle(l.items.map((_, j) => j))) { if (out.every(j => far(l, l.items[i][1], l.items[j][1]))) out.push(i); if (out.length === size) return out; } return null; },
 
   // ---- Put It in Order: five things, both at once. In a team one of you taps, in turns
-  to_order() { this.S.order = { list: this.lists(ROWS, 5).map(l => ({ l, row: this.draw(l, 5) })), k: -1, said: [null, null], got: [0, 0], all: [false, false] }; this.line('order'); this.go('orderIntro', 12000); },
+  to_order() { this.S.order = { list: this.lists(this.few(ROWS, 1), 5).map(l => ({ l, row: this.draw(l, 5) })), k: -1, said: [null, null], got: [0, 0], all: [false, false] }; this.line('order'); this.go('orderIntro', 12000); },
   end_orderIntro() { this.nextOrder(); },
   nextOrder() { const O = this.S.order; if (++O.k >= O.list.length) return this.afterBonus(); O.said = [null, null]; O.draft = [[], []]; O.by = this.bot ? this.humans[O.k % this.humans.length] : null; O.sol = null; this.quiet(); this.onEvent('pick'); this.go('orderPlay', 40000); },
   on_orderPlay(i, m) { const O = this.S.order, p = m.p; if (!['order', 'draft'].includes(m.k) || O.said[i] || this.bot && i === 0 && this.by !== O.by || !Array.isArray(p) || p.length > 5 || new Set(p).size !== p.length || p.some(v => ![0, 1, 2, 3, 4].includes(v))) return; if (m.k === 'draft') { O.draft[i] = p.slice(); return; } if (p.length < 5) return; O.said[i] = p.slice(); this.onEvent('lock'); if (O.said.every(Boolean)) this.end(); else this.changed(); },
@@ -37,7 +37,7 @@ export const More = {
   // next to each other they must be far enough apart, but not all of them
   longest(k) { const l = LISTS[k]; let best = []; for (let t = 0; t < 30; t++) { const left = this.shuffle(l.items.map((_, j) => j)), row = [left.pop()]; for (;;) { const at = left.findIndex(j => far(l, l.items[j][1], l.items[row.at(-1)][1])); if (at < 0) break; row.push(left.splice(at, 1)[0]); } if (row.length > best.length) best = row; } return best; },
   end_higherIntro() { this.nextRow(); },
-  nextRow() { const H = this.S.higher; if (Math.max(...H.wins) >= 2 || ++H.r >= 3) return this.afterBonus(); Object.assign(H, { at: 0, miss: [0, 0], time: [0, 0], won: null }); this.askHigher(); },
+  nextRow() { const H = this.S.higher; if (Math.max(...H.wins) >= this.few(2, 1) || ++H.r >= 3) return this.afterBonus(); Object.assign(H, { at: 0, miss: [0, 0], time: [0, 0], won: null }); this.askHigher(); },
   askHigher() { const S = this.S; S.higher.ans = [null, null]; S.higher.ok = [null, null]; S.tans = [null, null]; S.split = false; this.quiet(); this.onEvent('pick'); this.go('higherAsk', S.higher.at ? 10000 : 14000); },
   isUp() { const H = this.S.higher, R = H.list[H.r], I = LISTS[R.l].items; return I[R.row[H.at + 1]][1] > I[R.row[H.at]][1]; },
   on_higherAsk(i, m) { const S = this.S, H = S.higher; if (m.k !== 'hl' || H.ans[i] !== null) return; let up = m.up === true; if (this.bot && i === 0) { const r = this.agree(up ? 1 : 0); if (r === null) return; up = r === 1; } H.ans[i] = up; H.time[i] += this.now - (S.until - S.len); this.onEvent('lock'); if (H.ans.every(a => a !== null)) this.end(); else this.changed(); },
@@ -60,7 +60,7 @@ export const More = {
       case 'higherAsk': { const Q = H.list[H.r], l = LISTS[Q.l], t = S.play === 'team' ? S.tans : null, w = { ...v, screen: 'higher', q: l.q, up: l.up, down: l.down, a: l.items[Q.row[H.at]][0], b: l.items[Q.row[H.at + 1]][0], mine: this.bot ? S.tans[who] : H.ans[i] === null ? null : +H.ans[i] }; if (t && S.split) return { ...w, key: v.key + 'split' + t, theirs: t[1 - who], other: mate.name }; return { ...w, wait: w.mine !== null && mate && S.play === 'team' ? mate.name : '' }; }
       case 'higherShow': return { ...v, text: H.ok[i] ? `Right! ${HIGH} points` : H.miss[i] >= MISSES ? 'Wrong. That was your last one' : 'Wrong. One more and the round is gone', good: H.ok[i] };
       case 'higherRound': return { ...v, text: H.won === i ? `You take the round! ${ROUNDWIN} points` : `${o.name} takes the round`, good: H.won === i };
-      default: return this.whereView(i, v, who, mate) || this.spinView(i, v, who, mate) || this.miniView(i, v, who) || this.arcadeView(i, v, who); } },
+      default: return this.whereView(i, v, who, mate) || this.spinView(i, v, who, mate) || this.miniView(i, v, who) || this.arcadeView(i, v, who) || this.uhohView(i, v, who) || this.diceView(i, v, who) || this.huntView(i, v, who) || this.partnerView(i, v, who) || this.bowlView(i, v, who) || this.towerView(i, v, who) || this.zoomView(i, v, who) || this.boneView(i, v, who) || this.streetView(i, v, who); } },
 
   // ---- what Jax does. at: after how long, and what
   morePlan(at, pick) { const S = this.S, B = S.bomb; switch (S.phase) {
@@ -68,5 +68,5 @@ export const More = {
     // he knows more or less where things go, and sometimes two of them change places
     case 'orderPlay': { const p = this.solved(), slips = [2.6, 1.5, .6][S.level]; for (let k = 0; k < 5; k++) if (this.rand() < slips / 5) { const a = Math.floor(this.rand() * 4); [p[a], p[a + 1]] = [p[a + 1], p[a]]; } at(this.between([12000, 26000]), { k: 'order', p }); break; }
     case 'higherAsk': { const up = this.isUp(); at(this.between([2200, 6500]), { k: 'hl', up: this.rand() < [.64, .76, .88][S.level] ? up : !up }); break; }
-    default: this.whereJax(at); this.spinJax(at, pick); this.miniJax(at); this.arcadeJax(at); } },
+    default: this.whereJax(at); this.spinJax(at, pick); this.miniJax(at); this.arcadeJax(at); this.uhohJax(at); this.diceJax(at); this.bowlJax(at); this.towerJax(at); this.zoomJax(at); this.streetJax(at, pick); } },
 };
