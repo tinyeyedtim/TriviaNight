@@ -1,6 +1,6 @@
 // The Rivalry Board: every finished game is one small line. Two lists can always be put together, so the TV and the phones keep each other up to date. Nothing here draws.
 import { MINIS, TRIVIA } from './bonus.js';
-export const KEEP = 3000; const DOGS = ['~jax', '~dogs'], GAMES = ['show', 'own', 'board', 'doodle', 'death', ...TRIVIA, ...MINIS];
+export const KEEP = 3000; const DOGS = ['~jax', '~dogs'], GAMES = ['show', 'own', 'board', 'doodle', 'death', 'street', ...TRIVIA, ...MINIS];
 const key = n => String(n).trim().toLowerCase(), side = L => L.map(key).sort().join('+');
 const people = L => Array.isArray(L) && L.length > 0 && L.length < 3 && L.every(n => typeof n === 'string' && n.length > 0 && n.length < 14);
 export const good = e => !!e && typeof e === 'object' && typeof e.i === 'string' && /^[a-z0-9]{6,16}$/.test(e.i) && Number.isFinite(e.t) && e.t > 0 && GAMES.includes(e.g) && people(e.a) && people(e.b) && !e.a.some(n => n.startsWith('~')) && (DOGS.includes(e.b[0]) ? e.b.length === 1 : !e.b.some(n => n.startsWith('~'))) && (e.w === 0 || e.w === 1);

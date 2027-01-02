@@ -1,11 +1,11 @@
 // The bonus rounds: Jax's Offer and Emoji Plot. Added to the Show in game.js. Nothing here draws.
 import { PUZZLES } from './puzzles.js';
 export const CASES = [1, 5, 10, 25, 50, 75, 100, 150, 200, 300, 400, 500, 750, 1000, 1250, 1500, 2000, 2500];
-export const PLOT = [500, 400, 300, 200, 100], BONUS = { offer: "Jax's Offer", emoji: 'Emoji Plot', bomb: 'Slime Bomb', order: 'Put It in Order', higher: 'Higher or Lower', map: 'Where the Heck Are We?', spin: 'The Big Spin', wave: 'Brain Waves', hue: 'Name That Color', ships: 'Sink the Boats', goof: 'Who Is That Goof?', golf: 'Mini Golf', curl: 'Curling', air: 'Air Hockey', pong: 'Ping Pong', hockey: 'Hockey Like It’s 1994' };
+export const PLOT = [500, 400, 300, 200, 100], BONUS = { offer: "Jax's Offer", emoji: 'Emoji Plot', bomb: 'Slime Bomb', order: 'Put It in Order', higher: 'Higher or Lower', map: 'Where the Heck Are We?', spin: 'The Big Spin', wave: 'Brain Waves', hue: 'Name That Color', ships: 'Sink the Boats', goof: 'Who Is That Goof?', golf: 'Mini Golf', curl: 'Curling', air: 'Air Hockey', pong: 'Ping Pong', hockey: 'Hockey Like It’s 1994', uhoh: 'Uh-Oh!', liar: 'Liar’s Dice', roll: 'Roll Over!', hunt: 'Word Hunt', partner: 'Know Your Partner', bowl: 'Bowling', tower: 'Tipsy Tower', zoom: 'Zoom Out', bone: 'Who Took the Bone?' };
 // the ones without trivia have their own list, and their own surprise
-export const MINIS = ['wave', 'hue', 'ships', 'goof', 'golf', 'curl', 'air', 'pong', 'hockey'], TRIVIA = Object.keys(BONUS).filter(k => !MINIS.includes(k));
+export const MINIS = ['wave', 'hue', 'ships', 'goof', 'golf', 'curl', 'air', 'pong', 'hockey', 'uhoh', 'liar', 'roll', 'hunt', 'partner', 'bowl', 'tower', 'zoom', 'bone'], TRIVIA = Object.keys(BONUS).filter(k => !MINIS.includes(k));
 // about how long each one takes. A surprise counts as four
-export const MINUTES = { offer: 6, emoji: 3, bomb: 3, order: 4, higher: 3, map: 4, spin: 6, wave: 4, hue: 5, ships: 5, goof: 4, golf: 5, curl: 4, air: 3, pong: 3, hockey: 3 }, minutes = L => L.reduce((s, b) => s + (MINUTES[b] || 4), 0);
+export const MINUTES = { offer: 6, emoji: 3, bomb: 3, order: 4, higher: 3, map: 4, spin: 6, wave: 4, hue: 5, ships: 5, goof: 4, golf: 5, curl: 4, air: 3, pong: 3, hockey: 3, uhoh: 5, liar: 5, roll: 4, hunt: 4, partner: 5, bowl: 5, tower: 5, zoom: 3, bone: 9 }, minutes = L => L.reduce((s, b) => s + (MINUTES[b] || 4), 0);
 const S_name = (s, k) => s.S.play === 'team' ? s.S.folks[k].name : s.S.players[0].name;
 const plotId = p => 'plot/' + p.names[0];
 // the letters that help at the very end: the first one of every word, and a line for each of the others
@@ -17,7 +17,7 @@ export const Bonus = {
   bonusPick(off = []) { const last = this.said._bonus, rare = this.rand() < .6, L = TRIVIA.filter(k => !off.includes(k)).filter((k, _, A) => A.length === 1 || k !== 'emoji' || this.plotsLeft() >= 5), M0 = L.filter(k => k !== last), M1 = M0.filter(k => k !== 'spin' || !rare), M = M1.length ? M1 : M0; return this.one(M.length ? M : L); },
   miniPick(off = []) { const L = MINIS.filter(k => !off.includes(k)), M = L.filter(k => k !== this.said._mini), k = this.one(M.length ? M : L); this.said._mini = k; return k; },
   toBonus(k) { this.said._bonus = k; this.S.clock = 0; k === 'emoji' ? this.toPlot() : k === 'offer' ? this.toOffer() : this['to_' + k](); },
-  afterBonus() { this.S.game === 'show' ? this.nextBonus() : this.finish(); },
+  afterBonus() { if (this.S.sub) return this.streetBack(); this.S.game === 'show' ? this.nextBonus() : this.finish(); },
   nextBonus() { const S = this.S, b = this.bonuses[S.bonusAt || 0]; S.bonusAt = (S.bonusAt || 0) + 1; if (b) this.closeRound(b); b ? this.toBonus(b) : this.toDeath(); },
 
   // ---- Jax's Offer: 18 cases, eight questions, four calls

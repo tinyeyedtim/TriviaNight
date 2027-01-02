@@ -149,9 +149,112 @@ All from Wikimedia Commons, `site/places/001.webp` and up, in this order. Change
 | 114 | Windsor Ruins | Carol M. Highsmith | Public domain | https://commons.wikimedia.org/wiki/File:Windsor_Mansion_ruins,_Port_Gibson,_Mississippi_LCCN2011635270.tif |
 | 115 | Biloxi Light | Woodlot | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:BiloxiLightHouseandVisitorsCenter.jpg |
 
+## Photos (Zoom Out)
+
+Made smaller, and a piece of each was cut out to start close. Photo k is `site/zoom/<k>.webp`, and `<k>c.webp` is the piece. Changed pictures stay under the license of the original.
+
+| # | What | By | License | Source |
+|---|---|---|---|---|
+| 1 | A peacock | Jatin Sindhu | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Peacock_Plumage.jpg |
+| 2 | A chameleon | Rod Waddington | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Panther_Chameleon_738367_(cropped).jpg |
+| 3 | Penguins | Ian Duffy from UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg |
+| 4 | A koala | Unknown | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Koala.jpg |
+| 5 | A red panda | Mathias Appel | CC0 | https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg |
+| 6 | A hedgehog | Gibe | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Igel.JPG |
+| 7 | A sloth | Daniella Maraschiello | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bicho-pregui%C3%A7a_3.jpg |
+| 8 | A seahorse | Hans Hillewaert | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg |
+| 9 | An octopus | albert kok | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Octopus2.jpg |
+| 10 | A snow leopard | Irbis1983 | Public domain | https://commons.wikimedia.org/wiki/File:Irbis4.JPG |
+| 11 | A tiger | Charles J. Sharp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg |
+| 12 | Clownfish | Nick Hobgood | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg |
+| 13 | Flamingos | Valdiney Pimenta | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Flamingos_Laguna_Colorada.jpg |
+| 14 | A ladybug | Francisco Welter-Schultes | CC0 | https://commons.wikimedia.org/wiki/File:Coccinella-septempunctata-15-fws.jpg |
+| 15 | A snail | Geierunited | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Snail.jpg |
+| 16 | A honey bee | Tanner Smida | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_Lone_Pollinator.jpg |
+| 17 | A bald eagle | Andy Morffew from Itchen Abbas, Hampshire, UK | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg |
+| 18 | A pug | Xidrep | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Mops-duke-mopszucht-vom-maegdebrunnen.jpg |
+| 19 | An alligator | User:Postdlf | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:American_Alligator.jpg |
+| 20 | A porcupine | The Cosmonaut | CC BY-SA 2.5 ca | https://commons.wikimedia.org/wiki/File:Erethizon_dorsatum_-_Prince_Rupert.jpg |
+| 21 | An orca | Robert Pittman | Public domain | https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg |
+| 22 | A hippo | Muhammad Mahdi Karim | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg |
+| 23 | A goldfish | לינה אבוגוש | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gold_fish1.jpg |
+| 24 | A pineapple | Suniltg at Malayalam Wikipedia | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg |
+| 25 | A strawberry | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg |
+| 26 | A watermelon | Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg |
+| 27 | A pomegranate | Augustus Binu : flickr | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg |
+| 28 | A waffle | Parkerman & Christie from San Diego, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg |
+| 29 | A pretzel | Sundar1 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG |
+| 30 | A doughnut | Evan-Amos | Public domain | https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg |
+| 31 | Sushi | chidorian from Japan | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg |
+| 32 | A croissant | Petr Kratochvil | CC0 | https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg |
+| 33 | An avocado | B.navez | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG |
+| 34 | An artichoke | Jamain | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Artichoke_J1.jpg |
+| 35 | A dragon fruit | SMasters | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg |
+| 36 | A burger | Hongreddotbrewhouse | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg |
+| 37 | A pizza | igorovsyannykov | CC0 | https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg |
+| 38 | Corn on the cob | Jonathunder | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:CookedCornOnTheCob.JPG |
+| 39 | Raspberries | Ivar Leidus | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Raspberries_(Rubus_idaeus).jpg |
+| 40 | Lasagna | jules / stonesoup | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg |
+| 41 | Tacos | Larry Miller | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg |
+| 42 | Gummy bears | Jebulon | CC0 | https://commons.wikimedia.org/wiki/File:Oursons_g%C3%A9latine_march%C3%A9_Rouffignac.jpg |
+| 43 | A fried egg | Horacio Cambeiro | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Huevo_frito.jpg |
+| 44 | A candy cane | Evan-Amos | Public domain | https://commons.wikimedia.org/wiki/File:Candy-Cane-Classic.jpg |
+| 45 | A golf ball | Lotus Head from Johannesburg, Gauteng, South Africa | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Golfball.jpg |
+| 46 | A tennis ball | Miscellaneous contributor | CC0 | https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg |
+| 47 | A baseball | Own work | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Baseball-2.jpg |
+| 48 | A dartboard | PeterPan23 | Public domain | https://commons.wikimedia.org/wiki/File:Darts_in_a_dartboard.jpg |
+| 49 | A football | Unknown | Public domain | https://commons.wikimedia.org/wiki/File:Football_signed_by_Gerald_R._Ford.jpg |
+| 50 | Saturn | NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic | Public domain | https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png |
+| 51 | Jupiter | NASA/STSCI (S.T.A.R.S) | Public domain | https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png |
+| 52 | Mars | Kevin Gill from Los Angeles, CA, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png |
+| 53 | The Space Station | NASA | Public domain | https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg |
+| 54 | A nebula | NASA, ESA, J. Hester and A. Loll (Arizona State University) | Public domain | https://commons.wikimedia.org/wiki/File:Crab_Nebula.jpg |
+| 55 | An astronaut | Neil Armstrong | Public domain | https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903.jpg |
+| 56 | A rocket launch | NASA | Public domain | https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg |
+| 57 | The Earth | EUMETSAT | Attribution | https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg |
+| 58 | Saxophones | Jonathanischoice | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Eight_saxophone_sizes_smaller.png |
+| 59 | A trumpet | Yamaha Corporation | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Yamaha_Trumpet_YTR-8335LA_crop.jpg |
+| 60 | Floppy disks | George Chernilevsky | Public domain | https://commons.wikimedia.org/wiki/File:Floppy_disk_2009_G1.jpg |
+| 61 | Vinyl records | Banfield | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Vinilos_distintos_tama%C3%B1os.jpg |
+| 62 | A yo-yo | Evan-Amos | Public domain | https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg |
+| 63 | An old telephone | R Sull / Dhscommtech at English Wikipedia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Rotarydial.JPG |
+| 64 | A spring toy | Roger McLassus | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg |
+| 65 | The Eiffel Tower | Benh LIEU SONG | Public domain | https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg |
+| 66 | The Statue of Liberty | AskALotl | CC0 | https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg |
+| 67 | The Golden Gate Bridge | Frank Schulenburg | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg |
+| 68 | The Great Pyramid | Douwe C. van der Zee | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg |
+| 69 | The Taj Mahal | Yann; edited by Jim Carter | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg |
+| 70 | The Colosseum | FeaturedPics | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg |
+| 71 | Mount Rushmore | Thomas Wolf, www.foto-tw.de | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Mount_Rushmore_detail_view_(100MP).jpg |
+| 72 | The Leaning Tower of Pisa | Arne Müseler | CC BY-SA 3.0 de | https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg |
+| 73 | Big Ben | Christian David | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg |
+| 74 | Stonehenge | garethwiscombe | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg |
+| 75 | Zippers | Woodbine9 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg |
+| 76 | A toothbrush | Jonas Bergsten | Public domain | https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg |
+| 77 | Keys | Trougnouf | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg |
+| 78 | A pine cone | Didier Descouens | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Pinus_coulteri_MHNT_Cone.jpg |
+| 79 | A hot air balloon | Kropsoq | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg |
+| 80 | A traffic light | Unisouth | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg |
+| 81 | An umbrella | MONNIN Jacques | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg |
+| 82 | Bubble wrap | User Consequencefree on en.wikipedia | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg |
+| 83 | Paper clips | Hawyih | Public domain | https://commons.wikimedia.org/wiki/File:Wanzijia.jpg |
+| 84 | A sponge | Lionel Allorge | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:%C3%89ponge_type_3_(1).jpg |
+| 85 | A dandelion | Greg Hume | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:DandelionFlower.jpg |
+| 86 | A snowflake | Janek Lass | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg |
+| 87 | An abacus | Pearson Scott Foresman | Public domain | https://commons.wikimedia.org/wiki/File:Abacus_(PSF).png |
+| 88 | A chess set | Aaaatu | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg |
+| 89 | Crayons | Jorge Barrios | Public domain | https://commons.wikimedia.org/wiki/File:Crayones_cera.jpg |
+| 90 | A school bus | Atomic Taco | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:IC_CE_school_bus_(shortened_chassis).jpg |
+| 91 | A fire hydrant | Ben Schumin | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Downtown_Charlottesville_fire_hydrant.jpg |
+| 92 | A Ferris wheel | GenerousExistence | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ain_Dubai_View.jpg |
+
 ## Map
 
 The state borders in `site/js/places.js` come from us-atlas 3 (states-10m) by Michael Bostock, ISC License, https://github.com/topojson/us-atlas, made from U.S. Census Bureau data. Made simpler for this game.
+
+## Words
+
+`site/words/words.txt` is the ENABLE word list (words of 3 to 9 letters) by Mendel Cooper, put in the public domain by its maker: https://sources.debian.org/src/scowl/5-4/r/enable/README. Copy from https://github.com/dolph/dictionary. `common.txt` holds the words from it that our own questions use.
 
 ## Made here
 

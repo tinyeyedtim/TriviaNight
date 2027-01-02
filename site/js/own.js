@@ -1,7 +1,7 @@
 // Build your own show: any games, in any order, the same one twice if you like. Every game is worth one trophy. Added to the Show in game.js. Nothing here draws.
 import { BONUS, MINIS, TRIVIA, MINUTES } from './bonus.js';
 export const MAX = 10, MAIN = ['board', 'doodle', 'death'], QUIZ = [...MAIN, ...TRIVIA], ALL = [...QUIZ, ...MINIS];
-export const TITLE = { board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', ...BONUS }, MINS = { board: 7, doodle: 7, death: 4, ...MINUTES };
+export const TITLE = { board: 'The Board', doodle: 'Doodle Duel', death: 'Sudden Death', street: 'Black Dog Board Game', ...BONUS }, MINS = { board: 7, doodle: 7, death: 4, ...MINUTES };
 export const length = L => L.reduce((s, g) => s + MINS[g], 0) + Math.ceil(L.length / 5);
 // these pick their questions from the channels
 export const CHANNELS = ['board', 'doodle', 'death', 'offer', 'bomb', 'spin'];
@@ -25,5 +25,5 @@ export const Own = {
   // in the full show every round has a winner too: whoever made the most points in it
   closeRound(next) { const S = this.S; if (S.game !== 'show') return; const now = S.players.map(p => p.score), [a, b] = now.map((v, i) => v - (S.base?.[i] ?? 0)); if (S.round && a !== b) this.noteGame(S.round, a > b ? 0 : 1); S.base = now; S.round = next; },
   ownView(i, v, who) { const S = this.S; if (S.phase === 'build') return { ...v, key: 'build', screen: 'build', left: 0, plan: S.plan }; if (S.phase === 'cup') { const w = S.won.at(-1).w, n = S.plan[S.at + 1]; return { ...v, screen: 'skip', did: S.folks[who].skip === S.n, text: `${w === i ? 'The trophy is yours!' : `${S.players[w].name} ${this.manyOf(w) ? 'get' : 'gets'} the trophy.`} ${n ? `Next: ${TITLE[n]}` : 'That was the last game'}`, good: w === i }; } return null; },
-  manyOf(i) { return !!(this.S.players[i].bot && this.S.duo); },
+  manyOf(i) { return !!(this.S.players[i]?.bot && this.S.duo); },
 };

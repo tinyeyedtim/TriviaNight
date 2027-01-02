@@ -17,7 +17,7 @@ export const Where = {
   places() { const age = [...this.used], new_ = k => !this.used.has(pid(k)), out = [], st = new Set; for (const lv of [1, 1, 2, 2, 3]) { const L = this.shuffle(PLACES.map((_, k) => k)).filter(k => PLACES[k][4] === lv && !out.includes(k) && !st.has(PLACES[k][1])), f = L.filter(new_), k = f.length ? f[0] : L.sort((a, b) => age.indexOf(pid(a)) - age.indexOf(pid(b)))[0]; out.push(k); st.add(PLACES[k][1]); } return out; },
   to_map() { this.S.map = { list: this.places(), k: -1, sum: [0, 0] }; this.line('map'); this.go('mapIntro', 13000); },
   end_mapIntro() { this.nextPlace(); },
-  nextPlace() { const M = this.S.map; if (++M.k >= STOPS) return this.afterBonus(); this.use(pid(M.list[M.k])); Object.assign(M, { pin: [null, null], lock: [false, false], late: [false, false], hint: false, got: [0, 0], far: [null, null], hit: [false, false], by: this.bot ? this.humans[M.k % this.humans.length] : null }); this.quiet(); this.onEvent('pick'); this.go('mapPlay', LOOK); },
+  nextPlace() { const M = this.S.map; if (++M.k >= this.few(STOPS, 2)) return this.afterBonus(); this.use(pid(M.list[M.k])); Object.assign(M, { pin: [null, null], lock: [false, false], late: [false, false], hint: false, got: [0, 0], far: [null, null], hit: [false, false], by: this.bot ? this.humans[M.k % this.humans.length] : null }); this.quiet(); this.onEvent('pick'); this.go('mapPlay', LOOK); },
   place() { return PLACES[this.S.map.list[this.S.map.k]]; },
   // half way the hint comes up for everybody who has not locked in yet
   hintTick() { const S = this.S; if (S.phase === 'mapPlay' && !S.map.hint && this.now >= S.until - S.len + HINTAT) { S.map.hint = true; this.onEvent('pick'); this.changed(); } },

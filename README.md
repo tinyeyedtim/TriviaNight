@@ -36,6 +36,19 @@ No trivia, just you and your phone as the controller. Each one works by itself o
 - **Ping Pong:** your finger is the paddle. Flick to smash. First to five.
 - **Hockey Like It's 1994:** left thumb skates, right thumb shoots and moves the goalie.
 
+- **Uh-Oh!** Match the color or the number, get rid of your cards, and do not forget to say it.
+- **Liar's Dice:** how many are there, under all the cups? Raise it, or call the lie.
+- **Roll Over!** Five dice, three rolls, and a score sheet to fill.
+- **Word Hunt:** drag over the letters on your phone. Two minutes, same letters for everybody.
+- **Know Your Partner:** how well do you know each other, really?
+- **Bowling:** swipe to throw, bend your swipe to curve it.
+- **Tipsy Tower:** pull a block out, put it on top, and do not breathe.
+- **Zoom Out:** a photo from very close. What is it?
+- **Who Took the Bone?** Walk through the house, ask questions, and work out who did it, where and with what. Computer dogs play too, and they only know what they have seen.
+
+## Black Dog Board Game
+A whole evening on one comic book street: 40 spaces, 18 lots to buy, rent, dog houses and dog mansions, questions, duels, Jax's Shop, Judge's Court and one-minute mini games. Pick short, normal or long (about 25, 35 or 45 minutes). The richest at the end wins.
+
 ## Build your own show
 Pick any games in any order, up to ten, and the same one twice if you like. Every game is worth a trophy, and the most trophies wins. "Mini Game Night" picks five mini games for you.
 
